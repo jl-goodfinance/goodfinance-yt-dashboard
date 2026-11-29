@@ -1,46 +1,635 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-11-30",
  "note": "YouTube Analytics API；流量與年齡為觀看次數占比、裝置為觀看時間占比；ret30s＝0:30 仍在觀看的比例",
  "videos": {
+  "0MAQt4Akd5w": {
+   "show": "Good Morning 美好",
+   "pub": "2026-11-28",
+   "title": "輝達、台積電股價重挫不急著護盤！加股利、砸錢擴產背後藏什麼盤算？",
+   "dur": 1040,
+   "public": 17553,
+   "likes": 128,
+   "comments": 5,
+   "views": 1,
+   "ev": 1,
+   "minutes": 9,
+   "avgDur": 559,
+   "avgPct": 53.790000000000006,
+   "shares": 0,
+   "subs": 0,
+   "subsLost": 0,
+   "traffic": {
+    "SUBSCRIBER": 100.0
+   },
+   "subscribedViews": null,
+   "subscribedWatch": null,
+   "device": {
+    "DESKTOP": 100.0
+   }
+  },
+  "kZ7VYUGpfJ0": {
+   "show": "Good Morning 美好",
+   "pub": "2026-11-27",
+   "title": "蘋果 iPhone Duo 成本率 64%！鉸鏈缺貨卡關，鴻海、新日興誰受惠？｜",
+   "dur": 865,
+   "public": 4794,
+   "likes": 86,
+   "comments": 6,
+   "views": 2612,
+   "ev": 1188,
+   "minutes": 8706,
+   "avgDur": 414,
+   "avgPct": 47.89,
+   "shares": 17,
+   "subs": 1,
+   "subsLost": 1,
+   "traffic": {
+    "SUBSCRIBER": 82.5,
+    "RELATED_VIDEO": 10.9,
+    "NOTIFICATION": 1.9,
+    "NO_LINK_OTHER": 1.6,
+    "YT_SEARCH": 1.1,
+    "YT_CHANNEL": 0.8,
+    "YT_OTHER_PAGE": 0.5,
+    "PLAYLIST": 0.4,
+    "EXT_URL": 0.2
+   },
+   "subscribedViews": 69.7,
+   "subscribedWatch": 70.9,
+   "age": {
+    "25-34": 13.4,
+    "35-44": 25.4,
+    "45-54": 32.5,
+    "55-64": 20.2,
+    "65-": 8.6
+   },
+   "female": 7.6,
+   "age45": 61.3,
+   "age35_54": 57.9,
+   "device": {
+    "MOBILE": 51.4,
+    "DESKTOP": 23.0,
+    "TV": 19.5,
+    "TABLET": 6.2
+   },
+   "search": [
+    [
+     "美好證券",
+     15
+    ],
+    [
+     "a大 鴻海",
+     2
+    ],
+    [
+     "廣達",
+     2
+    ],
+    [
+     "鴻海",
+     1
+    ]
+   ],
+   "related": [
+    [
+     "台灣國運，在此一戰；AI違約率飆68%？輝達連摔+外資10萬空單，關稅暗藏轉機？｜美股、台積電、輝達、CoreWeave",
+     "宏爺講股",
+     11
+    ],
+    [
+     "2026/11/27(五)外資大賣3.4兆選後大盤 還護得住嗎? 華爾街多空論戰 抄底還是逃命？【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     11
+    ],
+    [
+     "【危機未解】股市大跌,債市還在示警?",
+     "謝晨彥分析師-摩爾證券投顧",
+     6
+    ],
+    [
+     "外資遲早認錯？台積電照拚5000 仁勳之亂撿甜價 神山、發哥先搶誰？世芯KY、奇鋐有搞頭《鈔錢部署》盧燕俐 ft.張錫 ",
+     "鈔錢部署–華視優選",
+     6
+    ],
+    [
+     "沙國煉油廠再遇襲！國際油價連日推升｜俄烏戰火燒向地中海！義總理罕見發聲｜2026/11/27 中央社全球午間快報",
+     "中央社",
+     4
+    ],
+    [
+     "美股黑色星期五將提前收盤 台股平盤震盪收紅 半導體ETF人氣逆勢升溫 10月以來受益人數成長41.7% 下周聚焦MSCI",
+     "USTV 非凡電視",
+     3
+    ]
+   ],
+   "ret30s": 76.2,
+   "ret25": 59.2,
+   "ret50": 51.4,
+   "ret75": 44.1,
+   "ret95": 39.7
+  },
+  "0WU_s1JjMzI": {
+   "show": "Good Morning 美好",
+   "pub": "2026-11-26",
+   "title": "川普親赴台積電亞利桑那廠擴建典禮！卻喊關稅200%，給保護傘還是開帳單？｜202",
+   "dur": 838,
+   "public": 6127,
+   "likes": 101,
+   "comments": 10,
+   "views": 5949,
+   "ev": 2639,
+   "minutes": 17785,
+   "avgDur": 379,
+   "avgPct": 45.32,
+   "shares": 26,
+   "subs": 4,
+   "subsLost": 0,
+   "traffic": {
+    "SUBSCRIBER": 84.9,
+    "RELATED_VIDEO": 9.2,
+    "NOTIFICATION": 1.7,
+    "NO_LINK_OTHER": 1.2,
+    "YT_CHANNEL": 1.0,
+    "YT_SEARCH": 0.8,
+    "YT_OTHER_PAGE": 0.4,
+    "PLAYLIST": 0.4,
+    "EXT_URL": 0.2,
+    "SHORTS_CONTENT_LINKS": 0.1,
+    "END_SCREEN": 0.0
+   },
+   "subscribedViews": 58.8,
+   "subscribedWatch": 69.2,
+   "age": {
+    "25-34": 12.1,
+    "35-44": 23.3,
+    "45-54": 28.4,
+    "55-64": 24.3,
+    "65-": 11.9
+   },
+   "female": 7.4,
+   "age45": 64.6,
+   "age35_54": 51.7,
+   "device": {
+    "MOBILE": 49.2,
+    "DESKTOP": 22.4,
+    "TV": 20.9,
+    "TABLET": 7.6
+   },
+   "search": [
+    [
+     "美好證券",
+     11
+    ],
+    [
+     "華城",
+     5
+    ],
+    [
+     "台泥",
+     3
+    ],
+    [
+     "華邦電",
+     2
+    ],
+    [
+     "2330",
+     1
+    ],
+    [
+     "tsmc arizona",
+     1
+    ],
+    [
+     "第52季",
+     1
+    ]
+   ],
+   "related": [
+    [
+     "2026/11/26(四)急漲急跌!多空大屠殺?外資提款無底洞 國家隊能守住台股嗎?【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     18
+    ],
+    [
+     "反彈逃命? 不能忽視這關鍵? 台股融資蒸發3成、外資今年倒貨3.2兆！止血關鍵3訊號沒亮前別大意！美股、台積電、輝達、美",
+     "宏爺講股",
+     14
+    ],
+    [
+     "台股無力最終要仍要看台積電？前外資首席分析師陳慧明：2關鍵神山明年衝5000元 拉回都是買點？《雅筑會客室》EP72｜陳",
+     "永豐金證券",
+     9
+    ],
+    [
+     "AI 泡沫？貨攬業者駁：我們真的在運這些貨｜#聽了財知道 EP389",
+     "財訊",
+     8
+    ],
+    [
+     "2026/11/26(四)  落底訊號出現了嗎？",
+     "財女珍妮",
+     7
+    ],
+    [
+     "【瓜司機帶路】胡瓜首次超跑車聚！千萬跑車停整排？！破億夢幻馬王震撼現身！【新下面一位】EP2",
+     "新下面一位",
+     6
+    ]
+   ],
+   "ret30s": 72.1,
+   "ret25": 56.7,
+   "ret50": 50.1,
+   "ret75": 42.5,
+   "ret95": 37.8
+  },
+  "g9N0czX0EX0": {
+   "show": "Good Morning 美好",
+   "pub": "2026-11-25",
+   "title": "台積電擬砸 226 億美元赴德州建 2 奈米廠！川普先喊定案，為何還卡在一道減稅",
+   "dur": 853,
+   "public": 6060,
+   "likes": 95,
+   "comments": 10,
+   "views": 5975,
+   "ev": 2732,
+   "minutes": 19613,
+   "avgDur": 403,
+   "avgPct": 47.31,
+   "shares": 18,
+   "subs": 1,
+   "subsLost": 0,
+   "traffic": {
+    "SUBSCRIBER": 78.8,
+    "RELATED_VIDEO": 14.3,
+    "YT_SEARCH": 1.6,
+    "NOTIFICATION": 1.5,
+    "NO_LINK_OTHER": 1.2,
+    "YT_CHANNEL": 0.9,
+    "YT_OTHER_PAGE": 0.9,
+    "PLAYLIST": 0.4,
+    "END_SCREEN": 0.2,
+    "EXT_URL": 0.1,
+    "SHORTS_CONTENT_LINKS": 0.0
+   },
+   "subscribedViews": 64.6,
+   "subscribedWatch": 71.2,
+   "age": {
+    "25-34": 13.8,
+    "35-44": 26.5,
+    "45-54": 30.3,
+    "55-64": 20.7,
+    "65-": 8.5
+   },
+   "female": 9.2,
+   "age45": 59.5,
+   "age35_54": 56.8,
+   "device": {
+    "MOBILE": 49.4,
+    "TV": 22.8,
+    "DESKTOP": 21.4,
+    "TABLET": 6.4
+   },
+   "search": [
+    [
+     "美好證券",
+     23
+    ],
+    [
+     "a股",
+     7
+    ],
+    [
+     "台股夜盤",
+     4
+    ],
+    [
+     "景碩",
+     4
+    ],
+    [
+     "夜盤",
+     2
+    ],
+    [
+     "11/25股市",
+     1
+    ],
+    [
+     "中央社",
+     1
+    ],
+    [
+     "台股",
+     1
+    ]
+   ],
+   "related": [
+    [
+     "2026/11/25(三)反彈乏力 關稅帝君回來了?股市暴漲暴跌時代!牛市修正還是泡沫破裂？【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     27
+    ],
+    [
+     "股市又崩， 出大事了?   老黃打卡美股卻翻臉？外資10萬口空單壓境，大戶籌碼正悄悄轉向? 美股、台積電、輝達、美光、特",
+     "宏爺講股",
+     22
+    ],
+    [
+     "2026/11/25(三)  輝達又跌，抄底趁現在？Tesla SpaceX真的要合併？",
+     "財女珍妮",
+     21
+    ],
+    [
+     "台積電罕見打破沉默、ADR 飆 14%！政商總動員挺 AI，有多少真訂單？｜2026/11/24 (二）",
+     "美好證券 Good Finance",
+     15
+    ],
+    [
+     "大摩喊冲美银喊等！美债现在能买吗？卖在老黄回归前！最大IPO破发了！",
+     "美投侃新闻",
+     15
+    ],
+    [
+     "本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記",
+     "財訊",
+     12
+    ]
+   ],
+   "ret30s": 72.1,
+   "ret25": 56.7,
+   "ret50": 51.4,
+   "ret75": 46.0,
+   "ret95": 40.0
+  },
+  "EHsby5WLPUU": {
+   "show": "Good Morning 美好",
+   "pub": "2026-11-24",
+   "title": "台積電罕見打破沉默、ADR 飆 14%！政商總動員挺 AI，有多少真訂單？｜20",
+   "dur": 925,
+   "public": 13740,
+   "likes": 152,
+   "comments": 14,
+   "views": 13414,
+   "ev": 6559,
+   "minutes": 39119,
+   "avgDur": 332,
+   "avgPct": 35.95,
+   "shares": 41,
+   "subs": 7,
+   "subsLost": 2,
+   "traffic": {
+    "SUBSCRIBER": 77.6,
+    "RELATED_VIDEO": 16.7,
+    "YT_SEARCH": 1.7,
+    "NO_LINK_OTHER": 1.0,
+    "NOTIFICATION": 1.0,
+    "YT_CHANNEL": 0.7,
+    "YT_OTHER_PAGE": 0.7,
+    "PLAYLIST": 0.4,
+    "EXT_URL": 0.1,
+    "END_SCREEN": 0.1,
+    "SHORTS_CONTENT_LINKS": 0.0
+   },
+   "subscribedViews": 45.2,
+   "subscribedWatch": 61.2,
+   "age": {
+    "25-34": 8.6,
+    "35-44": 17.6,
+    "45-54": 28.7,
+    "55-64": 28.8,
+    "65-": 16.3
+   },
+   "female": 14.6,
+   "age45": 73.8,
+   "age35_54": 46.3,
+   "device": {
+    "MOBILE": 48.3,
+    "TV": 23.8,
+    "DESKTOP": 18.9,
+    "TABLET": 9.0
+   },
+   "search": [
+    [
+     "美好證券",
+     31
+    ],
+    [
+     "nvda",
+     5
+    ],
+    [
+     "輝達股價",
+     5
+    ],
+    [
+     "台積電",
+     4
+    ],
+    [
+     "聯電",
+     4
+    ],
+    [
+     "劉炯德",
+     3
+    ],
+    [
+     "謝晨彥",
+     3
+    ],
+    [
+     "11/24股市",
+     2
+    ]
+   ],
+   "related": [
+    [
+     "【突發】黃仁勳霸氣回歸！全球市場狂歡台指期一度漲停！20分鐘拆解輝達董事會180度大轉彎關鍵原因！【邦妮區塊鏈】",
+     "邦妮區塊鏈 Bonnie Blockchain",
+     65
+    ],
+    [
+     "美股崩盤後大反攻！黃仁勳復職、輝達暴漲31%，唱衰AI的人不用賠，誰為你的虧損負責？",
+     "老簡講股 l 簡之隊",
+     48
+    ],
+    [
+     "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     45
+    ],
+    [
+     "黃仁勳王者歸來！台股大漲📈【Emmy預言成功！台灣科技業如何保領先優勢？】先知胡采蘋公正評價輝達Jensen Huang",
+     "Emmy追劇時間",
+     43
+    ],
+    [
+     "黃仁勳回到總部，員工歡呼：「謝謝大家，給我第二次機會⋯⋯我會當一個更好的 CEO」，美股暴漲，Nvidia 單日市值增幅",
+     "言究院",
+     35
+    ],
+    [
+     "劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音",
+     "財訊",
+     29
+    ]
+   ],
+   "ret30s": 69.5,
+   "ret25": 46.1,
+   "ret50": 38.5,
+   "ret75": 30.5,
+   "ret95": 26.2
+  },
   "poocX6HiPZE": {
    "show": "Good Morning 美好",
    "pub": "2026-11-23",
    "title": "輝達驚爆會計與刑事調查暴跌 14%！台指期夜盤崩 1,881 點，金管會五招齊發",
    "dur": 892,
-   "public": 4616,
-   "likes": 90,
-   "comments": 4
+   "public": 4756,
+   "likes": 92,
+   "comments": 4,
+   "views": 4722,
+   "ev": 2279,
+   "minutes": 16048,
+   "avgDur": 394,
+   "avgPct": 44.25,
+   "shares": 18,
+   "subs": 1,
+   "subsLost": 1,
+   "traffic": {
+    "SUBSCRIBER": 74.1,
+    "RELATED_VIDEO": 14.7,
+    "YT_SEARCH": 3.2,
+    "NOTIFICATION": 2.9,
+    "NO_LINK_OTHER": 1.9,
+    "YT_CHANNEL": 1.4,
+    "YT_OTHER_PAGE": 1.0,
+    "PLAYLIST": 0.5,
+    "EXT_URL": 0.3,
+    "END_SCREEN": 0.2
+   },
+   "subscribedViews": 66.5,
+   "subscribedWatch": 73.6,
+   "age": {
+    "25-34": 13.6,
+    "35-44": 26.2,
+    "45-54": 32.4,
+    "55-64": 20.3,
+    "65-": 7.5
+   },
+   "female": 11.1,
+   "age45": 60.2,
+   "age35_54": 58.6,
+   "device": {
+    "MOBILE": 51.1,
+    "DESKTOP": 21.5,
+    "TV": 21.4,
+    "TABLET": 6.0
+   },
+   "search": [
+    [
+     "美好證券",
+     18
+    ],
+    [
+     "台指",
+     5
+    ],
+    [
+     "漢達",
+     5
+    ],
+    [
+     "美好",
+     3
+    ],
+    [
+     "11/23股市",
+     2
+    ],
+    [
+     "buy and hold",
+     2
+    ],
+    [
+     "昇達科",
+     2
+    ],
+    [
+     "時事金掃描",
+     2
+    ]
+   ],
+   "related": [
+    [
+     "2026/11/23(一)融資斷頭大逃殺 政府全面救市!誰能解決 流動性問題?【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     20
+    ],
+    [
+     "股市反彈騙散戶?  別忽視這關鍵! 美股逼近熊市、台股急拉千點！國安基金與禁空令聯手，外資態度藏驚人轉折？美股、台積電、",
+     "宏爺講股",
+     19
+    ],
+    [
+     "2026/11/23(一) 聯準會戳破AI泡沫？財長貝森特轉彎，美股崩盤有救了？",
+     "財女珍妮",
+     19
+    ],
+    [
+     "【財經皓角】第309集 融資斷頭大逃殺 政府救市能解流動性問題？！｜游庭皓｜GMoney (CC字幕)⁨ @gmoney",
+     "G MONEY",
+     18
+    ],
+    [
+     "股價一路跌...我挺得住，但股息會不會跟著跌呢?! 我擔心...月領$5,000、$20,000、$50,000的人，要",
+     "五十歲才開始理財",
+     13
+    ],
+    [
+     "劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音",
+     "財訊",
+     8
+    ]
+   ],
+   "ret30s": 70.7,
+   "ret25": 55.3,
+   "ret50": 47.7,
+   "ret75": 42.1,
+   "ret95": 39.3
   },
   "4E0_9STbzVM": {
    "show": "Good Morning 美好",
    "pub": "2026-11-20",
    "title": "國安基金證實進場、金管會祭最強限空令！台股仍暴跌 1,768 點失守年線，政府救",
    "dur": 810,
-   "public": 5509,
+   "public": 5720,
    "likes": 91,
    "comments": 18,
-   "views": 5364,
-   "ev": 2613,
-   "minutes": 16362,
-   "avgDur": 354,
-   "avgPct": 43.75,
+   "views": 5653,
+   "ev": 2713,
+   "minutes": 16663,
+   "avgDur": 347,
+   "avgPct": 42.93,
    "shares": 22,
    "subs": 1,
    "subsLost": 0,
    "traffic": {
-    "SUBSCRIBER": 76.3,
-    "RELATED_VIDEO": 14.9,
-    "NOTIFICATION": 2.4,
-    "YT_CHANNEL": 1.9,
-    "YT_SEARCH": 1.4,
+    "SUBSCRIBER": 76.1,
+    "RELATED_VIDEO": 14.2,
+    "NOTIFICATION": 2.3,
+    "YT_CHANNEL": 2.2,
+    "YT_SEARCH": 1.7,
     "NO_LINK_OTHER": 1.3,
     "YT_OTHER_PAGE": 1.0,
-    "PLAYLIST": 0.5,
+    "PLAYLIST": 0.7,
     "EXT_URL": 0.3,
+    "END_SCREEN": 0.1,
     "HASHTAGS": 0.0
    },
-   "subscribedViews": 66.2,
-   "subscribedWatch": 73.7,
+   "subscribedViews": 65.3,
+   "subscribedWatch": 73.6,
    "age": {
     "25-34": 14.3,
     "35-44": 25.2,
@@ -52,15 +641,15 @@
    "age45": 60.5,
    "age35_54": 55.5,
    "device": {
-    "MOBILE": 49.3,
-    "DESKTOP": 23.3,
-    "TV": 20.5,
-    "TABLET": 7.0
+    "MOBILE": 49.2,
+    "DESKTOP": 23.5,
+    "TV": 20.3,
+    "TABLET": 6.9
    },
    "search": [
     [
      "美好證券",
-     10
+     14
     ],
     [
      "金管會",
@@ -75,6 +664,10 @@
      3
     ],
     [
+     "鴻勁",
+     3
+    ],
+    [
      "宏爺講股",
      2
     ],
@@ -85,10 +678,6 @@
     [
      "國安基金",
      1
-    ],
-    [
-     "廣達",
-     1
     ]
    ],
    "related": [
@@ -98,7 +687,7 @@
      35
     ],
     [
-     "定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
+     "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
      "美好證券 Good Finance",
      20
     ],
@@ -123,42 +712,42 @@
      10
     ]
    ],
-   "ret30s": 72.6,
-   "ret25": 56.0,
-   "ret50": 46.0,
-   "ret75": 40.8,
-   "ret95": 35.0
+   "ret30s": 71.5,
+   "ret25": 54.8,
+   "ret50": 45.2,
+   "ret75": 40.2,
+   "ret95": 34.5
   },
   "HHcVX8BI-KQ": {
    "show": "Good Morning 美好",
    "pub": "2026-11-19",
    "title": "台積電高層親飛輝達送暖！輝達法說會點名台廠！繼京元電、欣興之後，景碩、矽品正式簽",
    "dur": 785,
-   "public": 7574,
-   "likes": 110,
+   "public": 7703,
+   "likes": 111,
    "comments": 21,
-   "views": 7394,
-   "ev": 3557,
-   "minutes": 20512,
-   "avgDur": 326,
-   "avgPct": 41.57,
+   "views": 7675,
+   "ev": 3636,
+   "minutes": 20907,
+   "avgDur": 324,
+   "avgPct": 41.39,
    "shares": 27,
    "subs": 5,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 77.4,
-    "RELATED_VIDEO": 12.9,
-    "YT_SEARCH": 3.1,
-    "NOTIFICATION": 1.8,
+    "SUBSCRIBER": 77.5,
+    "RELATED_VIDEO": 12.6,
+    "YT_SEARCH": 3.2,
+    "NOTIFICATION": 1.7,
     "NO_LINK_OTHER": 1.4,
-    "YT_CHANNEL": 1.2,
+    "YT_CHANNEL": 1.3,
     "EXT_URL": 1.1,
     "YT_OTHER_PAGE": 0.6,
     "PLAYLIST": 0.3,
     "END_SCREEN": 0.2
    },
-   "subscribedViews": 62.2,
-   "subscribedWatch": 69.1,
+   "subscribedViews": 61.9,
+   "subscribedWatch": 69.2,
    "age": {
     "25-34": 11.2,
     "35-44": 20.9,
@@ -170,9 +759,9 @@
    "age45": 67.8,
    "age35_54": 50.5,
    "device": {
-    "MOBILE": 49.1,
+    "MOBILE": 48.8,
     "DESKTOP": 22.5,
-    "TV": 19.9,
+    "TV": 20.2,
     "TABLET": 8.4
    },
    "search": [
@@ -241,42 +830,42 @@
      10
     ]
    ],
-   "ret30s": 71.0,
-   "ret25": 51.0,
-   "ret50": 42.9,
-   "ret75": 37.6,
-   "ret95": 34.8
+   "ret30s": 70.7,
+   "ret25": 50.8,
+   "ret50": 42.8,
+   "ret75": 37.5,
+   "ret95": 34.7
   },
   "2oH3VMGO97I": {
    "show": "Good Morning 美好",
    "pub": "2026-11-18",
    "title": "美商務部 BIS 祭最嚴「第三國算力禁令」！星馬泰五國列高風險黑名單，台積電、伺",
    "dur": 863,
-   "public": 11599,
-   "likes": 136,
+   "public": 11697,
+   "likes": 137,
    "comments": 25,
-   "views": 11525,
-   "ev": 5142,
-   "minutes": 32418,
-   "avgDur": 353,
-   "avgPct": 40.93,
-   "shares": 37,
+   "views": 11664,
+   "ev": 5196,
+   "minutes": 32601,
+   "avgDur": 351,
+   "avgPct": 40.73,
+   "shares": 38,
    "subs": 15,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 82.9,
-    "RELATED_VIDEO": 11.0,
-    "YT_SEARCH": 1.5,
-    "NO_LINK_OTHER": 1.2,
-    "NOTIFICATION": 1.1,
+    "SUBSCRIBER": 82.8,
+    "RELATED_VIDEO": 10.9,
+    "YT_SEARCH": 1.6,
+    "NO_LINK_OTHER": 1.3,
     "YT_CHANNEL": 1.1,
+    "NOTIFICATION": 1.1,
     "YT_OTHER_PAGE": 0.5,
     "PLAYLIST": 0.3,
     "EXT_URL": 0.2,
     "END_SCREEN": 0.1
    },
-   "subscribedViews": 51.3,
-   "subscribedWatch": 64.2,
+   "subscribedViews": 51.4,
+   "subscribedWatch": 64.3,
    "age": {
     "25-34": 10.5,
     "35-44": 21.7,
@@ -290,17 +879,17 @@
    "device": {
     "MOBILE": 46.5,
     "DESKTOP": 23.3,
-    "TV": 22.2,
-    "TABLET": 8.0
+    "TV": 22.3,
+    "TABLET": 7.9
    },
    "search": [
     [
-     "美好證券",
-     27
+     "bis",
+     33
     ],
     [
-     "bis",
-     18
+     "美好證券",
+     27
     ],
     [
      "華邦電",
@@ -311,15 +900,15 @@
      5
     ],
     [
+     "潘健成",
+     5
+    ],
+    [
      "bis新规",
      4
     ],
     [
      "台積電",
-     4
-    ],
-    [
-     "潘健成",
      4
     ],
     [
@@ -351,7 +940,7 @@
     [
      "台積電高層親飛輝達送暖！輝達法說會點名台廠！繼京元電、欣興之後，景碩、矽品正式簽下新協議｜2026/11/19 (四）",
      "美好證券 Good Finance",
-     27
+     28
     ],
     [
      "2026/11/18(三)  輝達(NVDA)太便宜，財報好能止跌？",
@@ -359,41 +948,41 @@
      19
     ]
    ],
-   "ret30s": 70.2,
-   "ret25": 51.1,
-   "ret50": 42.7,
-   "ret75": 37.0,
-   "ret95": 31.3
+   "ret30s": 70.1,
+   "ret25": 51.0,
+   "ret50": 42.5,
+   "ret75": 36.8,
+   "ret95": 31.1
   },
   "-i5zM58Hvk8": {
    "show": "Good Morning 美好",
    "pub": "2026-11-17",
    "title": "輝達換帥添變數、Google TPU 趁勢狂搶長單！聯發科獨家包辦第九、十代設計",
    "dur": 892,
-   "public": 11876,
+   "public": 12015,
    "likes": 152,
    "comments": 20,
-   "views": 11633,
-   "ev": 5076,
-   "minutes": 32178,
-   "avgDur": 356,
-   "avgPct": 39.92,
+   "views": 11946,
+   "ev": 5178,
+   "minutes": 32622,
+   "avgDur": 353,
+   "avgPct": 39.67,
    "shares": 43,
    "subs": 11,
-   "subsLost": 1,
+   "subsLost": 2,
    "traffic": {
-    "SUBSCRIBER": 82.4,
-    "RELATED_VIDEO": 12.0,
+    "SUBSCRIBER": 82.5,
+    "RELATED_VIDEO": 11.9,
     "NOTIFICATION": 1.2,
     "NO_LINK_OTHER": 1.1,
-    "YT_SEARCH": 0.9,
-    "YT_CHANNEL": 0.8,
+    "YT_SEARCH": 1.0,
+    "YT_CHANNEL": 0.9,
     "YT_OTHER_PAGE": 0.7,
-    "PLAYLIST": 0.4,
+    "PLAYLIST": 0.5,
     "END_SCREEN": 0.3,
     "EXT_URL": 0.1
    },
-   "subscribedViews": 53.3,
+   "subscribedViews": 53.6,
    "subscribedWatch": 65.2,
    "age": {
     "25-34": 10.8,
@@ -406,15 +995,15 @@
    "age45": 66.3,
    "age35_54": 53.0,
    "device": {
-    "MOBILE": 49.5,
+    "MOBILE": 49.3,
     "DESKTOP": 21.8,
-    "TV": 21.2,
+    "TV": 21.4,
     "TABLET": 7.5
    },
    "search": [
     [
      "美好證券",
-     29
+     36
     ],
     [
      "美好",
@@ -454,7 +1043,7 @@
     [
      "美商務部 BIS 祭最嚴「第三國算力禁令」！星馬泰五國列高風險黑名單，台積電、伺服器鏈訂單會縮水嗎？｜2026/11/1",
      "美好證券 Good Finance",
-     23
+     24
     ],
     [
      "黃仁勳為什麼又想回來？暗中4股力量殘酷拉鋸中！【邦妮區塊鏈】",
@@ -477,32 +1066,32 @@
      17
     ]
    ],
-   "ret30s": 64.9,
-   "ret25": 48.7,
-   "ret50": 42.3,
-   "ret75": 38.4,
-   "ret95": 32.3
+   "ret30s": 64.8,
+   "ret25": 48.4,
+   "ret50": 42.0,
+   "ret75": 38.2,
+   "ret95": 32.2
   },
   "gMmk9lpygaY": {
    "show": "Good Morning 美好",
    "pub": "2026-11-16",
    "title": "輝達 Vera Rubin 傳延後放量！鴻海廣達沒事，為何「換新材料的速度」才是",
    "dur": 938,
-   "public": 23184,
-   "likes": 195,
+   "public": 23439,
+   "likes": 196,
    "comments": 19,
-   "views": 23111,
-   "ev": 10259,
-   "minutes": 50599,
+   "views": 23315,
+   "ev": 10334,
+   "minutes": 50915,
    "avgDur": 284,
-   "avgPct": 30.36,
+   "avgPct": 30.329999999999995,
    "shares": 87,
    "subs": 46,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 88.4,
+    "SUBSCRIBER": 88.2,
     "RELATED_VIDEO": 6.3,
-    "YT_SEARCH": 2.1,
+    "YT_SEARCH": 2.3,
     "NO_LINK_OTHER": 1.0,
     "YT_CHANNEL": 0.6,
     "NOTIFICATION": 0.5,
@@ -525,23 +1114,23 @@
    "age45": 70.3,
    "age35_54": 47.9,
    "device": {
-    "MOBILE": 45.9,
+    "MOBILE": 45.8,
     "DESKTOP": 25.3,
-    "TV": 19.5,
-    "TABLET": 9.2
+    "TV": 19.7,
+    "TABLET": 9.3
    },
    "search": [
     [
      "廣達",
-     68
-    ],
-    [
-     "美好證券",
-     60
+     85
     ],
     [
      "vera rubin",
-     53
+     63
+    ],
+    [
+     "美好證券",
+     61
     ],
     [
      "rubin",
@@ -549,15 +1138,15 @@
     ],
     [
      "玻璃基板",
-     20
+     23
+    ],
+    [
+     "新應材",
+     18
     ],
     [
      "鴻海",
      17
-    ],
-    [
-     "新應材",
-     16
     ],
     [
      "大成鋼",
@@ -578,7 +1167,7 @@
     [
      "黃仁勳下台風險浮現...輝達Vera Rubin傳延後放量 CCL.載板4雄一片綠光｜非凡財經新聞｜20261116",
      "USTV 非凡電視",
-     33
+     34
     ],
     [
      "2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】",
@@ -596,9 +1185,9 @@
      14
     ]
    ],
-   "ret30s": 63.8,
+   "ret30s": 63.7,
    "ret25": 41.8,
-   "ret50": 32.0,
+   "ret50": 31.9,
    "ret75": 22.7,
    "ret95": 19.3
   },
@@ -607,16 +1196,16 @@
    "pub": "2026-11-14",
    "title": "0056 配息從 1.07 元驟降又暴衝 1.72 元！房租菜錢不會打折，靠高股",
    "dur": 1141,
-   "public": 44536,
-   "likes": 221,
+   "public": 45793,
+   "likes": 225,
    "comments": 17,
-   "views": 43791,
-   "ev": 15658,
-   "minutes": 73883,
-   "avgDur": 276,
-   "avgPct": 24.23,
-   "shares": 79,
-   "subs": 65,
+   "views": 45196,
+   "ev": 16006,
+   "minutes": 75148,
+   "avgDur": 274,
+   "avgPct": 24.09,
+   "shares": 81,
+   "subs": 66,
    "subsLost": 0,
    "traffic": {
     "SUBSCRIBER": 93.8,
@@ -624,13 +1213,13 @@
     "YT_SEARCH": 1.2,
     "NO_LINK_OTHER": 0.5,
     "YT_OTHER_PAGE": 0.4,
-    "YT_CHANNEL": 0.3,
+    "YT_CHANNEL": 0.4,
     "NOTIFICATION": 0.3,
-    "PLAYLIST": 0.2,
+    "PLAYLIST": 0.1,
     "EXT_URL": 0.1
    },
-   "subscribedViews": 15.1,
-   "subscribedWatch": 22.6,
+   "subscribedViews": 15.4,
+   "subscribedWatch": 22.7,
    "age": {
     "18-24": 0.4,
     "25-34": 7.9,
@@ -643,31 +1232,31 @@
    "age45": 69.6,
    "age35_54": 57.9,
    "device": {
-    "MOBILE": 42.6,
-    "TV": 27.0,
-    "DESKTOP": 18.9,
-    "TABLET": 11.6
+    "MOBILE": 42.8,
+    "TV": 26.8,
+    "DESKTOP": 18.8,
+    "TABLET": 11.5
    },
    "search": [
     [
      "0056",
-     253
+     271
     ],
     [
      "美好證券",
-     30
+     32
     ],
     [
      "0056配息",
-     19
+     24
+    ],
+    [
+     "存股",
+     12
     ],
     [
      "高股息",
      12
-    ],
-    [
-     "存股",
-     11
     ],
     [
      "最佳的一季",
@@ -678,7 +1267,7 @@
      6
     ],
     [
-     "投資",
+     "00919配息",
      5
     ]
    ],
@@ -686,7 +1275,7 @@
     [
      "高股息ETF配息排行榜｜月領3萬、提早退休？ 第一名我很想買了! //BC股倉 (開啟字幕)",
      "BC 股倉",
-     168
+     169
     ],
     [
      "006208一拆八變3萬 跟0050怎麼選？｜楚狂人 ft. 證券分析師 股添樂 ｜財富狂犇｜玩股網20261114",
@@ -709,40 +1298,40 @@
      19
     ],
     [
-     "定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
+     "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
      "美好證券 Good Finance",
-     12
+     17
     ]
    ],
-   "ret30s": 63.5,
-   "ret25": 31.8,
-   "ret50": 24.3,
-   "ret75": 19.0,
-   "ret95": 14.5
+   "ret30s": 63.2,
+   "ret25": 31.6,
+   "ret50": 24.1,
+   "ret75": 18.9,
+   "ret95": 14.4
   },
   "fQWqxBqIe7c": {
    "show": "Good Morning 美好",
    "pub": "2026-11-13",
    "title": "黃仁勳下台震動 1,500 億美元大單！台股 AI 鏈不會全面團滅，這兩類廠商反",
    "dur": 852,
-   "public": 47775,
+   "public": 47837,
    "likes": 304,
    "comments": 34,
-   "views": 47658,
-   "ev": 20739,
-   "minutes": 93009,
-   "avgDur": 265,
-   "avgPct": 31.120000000000005,
+   "views": 47816,
+   "ev": 20790,
+   "minutes": 93172,
+   "avgDur": 264,
+   "avgPct": 31.1,
    "shares": 99,
    "subs": 48,
    "subsLost": 0,
    "traffic": {
-    "SUBSCRIBER": 90.1,
+    "SUBSCRIBER": 90.0,
     "RELATED_VIDEO": 6.2,
     "YT_SEARCH": 1.5,
     "NO_LINK_OTHER": 0.8,
-    "YT_OTHER_PAGE": 0.4,
     "YT_CHANNEL": 0.4,
+    "YT_OTHER_PAGE": 0.4,
     "NOTIFICATION": 0.4,
     "PLAYLIST": 0.1,
     "END_SCREEN": 0.1,
@@ -762,7 +1351,7 @@
    "age45": 81.1,
    "age35_54": 32.4,
    "device": {
-    "MOBILE": 47.1,
+    "MOBILE": 47.0,
     "TV": 20.3,
     "DESKTOP": 20.2,
     "TABLET": 12.4
@@ -774,11 +1363,11 @@
     ],
     [
      "a大 鴻海",
-     98
+     103
     ],
     [
      "美好證券",
-     50
+     53
     ],
     [
      "鴻海法說會",
@@ -786,14 +1375,14 @@
     ],
     [
      "a大",
-     7
-    ],
-    [
-     "台股",
-     7
+     9
     ],
     [
      "鴻海a大",
+     9
+    ],
+    [
+     "台股",
      7
     ],
     [
@@ -833,9 +1422,9 @@
      29
     ]
    ],
-   "ret30s": 63.0,
+   "ret30s": 62.9,
    "ret25": 38.6,
-   "ret50": 33.1,
+   "ret50": 33.0,
    "ret75": 26.3,
    "ret95": 19.9
   },
@@ -844,20 +1433,20 @@
    "pub": "2026-11-12",
    "title": "台積電喊需求「永無止境」、市值重返 60 兆！前段設備台廠竟不到 1%，真正的肥",
    "dur": 896,
-   "public": 8446,
+   "public": 8475,
    "likes": 146,
    "comments": 17,
-   "views": 8402,
-   "ev": 4102,
-   "minutes": 25154,
-   "avgDur": 364,
-   "avgPct": 40.72,
+   "views": 8467,
+   "ev": 4113,
+   "minutes": 25163,
+   "avgDur": 363,
+   "avgPct": 40.62,
    "shares": 37,
    "subs": 7,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 81.8,
-    "RELATED_VIDEO": 10.6,
+    "SUBSCRIBER": 81.9,
+    "RELATED_VIDEO": 10.5,
     "NOTIFICATION": 1.6,
     "YT_SEARCH": 1.6,
     "YT_CHANNEL": 1.2,
@@ -867,7 +1456,7 @@
     "PLAYLIST": 0.4,
     "EXT_URL": 0.4
    },
-   "subscribedViews": 57.0,
+   "subscribedViews": 56.9,
    "subscribedWatch": 66.1,
    "age": {
     "25-34": 11.5,
@@ -880,7 +1469,7 @@
    "age45": 66.4,
    "age35_54": 49.9,
    "device": {
-    "MOBILE": 53.7,
+    "MOBILE": 53.8,
     "DESKTOP": 22.3,
     "TV": 16.4,
     "TABLET": 7.5
@@ -943,7 +1532,7 @@
     [
      "台積電一邊買 Anthropic 普通股、一邊卡 OpenAI 特別股！入股兩大 AI 巨頭，背後藏著哪些精準避險心機？",
      "美好證券 Good Finance",
-     11
+     10
     ],
     [
      "台積電反彈才剛開始？看1指標加碼接黃金雨！【#財經鈔能力】｜20261111 趙慶翔 ft.闕又上 #台積電 #0050",
@@ -951,25 +1540,25 @@
      9
     ]
    ],
-   "ret30s": 68.3,
-   "ret25": 52.9,
-   "ret50": 43.4,
-   "ret75": 36.0,
-   "ret95": 33.1
+   "ret30s": 68.1,
+   "ret25": 52.7,
+   "ret50": 43.3,
+   "ret75": 35.9,
+   "ret95": 33.0
   },
   "eFdwTkwJpeo": {
    "show": "Good Morning 美好",
    "pub": "2026-11-11",
    "title": "台積電一邊買 Anthropic 普通股、一邊卡 OpenAI 特別股！入股兩大",
    "dur": 867,
-   "public": 16101,
+   "public": 16151,
    "likes": 200,
    "comments": 16,
-   "views": 16063,
-   "ev": 6850,
-   "minutes": 37032,
+   "views": 16146,
+   "ev": 6866,
+   "minutes": 37044,
    "avgDur": 320,
-   "avgPct": 37.02,
+   "avgPct": 36.94,
    "shares": 57,
    "subs": 19,
    "subsLost": 1,
@@ -977,16 +1566,16 @@
     "SUBSCRIBER": 90.1,
     "RELATED_VIDEO": 5.3,
     "YT_SEARCH": 1.1,
-    "NOTIFICATION": 0.9,
+    "NOTIFICATION": 0.8,
     "NO_LINK_OTHER": 0.8,
     "YT_CHANNEL": 0.6,
     "YT_OTHER_PAGE": 0.6,
-    "EXT_URL": 0.2,
+    "EXT_URL": 0.3,
     "PLAYLIST": 0.2,
     "END_SCREEN": 0.1
    },
    "subscribedViews": 40.9,
-   "subscribedWatch": 57.7,
+   "subscribedWatch": 57.6,
    "age": {
     "18-24": 0.4,
     "25-34": 10.6,
@@ -1070,25 +1659,25 @@
      12
     ]
    ],
-   "ret30s": 66.9,
-   "ret25": 48.2,
-   "ret50": 38.7,
-   "ret75": 30.1,
-   "ret95": 25.8
+   "ret30s": 66.8,
+   "ret25": 48.1,
+   "ret50": 38.6,
+   "ret75": 30.0,
+   "ret95": 25.7
   },
   "xbkS7GYy4oE": {
    "show": "Good Morning 美好",
    "pub": "2026-11-10",
    "title": "Terafab記憶體月產 70 萬片單挑三星！馬斯克回頭找台積電，為何魏哲家堅持",
    "dur": 949,
-   "public": 20875,
+   "public": 20897,
    "likes": 198,
    "comments": 34,
-   "views": 20854,
-   "ev": 7944,
-   "minutes": 41677,
-   "avgDur": 311,
-   "avgPct": 32.79,
+   "views": 20894,
+   "ev": 7953,
+   "minutes": 41686,
+   "avgDur": 310,
+   "avgPct": 32.76,
    "shares": 41,
    "subs": 11,
    "subsLost": 3,
@@ -1126,7 +1715,7 @@
    "search": [
     [
      "美好證券",
-     67
+     72
     ],
     [
      "記憶體",
@@ -1191,7 +1780,7 @@
    ],
    "ret30s": 62.1,
    "ret25": 41.6,
-   "ret50": 31.9,
+   "ret50": 31.8,
    "ret75": 30.9,
    "ret95": 23.7
   },
@@ -1200,21 +1789,21 @@
    "pub": "2026-11-09",
    "title": "豪砸 300 億買斷 50 公頃！南科管理局擴大版圖，台積電可從 3 奈米一路蓋",
    "dur": 959,
-   "public": 10006,
+   "public": 10009,
    "likes": 139,
    "comments": 13,
-   "views": 9993,
-   "ev": 4590,
-   "minutes": 26446,
+   "views": 10009,
+   "ev": 4599,
+   "minutes": 26460,
    "avgDur": 342,
-   "avgPct": 35.76,
+   "avgPct": 35.7,
    "shares": 40,
    "subs": 9,
    "subsLost": 0,
    "traffic": {
-    "SUBSCRIBER": 84.4,
+    "SUBSCRIBER": 84.3,
     "RELATED_VIDEO": 8.0,
-    "YT_SEARCH": 2.3,
+    "YT_SEARCH": 2.4,
     "NOTIFICATION": 1.4,
     "NO_LINK_OTHER": 1.3,
     "YT_CHANNEL": 1.2,
@@ -1307,25 +1896,25 @@
      11
     ]
    ],
-   "ret30s": 66.7,
+   "ret30s": 66.6,
    "ret25": 47.5,
    "ret50": 35.6,
    "ret75": 32.3,
-   "ret95": 27.3
+   "ret95": 27.2
   },
   "23XDH1gjJFA": {
    "show": "Good Morning 美好",
    "pub": "2026-11-06",
    "title": "費半單日暴跌 12%！Citrini 宣告 AI 交易已死，美銀為何反稱「建廠放",
    "dur": 813,
-   "public": 11646,
+   "public": 11654,
    "likes": 142,
    "comments": 17,
-   "views": 11637,
-   "ev": 4953,
-   "minutes": 26240,
+   "views": 11652,
+   "ev": 4960,
+   "minutes": 26258,
    "avgDur": 314,
-   "avgPct": 38.73,
+   "avgPct": 38.7,
    "shares": 32,
    "subs": 10,
    "subsLost": 1,
@@ -1341,7 +1930,7 @@
     "EXT_URL": 0.2,
     "END_SCREEN": 0.1
    },
-   "subscribedViews": 46.1,
+   "subscribedViews": 46.0,
    "subscribedWatch": 65.2,
    "age": {
     "25-34": 14.6,
@@ -1355,14 +1944,14 @@
    "age35_54": 60.6,
    "device": {
     "MOBILE": 52.2,
-    "DESKTOP": 26.1,
+    "DESKTOP": 26.2,
     "TV": 14.8,
     "TABLET": 6.8
    },
    "search": [
     [
      "美好證券",
-     95
+     96
     ],
     [
      "臻鼎",
@@ -1436,20 +2025,20 @@
    "pub": "2026-11-05",
    "title": "台廠豪砸 2,300 億的德州翻藍！神秘 450 億建廠案曝光，台積電伺服器鏈會",
    "dur": 831,
-   "public": 13271,
+   "public": 13282,
    "likes": 138,
    "comments": 21,
-   "views": 13262,
-   "ev": 5487,
-   "minutes": 30904,
+   "views": 13276,
+   "ev": 5489,
+   "minutes": 30905,
    "avgDur": 334,
-   "avgPct": 40.29,
+   "avgPct": 40.28,
    "shares": 36,
    "subs": 4,
    "subsLost": 1,
    "traffic": {
     "SUBSCRIBER": 87.0,
-    "RELATED_VIDEO": 7.5,
+    "RELATED_VIDEO": 7.4,
     "YT_SEARCH": 1.6,
     "YT_CHANNEL": 1.0,
     "NOTIFICATION": 0.9,
@@ -1554,19 +2143,19 @@
    "pub": "2026-11-04",
    "title": "三星爆 2030 年全面退出 8 吋廠！市場喊聯電成最大贏家，又為何說台廠根本吃",
    "dur": 912,
-   "public": 8743,
+   "public": 8756,
    "likes": 117,
    "comments": 15,
-   "views": 8739,
-   "ev": 3721,
-   "minutes": 20989,
+   "views": 8752,
+   "ev": 3726,
+   "minutes": 21025,
    "avgDur": 335,
-   "avgPct": 36.77,
+   "avgPct": 36.79,
    "shares": 37,
    "subs": 7,
    "subsLost": 2,
    "traffic": {
-    "SUBSCRIBER": 83.6,
+    "SUBSCRIBER": 83.5,
     "RELATED_VIDEO": 8.7,
     "YT_SEARCH": 2.2,
     "YT_CHANNEL": 1.8,
@@ -1598,7 +2187,7 @@
    "search": [
     [
      "美好證券",
-     40
+     42
     ],
     [
      "新應材",
@@ -1665,27 +2254,27 @@
    "ret25": 48.0,
    "ret50": 38.7,
    "ret75": 33.2,
-   "ret95": 29.3
+   "ret95": 29.4
   },
   "uoQeeM6PL5A": {
    "show": "Good Morning 美好",
    "pub": "2026-11-03",
    "title": "政府搶先替 1 奈米劃定台南新園區！2 奈米營收剛飆破 8%，台積電大擴廠該看眼",
    "dur": 951,
-   "public": 11419,
+   "public": 11430,
    "likes": 224,
    "comments": 16,
-   "views": 11405,
-   "ev": 6331,
-   "minutes": 35484,
+   "views": 11426,
+   "ev": 6335,
+   "minutes": 35485,
    "avgDur": 334,
-   "avgPct": 35.17,
+   "avgPct": 35.15,
    "shares": 62,
    "subs": 21,
    "subsLost": 2,
    "traffic": {
     "SUBSCRIBER": 66.5,
-    "RELATED_VIDEO": 26.1,
+    "RELATED_VIDEO": 26.0,
     "YT_CHANNEL": 1.6,
     "YT_SEARCH": 1.5,
     "NO_LINK_OTHER": 1.5,
@@ -1717,7 +2306,7 @@
    "search": [
     [
      "美好證券",
-     30
+     31
     ],
     [
      "1奈米",
@@ -1780,9 +2369,9 @@
      31
     ]
    ],
-   "ret30s": 68.4,
-   "ret25": 46.4,
-   "ret50": 38.2,
+   "ret30s": 68.3,
+   "ret25": 46.3,
+   "ret50": 38.1,
    "ret75": 29.4,
    "ret95": 24.2
   },
@@ -1791,14 +2380,14 @@
    "pub": "2026-11-02",
    "title": "聯電搶下光通訊萬片大單，為何連三星急單都敢直接拒絕？｜2026/11/02 (一",
    "dur": 920,
-   "public": 17236,
+   "public": 17274,
    "likes": 234,
    "comments": 29,
-   "views": 17224,
-   "ev": 7657,
-   "minutes": 40516,
+   "views": 17250,
+   "ev": 7665,
+   "minutes": 40532,
    "avgDur": 314,
-   "avgPct": 34.17,
+   "avgPct": 34.15,
    "shares": 74,
    "subs": 32,
    "subsLost": 3,
@@ -1815,7 +2404,7 @@
     "END_SCREEN": 0.1,
     "LIVE_REDIRECT": 0.0
    },
-   "subscribedViews": 40.2,
+   "subscribedViews": 40.1,
    "subscribedWatch": 56.1,
    "age": {
     "25-34": 11.2,
@@ -1829,14 +2418,14 @@
    "age35_54": 46.8,
    "device": {
     "MOBILE": 50.4,
-    "DESKTOP": 23.3,
+    "DESKTOP": 23.4,
     "TV": 17.8,
     "TABLET": 8.4
    },
    "search": [
     [
      "聯電",
-     317
+     319
     ],
     [
      "聯發科",
@@ -1910,14 +2499,14 @@
    "pub": "2026-10-31",
    "title": "技術慘輸台積電、本益比卻飆破 50 倍！Intel 憑什麼比台積電貴這麼多？",
    "dur": 967,
-   "public": 18313,
-   "likes": 203,
+   "public": 18340,
+   "likes": 202,
    "comments": 49,
-   "views": 18299,
-   "ev": 7950,
-   "minutes": 41690,
+   "views": 18317,
+   "ev": 7956,
+   "minutes": 41691,
    "avgDur": 311,
-   "avgPct": 32.19,
+   "avgPct": 32.16,
    "shares": 82,
    "subs": 23,
    "subsLost": 5,
@@ -1933,7 +2522,7 @@
     "EXT_URL": 0.2,
     "END_SCREEN": 0.1
    },
-   "subscribedViews": 38.3,
+   "subscribedViews": 38.4,
    "subscribedWatch": 53.8,
    "age": {
     "18-24": 0.8,
@@ -1967,7 +2556,7 @@
     ],
     [
      "tsmc",
-     50
+     53
     ],
     [
      "英特爾",
@@ -2021,7 +2610,7 @@
    "ret30s": 64.1,
    "ret25": 39.7,
    "ret50": 32.7,
-   "ret75": 28.0,
+   "ret75": 27.9,
    "ret95": 23.6
   },
   "JBaJlvN4Bj8": {
@@ -2029,14 +2618,14 @@
    "pub": "2026-10-30",
    "title": "台積電豪砸 388 億買下中科兩座廠房！友達賣廠大賺，這筆交易背後藏著什麼盤算？",
    "dur": 897,
-   "public": 9202,
+   "public": 9205,
    "likes": 111,
    "comments": 6,
-   "views": 9196,
-   "ev": 4301,
-   "minutes": 26676,
+   "views": 9205,
+   "ev": 4305,
+   "minutes": 26697,
    "avgDur": 369,
-   "avgPct": 41.22,
+   "avgPct": 41.21,
    "shares": 31,
    "subs": 7,
    "subsLost": 2,
@@ -2044,7 +2633,7 @@
     "SUBSCRIBER": 78.5,
     "RELATED_VIDEO": 14.6,
     "YT_SEARCH": 2.1,
-    "YT_CHANNEL": 1.5,
+    "YT_CHANNEL": 1.6,
     "NO_LINK_OTHER": 1.0,
     "NOTIFICATION": 0.9,
     "YT_OTHER_PAGE": 0.6,
@@ -2064,9 +2653,9 @@
    "age45": 65.2,
    "age35_54": 54.3,
    "device": {
-    "MOBILE": 49.2,
+    "MOBILE": 49.1,
     "DESKTOP": 22.0,
-    "TV": 20.0,
+    "TV": 19.9,
     "TABLET": 8.9
    },
    "search": [
@@ -2146,19 +2735,19 @@
    "pub": "2026-10-29",
    "title": "2029 年前記憶體產能全部賣光！明明有長鑫，阿里騰訊為何急著跟SK海力士簽 1",
    "dur": 902,
-   "public": 9727,
+   "public": 9735,
    "likes": 103,
    "comments": 0,
-   "views": 9720,
-   "ev": 4502,
-   "minutes": 25811,
+   "views": 9729,
+   "ev": 4506,
+   "minutes": 25815,
    "avgDur": 341,
-   "avgPct": 37.85,
+   "avgPct": 37.82,
    "shares": 32,
    "subs": 9,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 74.1,
+    "SUBSCRIBER": 74.0,
     "RELATED_VIDEO": 15.8,
     "YT_SEARCH": 5.4,
     "YT_CHANNEL": 1.3,
@@ -2255,7 +2844,7 @@
     ]
    ],
    "ret30s": 66.7,
-   "ret25": 48.1,
+   "ret25": 48.0,
    "ret50": 39.3,
    "ret75": 33.5,
    "ret95": 27.8
@@ -2370,21 +2959,21 @@
    "pub": "2026-10-28",
    "title": "Q3 爆賺逾一個股本、毛利率破 70%！旺宏突宣布「不再擴產 NOR」，背後打著",
    "dur": 870,
-   "public": 9830,
+   "public": 9852,
    "likes": 124,
    "comments": 10,
-   "views": 9816,
-   "ev": 4292,
-   "minutes": 27490,
-   "avgDur": 381,
-   "avgPct": 43.85,
+   "views": 9848,
+   "ev": 4306,
+   "minutes": 27536,
+   "avgDur": 380,
+   "avgPct": 43.78,
    "shares": 33,
    "subs": 8,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 80.9,
-    "RELATED_VIDEO": 10.8,
-    "YT_SEARCH": 3.4,
+    "SUBSCRIBER": 80.7,
+    "RELATED_VIDEO": 10.7,
+    "YT_SEARCH": 3.7,
     "NO_LINK_OTHER": 1.2,
     "NOTIFICATION": 1.1,
     "YT_CHANNEL": 1.1,
@@ -2406,19 +2995,19 @@
    "age45": 65.7,
    "age35_54": 50.7,
    "device": {
-    "MOBILE": 50.6,
+    "MOBILE": 50.7,
     "DESKTOP": 24.1,
     "TV": 17.9,
-    "TABLET": 7.3
+    "TABLET": 7.4
    },
    "search": [
     [
      "旺宏",
-     191
+     211
     ],
     [
      "美好證券",
-     63
+     64
     ],
     [
      "美好金融",
@@ -2477,21 +3066,21 @@
      12
     ]
    ],
-   "ret30s": 69.0,
-   "ret25": 53.6,
-   "ret50": 47.5,
-   "ret75": 40.6,
-   "ret95": 36.3
+   "ret30s": 68.9,
+   "ret25": 53.5,
+   "ret50": 47.4,
+   "ret75": 40.5,
+   "ret95": 36.2
   },
   "Tb0l_cjiV08": {
    "show": "Good Morning 美好",
    "pub": "2026-10-27",
    "title": "傳台積電 CoWoS 報價喊漲 2 成、採購罕見完全不砍價！後段封裝產能到底有多",
    "dur": 970,
-   "public": 13071,
+   "public": 13074,
    "likes": 137,
    "comments": 4,
-   "views": 13068,
+   "views": 13071,
    "ev": 6142,
    "minutes": 38169,
    "avgDur": 369,
@@ -2606,14 +3195,14 @@
    "pub": "2026-10-22",
    "title": "大立光三個月狂掃七座廠房！砸 80 億搶爆台中工業區，背後卡位什麼 AI 大單？",
    "dur": 820,
-   "public": 9478,
+   "public": 9483,
    "likes": 124,
    "comments": 6,
-   "views": 9475,
-   "ev": 4638,
-   "minutes": 27091,
+   "views": 9480,
+   "ev": 4642,
+   "minutes": 27101,
    "avgDur": 347,
-   "avgPct": 42.43,
+   "avgPct": 42.41,
    "shares": 46,
    "subs": 9,
    "subsLost": 1,
@@ -2627,10 +3216,10 @@
     "YT_OTHER_PAGE": 0.8,
     "PLAYLIST": 0.5,
     "END_SCREEN": 0.2,
-    "EXT_URL": 0.1
+    "EXT_URL": 0.2
    },
    "subscribedViews": 53.6,
-   "subscribedWatch": 65.8,
+   "subscribedWatch": 65.7,
    "age": {
     "25-34": 12.6,
     "35-44": 22.7,
@@ -2724,11 +3313,11 @@
    "pub": "2026-10-21",
    "title": "AI 營收狂暴增 9 倍！SpaceX 財報營收翻倍，為何 AI 部門利潤率不到",
    "dur": 800,
-   "public": 10418,
+   "public": 10419,
    "likes": 123,
    "comments": 8,
-   "views": 10416,
-   "ev": 5219,
+   "views": 10419,
+   "ev": 5220,
    "minutes": 29362,
    "avgDur": 335,
    "avgPct": 41.93,
@@ -2830,7 +3419,7 @@
      40
     ]
    ],
-   "ret30s": 71.4,
+   "ret30s": 71.3,
    "ret25": 53.6,
    "ret50": 43.2,
    "ret75": 37.2,
@@ -2841,12 +3430,12 @@
    "pub": "2026-10-20",
    "title": "歐積電年產 48 萬片算小廠？捷克爭取台灣合作 AI 半導體橋樑，為何最先爆發的",
    "dur": 902,
-   "public": 21370,
+   "public": 21374,
    "likes": 184,
    "comments": 15,
-   "views": 21367,
-   "ev": 9578,
-   "minutes": 47101,
+   "views": 21374,
+   "ev": 9579,
+   "minutes": 47114,
    "avgDur": 291,
    "avgPct": 32.37,
    "shares": 50,
@@ -2864,7 +3453,7 @@
     "EXT_URL": 0.1,
     "END_SCREEN": 0.1
    },
-   "subscribedViews": 31.2,
+   "subscribedViews": 31.1,
    "subscribedWatch": 49.3,
    "age": {
     "25-34": 8.1,
@@ -2880,7 +3469,7 @@
     "MOBILE": 52.5,
     "DESKTOP": 21.1,
     "TV": 17.6,
-    "TABLET": 8.7
+    "TABLET": 8.8
    },
    "search": [
     [
@@ -2959,14 +3548,14 @@
    "pub": "2026-10-19",
    "title": "大立光說不可行、友達打臉稱誤解！Micro LED 到底能不能卡進 AI 的 C",
    "dur": 1019,
-   "public": 11231,
+   "public": 11238,
    "likes": 144,
    "comments": 16,
-   "views": 11229,
-   "ev": 5306,
-   "minutes": 37411,
+   "views": 11237,
+   "ev": 5309,
+   "minutes": 37412,
    "avgDur": 420,
-   "avgPct": 41.28,
+   "avgPct": 41.26,
    "shares": 40,
    "subs": 9,
    "subsLost": 0,
@@ -3077,12 +3666,12 @@
    "pub": "2026-10-17",
    "title": "目標價上看 800 元、EPS 預估卻差了三倍！法人幫南亞科估價，這次到底在吵什",
    "dur": 1108,
-   "public": 22083,
-   "likes": 195,
+   "public": 22143,
+   "likes": 196,
    "comments": 76,
-   "views": 22072,
-   "ev": 8783,
-   "minutes": 53602,
+   "views": 22110,
+   "ev": 8802,
+   "minutes": 53720,
    "avgDur": 362,
    "avgPct": 32.73,
    "shares": 97,
@@ -3091,7 +3680,7 @@
    "traffic": {
     "SUBSCRIBER": 79.6,
     "RELATED_VIDEO": 7.8,
-    "YT_SEARCH": 7.1,
+    "YT_SEARCH": 7.2,
     "YT_CHANNEL": 2.9,
     "NO_LINK_OTHER": 0.9,
     "YT_OTHER_PAGE": 0.7,
@@ -3101,7 +3690,7 @@
     "END_SCREEN": 0.0
    },
    "subscribedViews": 32.3,
-   "subscribedWatch": 46.5,
+   "subscribedWatch": 46.4,
    "age": {
     "18-24": 1.1,
     "25-34": 12.5,
@@ -3115,14 +3704,14 @@
    "age35_54": 49.5,
    "device": {
     "MOBILE": 48.7,
-    "TV": 21.9,
+    "TV": 21.8,
     "DESKTOP": 21.4,
     "TABLET": 8.0
    },
    "search": [
     [
      "南亞科",
-     916
+     921
     ],
     [
      "南亞",
@@ -3130,7 +3719,7 @@
     ],
     [
      "美好證券",
-     50
+     51
     ],
     [
      "美好",
@@ -3162,7 +3751,7 @@
     [
      "南亞科一季狂賺876億！DRAM賣得更少、卻賺得更多？AI記憶體暴利的真相，這波還能旺多久？",
      "明叔聊科技",
-     33
+     37
     ],
     [
      "馬斯克攜Terafab找上門！台積電魏哲家：工廠我來蓋！｜財經趨勢4.0【2026年10月17日】",
@@ -3185,25 +3774,25 @@
      27
     ]
    ],
-   "ret30s": 61.1,
+   "ret30s": 61.0,
    "ret25": 37.3,
    "ret50": 34.3,
    "ret75": 32.3,
-   "ret95": 29.0
+   "ret95": 29.1
   },
   "Iqb4xtxYJLI": {
    "show": "Good Morning 美好",
    "pub": "2026-10-16",
    "title": "魏哲家預告 2027 年轉趨審慎！消費性產品掉隊，明年台積電全靠 AI 一個人撐",
    "dur": 833,
-   "public": 34107,
+   "public": 34109,
    "likes": 288,
    "comments": 34,
-   "views": 34106,
-   "ev": 16336,
-   "minutes": 84390,
+   "views": 34108,
+   "ev": 16338,
+   "minutes": 84416,
    "avgDur": 307,
-   "avgPct": 36.89,
+   "avgPct": 36.9,
    "shares": 86,
    "subs": 77,
    "subsLost": 6,
@@ -3234,7 +3823,7 @@
    "age35_54": 46.8,
    "device": {
     "MOBILE": 48.4,
-    "TV": 22.7,
+    "TV": 22.8,
     "DESKTOP": 20.4,
     "TABLET": 8.4
    },
@@ -3310,505 +3899,27 @@
    "ret75": 30.9,
    "ret95": 26.6
   },
-  "7xd2oIE0Ro8": {
-   "show": "Good Morning 美好",
-   "pub": "2026-10-15",
-   "title": "ASML 提前宣告 2028 年產能都不夠！台積電法說會前夕拋重磅利多，設備供應",
-   "dur": 873,
-   "public": 15036,
-   "likes": 138,
-   "comments": 8,
-   "views": 15031,
-   "ev": 5647,
-   "minutes": 30643,
-   "avgDur": 322,
-   "avgPct": 36.91,
-   "shares": 53,
-   "subs": 20,
-   "subsLost": 1,
-   "traffic": {
-    "SUBSCRIBER": 44.0,
-    "YT_SEARCH": 42.0,
-    "RELATED_VIDEO": 10.6,
-    "NO_LINK_OTHER": 0.9,
-    "NOTIFICATION": 0.6,
-    "YT_CHANNEL": 0.6,
-    "YT_OTHER_PAGE": 0.5,
-    "END_SCREEN": 0.3,
-    "PLAYLIST": 0.3,
-    "EXT_URL": 0.1,
-    "SHORTS_CONTENT_LINKS": 0.0
-   },
-   "subscribedViews": 33.6,
-   "subscribedWatch": 61.6,
-   "age": {
-    "18-24": 1.1,
-    "25-34": 15.3,
-    "35-44": 25.1,
-    "45-54": 27.8,
-    "55-64": 21.5,
-    "65-": 9.2
-   },
-   "female": 15.1,
-   "age45": 58.5,
-   "age35_54": 52.9,
-   "device": {
-    "MOBILE": 54.6,
-    "DESKTOP": 23.5,
-    "TV": 14.9,
-    "TABLET": 7.0
-   },
-   "search": [
-    [
-     "台積電法說會",
-     3705
-    ],
-    [
-     "台積電",
-     597
-    ],
-    [
-     "台積電法說",
-     303
-    ],
-    [
-     "tsmc 法說會",
-     125
-    ],
-    [
-     "台積電法說會直播",
-     112
-    ],
-    [
-     "台積電法說會重點",
-     105
-    ],
-    [
-     "法說會 台積電",
-     83
-    ],
-    [
-     "台積法說",
-     72
-    ]
-   ],
-   "related": [
-    [
-     "魏哲家預告 2027 年轉趨審慎！消費性產品掉隊，明年台積電全靠 AI 一個人撐？｜2026/10/16 (五）",
-     "美好證券 Good Finance",
-     53
-    ],
-    [
-     "2026/10/15(四)費半暴跌 降息夢碎!通膨煞不住 10月升息風暴再起?【早晨財經速解讀】",
-     "游庭皓的財經皓角",
-     35
-    ],
-    [
-     "獨家!揭密台積電為何去德州 德州州長分身悄悄來台?!台積電去德州是真的?!德州州長分身拜會台積與組裝廠│陳斐娟 主持 │",
-     "關我什麼事",
-     35
-    ],
-    [
-     "宣稱比三星快兩年量產 4F²！長鑫存儲殺出重圍，全球記憶體股急跌背後怕什麼？｜2026/10/14 (三）",
-     "美好證券 Good Finance",
-     29
-    ],
-    [
-     "2026/10/15(四) 通膨超標，股債一起崩 #CRWV #ASML",
-     "財女珍妮",
-     26
-    ],
-    [
-     "股市大跌，出大事了? 10月升息機率飆50%，AI泡沫疑慮引爆台股跌破千點? 外資期貨8.6萬口空單暗藏玄機? 美股、台",
-     "宏爺講股",
-     26
-    ]
-   ],
-   "ret30s": 65.2,
-   "ret25": 46.3,
-   "ret50": 38.6,
-   "ret75": 32.8,
-   "ret95": 27.6
-  },
-  "Fxh0r9DUUhM": {
-   "show": "Good Morning 美好",
-   "pub": "2026-10-14",
-   "title": "宣稱比三星快兩年量產 4F²！長鑫存儲殺出重圍，全球記憶體股急跌背後怕什麼？｜2",
-   "dur": 886,
-   "public": 23200,
-   "likes": 174,
-   "comments": 42,
-   "views": 23197,
-   "ev": 9620,
-   "minutes": 46590,
-   "avgDur": 287,
-   "avgPct": 32.43,
-   "shares": 74,
-   "subs": 43,
-   "subsLost": 1,
-   "traffic": {
-    "SUBSCRIBER": 84.1,
-    "RELATED_VIDEO": 7.7,
-    "YT_SEARCH": 5.1,
-    "NO_LINK_OTHER": 0.8,
-    "YT_CHANNEL": 0.7,
-    "NOTIFICATION": 0.6,
-    "YT_OTHER_PAGE": 0.5,
-    "PLAYLIST": 0.3,
-    "END_SCREEN": 0.2,
-    "EXT_URL": 0.1
-   },
-   "subscribedViews": 28.6,
-   "subscribedWatch": 47.6,
-   "age": {
-    "25-34": 8.0,
-    "35-44": 18.6,
-    "45-54": 25.9,
-    "55-64": 28.1,
-    "65-": 19.4
-   },
-   "female": 6.8,
-   "age45": 73.4,
-   "age35_54": 44.5,
-   "device": {
-    "MOBILE": 48.8,
-    "DESKTOP": 24.9,
-    "TV": 18.2,
-    "TABLET": 8.0
-   },
-   "search": [
-    [
-     "長鑫存儲",
-     322
-    ],
-    [
-     "長鑫",
-     111
-    ],
-    [
-     "长鑫存储",
-     87
-    ],
-    [
-     "长鑫",
-     64
-    ],
-    [
-     "美好證券",
-     45
-    ],
-    [
-     "聯發科",
-     33
-    ],
-    [
-     "4f²",
-     23
-    ],
-    [
-     "存储",
-     9
-    ]
-   ],
-   "related": [
-    [
-     "長鑫4F²技術提前超車三星2年？記憶體巨頭集體崩盤 利多出盡警訊浮現！美光失守千元 三星、海力士急跌引發韓股熔斷？｜94",
-     "94要賺錢",
-     58
-    ],
-    [
-     "長鑫4F²技術提前超車三星2年？記憶體巨頭集體崩盤 利多出盡警訊浮現！美光失守千元 三星、海力士急跌引發韓股熔斷？｜關我",
-     "三立財經iNEWS",
-     53
-    ],
-    [
-     "ASML 提前宣告 2028 年產能都不夠！台積電法說會前夕拋重磅利多，設備供應鏈誰先吃到大單？｜2026/10/15 ",
-     "美好證券 Good Finance",
-     30
-    ],
-    [
-     "2026/10/14(三)外資狂砍1600億 股市怎麼又要崩了?韓股先倒破年線 台股撐得住?【早晨財經速解讀】",
-     "游庭皓的財經皓角",
-     28
-    ],
-    [
-     "目標價上看 800 元、EPS 預估卻差了三倍！法人幫南亞科估價，這次到底在吵什麼？",
-     "美好證券 Good Finance",
-     27
-    ],
-    [
-     "魏哲家預告 2027 年轉趨審慎！消費性產品掉隊，明年台積電全靠 AI 一個人撐？｜2026/10/16 (五）",
-     "美好證券 Good Finance",
-     18
-    ]
-   ],
-   "ret30s": 63.5,
-   "ret25": 44.1,
-   "ret50": 32.4,
-   "ret75": 25.4,
-   "ret95": 22.0
-  },
-  "aTcsW62HWwc": {
-   "show": "Good Morning 美好",
-   "pub": "2026-10-13",
-   "title": "日月光單月狂吞 881 億創新高、市值衝 3.4 兆！天價股價背後，真正狂飆的業",
-   "dur": 876,
-   "public": 12015,
-   "likes": 143,
-   "comments": 12,
-   "views": 12001,
-   "ev": 5337,
-   "minutes": 30341,
-   "avgDur": 338,
-   "avgPct": 38.63,
-   "shares": 45,
-   "subs": 15,
-   "subsLost": 2,
-   "traffic": {
-    "SUBSCRIBER": 71.4,
-    "RELATED_VIDEO": 14.8,
-    "YT_SEARCH": 9.3,
-    "YT_CHANNEL": 1.0,
-    "NO_LINK_OTHER": 1.0,
-    "NOTIFICATION": 0.8,
-    "YT_OTHER_PAGE": 0.8,
-    "END_SCREEN": 0.3,
-    "PLAYLIST": 0.2,
-    "EXT_URL": 0.2,
-    "SHORTS_CONTENT_LINKS": 0.0,
-    "HASHTAGS": 0.0
-   },
-   "subscribedViews": 46.7,
-   "subscribedWatch": 64.9,
-   "age": {
-    "25-34": 13.9,
-    "35-44": 26.7,
-    "45-54": 29.1,
-    "55-64": 20.9,
-    "65-": 9.4
-   },
-   "female": 11.0,
-   "age45": 59.4,
-   "age35_54": 55.8,
-   "device": {
-    "MOBILE": 51.8,
-    "DESKTOP": 21.5,
-    "TV": 19.2,
-    "TABLET": 7.5
-   },
-   "search": [
-    [
-     "日月光",
-     589
-    ],
-    [
-     "南亞科",
-     171
-    ],
-    [
-     "南亞",
-     81
-    ],
-    [
-     "美好證券",
-     68
-    ],
-    [
-     "amd stock analysis today",
-     7
-    ],
-    [
-     "晶呈科技",
-     4
-    ],
-    [
-     "竹陞科技",
-     3
-    ],
-    [
-     "美好",
-     3
-    ]
-   ],
-   "related": [
-    [
-     "魏哲家預告 2027 年轉趨審慎！消費性產品掉隊，明年台積電全靠 AI 一個人撐？｜2026/10/16 (五）",
-     "美好證券 Good Finance",
-     122
-    ],
-    [
-     "歐積電年產 48 萬片算小廠？捷克爭取台灣合作 AI 半導體橋樑，為何最先爆發的竟然是航空與物流？｜2026/10/20",
-     "美好證券 Good Finance",
-     62
-    ],
-    [
-     "宣稱比三星快兩年量產 4F²！長鑫存儲殺出重圍，全球記憶體股急跌背後怕什麼？｜2026/10/14 (三）",
-     "美好證券 Good Finance",
-     59
-    ],
-    [
-     "大立光說不可行、友達打臉稱誤解！Micro LED 到底能不能卡進 AI 的 CPO 賽道？｜2026/10/19 (一",
-     "美好證券 Good Finance",
-     55
-    ],
-    [
-     "目標價上看 800 元、EPS 預估卻差了三倍！法人幫南亞科估價，這次到底在吵什麼？",
-     "美好證券 Good Finance",
-     55
-    ],
-    [
-     "2026/10/13(二)記憶體重挫 買股趁現在?美債殖利率突破5% AI巨頭反而加速舉債？【早晨財經速解讀】",
-     "游庭皓的財經皓角",
-     45
-    ]
-   ],
-   "ret30s": 66.8,
-   "ret25": 48.2,
-   "ret50": 43.3,
-   "ret75": 34.0,
-   "ret95": 30.0
-  },
-  "nyNC4vGZmW0": {
-   "show": "Good Morning 美好",
-   "pub": "2026-10-12",
-   "title": "黃仁勳砸 300 億加碼 Figure！槓上馬斯克 Optimus 萬台大產能，",
-   "dur": 936,
-   "public": 17902,
-   "likes": 207,
-   "comments": 16,
-   "views": 17901,
-   "ev": 7824,
-   "minutes": 44961,
-   "avgDur": 341,
-   "avgPct": 36.52,
-   "shares": 74,
-   "subs": 20,
-   "subsLost": 1,
-   "traffic": {
-    "SUBSCRIBER": 84.8,
-    "RELATED_VIDEO": 9.0,
-    "YT_SEARCH": 2.5,
-    "NO_LINK_OTHER": 0.9,
-    "NOTIFICATION": 0.7,
-    "YT_OTHER_PAGE": 0.7,
-    "YT_CHANNEL": 0.6,
-    "PLAYLIST": 0.3,
-    "EXT_URL": 0.2,
-    "END_SCREEN": 0.1,
-    "SHORTS_CONTENT_LINKS": 0.0
-   },
-   "subscribedViews": 38.5,
-   "subscribedWatch": 59.3,
-   "age": {
-    "18-24": 0.5,
-    "25-34": 10.1,
-    "35-44": 19.1,
-    "45-54": 27.2,
-    "55-64": 25.8,
-    "65-": 17.4
-   },
-   "female": 9.3,
-   "age45": 70.4,
-   "age35_54": 46.3,
-   "device": {
-    "MOBILE": 53.0,
-    "DESKTOP": 21.6,
-    "TV": 17.0,
-    "TABLET": 8.3
-   },
-   "search": [
-    [
-     "馬斯克",
-     73
-    ],
-    [
-     "美好證券",
-     43
-    ],
-    [
-     "黃仁勳",
-     19
-    ],
-    [
-     "台星科",
-     18
-    ],
-    [
-     "力成",
-     14
-    ],
-    [
-     "日月光",
-     12
-    ],
-    [
-     "京元電",
-     9
-    ],
-    [
-     "雙鴻",
-     8
-    ]
-   ],
-   "related": [
-    [
-     "日月光單月狂吞 881 億創新高、市值衝 3.4 兆！天價股價背後，真正狂飆的業務是哪塊？｜2026/10/13 (二）",
-     "美好證券 Good Finance",
-     46
-    ],
-    [
-     "2026/10/12(一)美俄協議 壓得住油價?中東打不垮經濟 卻拖垮債市?【早晨財經速解讀】",
-     "游庭皓的財經皓角",
-     35
-    ],
-    [
-     "股市溫水煮青蛙? 風向變了? 美337調查突襲! 外資賣散戶接，台股一觸即發！友達、台塑、台泥、陽明、台積電、輝達、財經",
-     "宏爺講股",
-     31
-    ],
-    [
-     "微軟Google輝達都需要台灣！美專家：關鍵貢獻卻少被看見｜中央社影音新聞",
-     "中央社",
-     30
-    ],
-    [
-     "【股票】PCB漲價紅利快結束？明年飆股大洗牌！廖婉婷點名2檔潛力股！ft. 廖婉婷｜下班經濟學790｜謝哲青、張珈瑄",
-     "風傳媒 The Storm Media",
-     26
-    ],
-    [
-     "宣稱比三星快兩年量產 4F²！長鑫存儲殺出重圍，全球記憶體股急跌背後怕什麼？｜2026/10/14 (三）",
-     "美好證券 Good Finance",
-     20
-    ]
-   ],
-   "ret30s": 64.5,
-   "ret25": 45.0,
-   "ret50": 38.2,
-   "ret75": 32.1,
-   "ret95": 27.7
-  },
   "44mxk7UgAsI": {
    "show": "Good Morning 美好",
    "pub": "2026-05-09",
    "title": "領股息還是求成長？ Allen 深度解析：0050 與 0056 是人生進度選擇",
    "dur": 987,
-   "public": 69360,
-   "likes": 1334,
+   "public": 69670,
+   "likes": 1337,
    "comments": 94,
-   "views": 69247,
-   "ev": 65186,
-   "minutes": 403250,
-   "avgDur": 370,
-   "avgPct": 37.58,
-   "shares": 1917,
+   "views": 69509,
+   "ev": 65304,
+   "minutes": 404147,
+   "avgDur": 371,
+   "avgPct": 37.6,
+   "shares": 1921,
    "subs": 721,
    "subsLost": 5,
    "traffic": {
     "SUBSCRIBER": 55.1,
-    "RELATED_VIDEO": 33.4,
+    "RELATED_VIDEO": 33.3,
     "EXT_URL": 4.3,
-    "YT_SEARCH": 2.4,
+    "YT_SEARCH": 2.5,
     "NO_LINK_OTHER": 1.8,
     "YT_OTHER_PAGE": 1.3,
     "YT_CHANNEL": 0.8,
@@ -3819,7 +3930,7 @@
     "HASHTAGS": 0.0
    },
    "subscribedViews": 10.3,
-   "subscribedWatch": 11.4,
+   "subscribedWatch": 11.3,
    "age": {
     "18-24": 0.2,
     "25-34": 8.7,
@@ -3840,7 +3951,7 @@
    "search": [
     [
      "0056",
-     538
+     543
     ],
     [
      "0050",
@@ -3852,11 +3963,11 @@
     ],
     [
      "美好證券",
-     112
+     114
     ],
     [
      "0050 vs 0056",
-     52
+     58
     ],
     [
      "0056 vs 0050",
@@ -3880,12 +3991,12 @@
     [
      "用 #0056 還是 #0050 存退休金好？啥！0050買在200元也不用擔心🤔單筆投資買在最高價vs定期定額誰的績效",
      "投資嗨什麼",
-     837
+     841
     ],
     [
      "【存股看過來】009816再上新高！續抱還是先停利？009816跟0050誰才真正囊括台股冠軍？ ft. 李柏鋒｜EP3",
      "美好證券 Good Finance",
-     680
+     681
     ],
     [
      "為何你買ETF還是賠？9成散戶都犯的4個致命錯誤",
@@ -3895,7 +4006,7 @@
     [
      "退休族買0050還是0056？樂活大叔施昇輝：先留2～3年生活費，再這樣配置！",
      "簡簡單",
-     487
+     490
     ],
     [
      "🚩【吳淡如】投三年0050、0056及00878，究竟哪一檔ETF獲利最漂亮？",
@@ -3914,19 +4025,19 @@
    "pub": "2026-05-29",
    "title": "友達小股東犀利提問：沒 P 沒 O 怎麼做 CPO？彭双浪：載板才是關鍵！送樣進",
    "dur": 926,
-   "public": 54795,
+   "public": 54831,
    "likes": 755,
    "comments": 56,
-   "views": 54776,
-   "ev": 52505,
-   "minutes": 227324,
+   "views": 54816,
+   "ev": 52517,
+   "minutes": 227376,
    "avgDur": 259,
    "avgPct": 28.04,
    "shares": 887,
    "subs": 455,
    "subsLost": 4,
    "traffic": {
-    "SUBSCRIBER": 57.1,
+    "SUBSCRIBER": 57.2,
     "RELATED_VIDEO": 23.8,
     "EXT_URL": 7.7,
     "YT_SEARCH": 6.6,
@@ -3960,11 +4071,11 @@
    "search": [
     [
      "友達",
-     2266
+     2271
     ],
     [
      "富采",
-     148
+     147
     ],
     [
      "cpo",
@@ -3976,7 +4087,7 @@
     ],
     [
      "友達光電",
-     57
+     56
     ],
     [
      "友達股東會",
@@ -4034,19 +4145,19 @@
    "pub": "2026-05-11",
    "title": "面板廠變身封裝巨頭？台積電傳聯手群創攻 FOPLP！洪進揚：群創已站上先進封裝第",
    "dur": 996,
-   "public": 49098,
+   "public": 49167,
    "likes": 1139,
    "comments": 41,
-   "views": 49084,
-   "ev": 48405,
-   "minutes": 265917,
+   "views": 49139,
+   "ev": 48430,
+   "minutes": 266003,
    "avgDur": 329,
-   "avgPct": 33.09,
+   "avgPct": 33.08,
    "shares": 1590,
    "subs": 959,
    "subsLost": 8,
    "traffic": {
-    "SUBSCRIBER": 60.6,
+    "SUBSCRIBER": 60.7,
     "RELATED_VIDEO": 27.9,
     "YT_SEARCH": 3.4,
     "NO_LINK_OTHER": 3.0,
@@ -4154,22 +4265,22 @@
    "pub": "2026-05-23",
    "title": "00403A 破發慘案！近百萬人套牢：揭秘主動型 ETF 的 3 大致命風險，別",
    "dur": 1072,
-   "public": 50125,
-   "likes": 791,
+   "public": 50191,
+   "likes": 792,
    "comments": 212,
-   "views": 50097,
-   "ev": 47116,
-   "minutes": 267799,
+   "views": 50180,
+   "ev": 47160,
+   "minutes": 267997,
    "avgDur": 340,
-   "avgPct": 31.8,
-   "shares": 580,
+   "avgPct": 31.790000000000003,
+   "shares": 581,
    "subs": 264,
    "subsLost": 13,
    "traffic": {
-    "SUBSCRIBER": 71.3,
+    "SUBSCRIBER": 71.4,
     "RELATED_VIDEO": 19.5,
-    "YT_SEARCH": 1.8,
     "YT_CHANNEL": 1.8,
+    "YT_SEARCH": 1.8,
     "NO_LINK_OTHER": 1.8,
     "YT_OTHER_PAGE": 1.2,
     "NOTIFICATION": 1.2,
@@ -4199,7 +4310,7 @@
    "search": [
     [
      "00403a",
-     279
+     280
     ],
     [
      "00407a",
@@ -4262,7 +4373,7 @@
      102
     ]
    ],
-   "ret30s": 68.5,
+   "ret30s": 68.4,
    "ret25": 40.6,
    "ret50": 31.7,
    "ret75": 25.2,
@@ -4273,12 +4384,12 @@
    "pub": "2026-05-15",
    "title": "台積電宣布 COUPE 今年量產：解析「AI 三層蛋糕」概念，張曉強預言 203",
    "dur": 1028,
-   "public": 47020,
+   "public": 47038,
    "likes": 1023,
    "comments": 48,
-   "views": 47012,
-   "ev": 46067,
-   "minutes": 275115,
+   "views": 47026,
+   "ev": 46075,
+   "minutes": 275157,
    "avgDur": 358,
    "avgPct": 34.85,
    "shares": 1180,
@@ -4323,7 +4434,7 @@
     ],
     [
      "coupe",
-     268
+     270
     ],
     [
      "台積電技術論壇",
@@ -4391,137 +4502,137 @@
   "3-p35lkvmlo": {
    "show": "Good Invest 美好投資",
    "pub": "2026-11-20",
-   "title": "台股四月以來最低點，續抱0050還是盡快止損？ ft. 李柏鋒｜EP38 #00",
+   "title": "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #",
    "dur": 1338,
-   "public": 47306,
-   "likes": 401,
+   "public": 50298,
+   "likes": 416,
    "comments": 45,
-   "views": 37240,
-   "ev": 19123,
-   "minutes": 117260,
-   "avgDur": 340,
-   "avgPct": 25.46,
-   "shares": 233,
-   "subs": 60,
-   "subsLost": 3,
+   "views": 49161,
+   "ev": 24442,
+   "minutes": 149944,
+   "avgDur": 342,
+   "avgPct": 25.590000000000003,
+   "shares": 300,
+   "subs": 79,
+   "subsLost": 4,
    "traffic": {
-    "SUBSCRIBER": 75.5,
-    "RELATED_VIDEO": 19.9,
+    "SUBSCRIBER": 75.4,
+    "RELATED_VIDEO": 19.6,
     "NO_LINK_OTHER": 1.2,
-    "YT_SEARCH": 1.0,
+    "YT_SEARCH": 1.2,
     "YT_OTHER_PAGE": 0.9,
-    "YT_CHANNEL": 0.5,
+    "YT_CHANNEL": 0.7,
     "PLAYLIST": 0.5,
-    "NOTIFICATION": 0.4,
+    "NOTIFICATION": 0.3,
     "EXT_URL": 0.2,
     "END_SCREEN": 0.0
    },
-   "subscribedViews": 23.0,
-   "subscribedWatch": 26.2,
+   "subscribedViews": 21.7,
+   "subscribedWatch": 25.3,
    "age": {
-    "18-24": 0.7,
-    "25-34": 10.1,
-    "35-44": 23.8,
-    "45-54": 35.1,
-    "55-64": 22.9,
-    "65-": 7.4
+    "18-24": 0.5,
+    "25-34": 10.7,
+    "35-44": 24.7,
+    "45-54": 35.0,
+    "55-64": 22.0,
+    "65-": 7.0
    },
-   "female": 27.4,
-   "age45": 65.4,
-   "age35_54": 58.9,
+   "female": 27.0,
+   "age45": 64.0,
+   "age35_54": 59.7,
    "device": {
-    "MOBILE": 48.0,
-    "TV": 23.7,
-    "DESKTOP": 16.8,
-    "TABLET": 11.5
+    "MOBILE": 48.3,
+    "TV": 22.2,
+    "DESKTOP": 18.1,
+    "TABLET": 11.4
    },
    "search": [
     [
-     "0050",
-     49
+     "009826",
+     103
     ],
     [
-     "009826",
-     37
+     "0050",
+     82
     ],
     [
      "美好證券",
-     30
+     47
+    ],
+    [
+     "李柏鋒",
+     12
     ],
     [
      "0050還可以買嗎",
      9
     ],
     [
-     "台股",
-     6
+     "vt",
+     9
     ],
     [
-     "vt",
-     5
+     "台股",
+     7
     ],
     [
      "vt etf",
-     4
-    ],
-    [
-     "glb",
-     3
+     5
     ]
    ],
    "related": [
     [
-     "台股暴跌、股魚破年線進場加碼。國安基金救市勝率88.88%，但根據歷史紀錄，短線仍可能再跌20%？除了台積電、國安基金最",
-     "Smart智富月刊",
-     218
-    ],
-    [
      "高股息、主動式ETF、正二怎麼看？解析ETF投資五大迷思｜周冠男專訪 EP2",
      "富邦證券",
-     212
+     268
+    ],
+    [
+     "台股暴跌、股魚破年線進場加碼。國安基金救市勝率88.88%，但根據歷史紀錄，短線仍可能再跌20%？除了台積電、國安基金最",
+     "Smart智富月刊",
+     255
     ],
     [
      "台股急殺回吐獲利！股市賺到的錢怎麼花？郝哥拆解心理帳戶與沉沒成本陷阱：即刻止損才能裝入未來幸福 解鎖從賺錢存錢到花錢的致",
      "工商時報",
-     191
+     230
     ],
     [
      "AI 泡沫開始破了？股市大跌，現在該買、該賣，還是再等等？",
      "清流君",
-     142
+     156
+    ],
+    [
+     "主動式ETF股災壓力測試！一個月跌超過三成，今年報酬全吐回去，該停損嗎？  《雅筑會客室》EP71｜林奇芬、張雅筑",
+     "永豐金證券",
+     141
     ],
     [
      "台股創1990年最大單週跌幅！史詩級崩盤到底該怎麼做？這部影片真的會救到你｜老簡講股",
      "老簡講股 l 簡之隊",
-     110
-    ],
-    [
-     "0050越跌越買 資產卻縮水? 避開3禁忌! 退休金翻400% ft. 超馬芭樂【 小宇宙大爆發 】",
-     "小宇宙大爆發",
-     108
+     124
     ]
    ],
-   "ret30s": 68.1,
+   "ret30s": 67.6,
    "ret25": 33.0,
-   "ret50": 24.5,
-   "ret75": 21.2,
-   "ret95": 18.2
+   "ret50": 24.8,
+   "ret75": 21.5,
+   "ret95": 18.3
   },
   "Pizxa8HVRWI": {
    "show": "Good Invest 美好投資",
    "pub": "2026-10-30",
    "title": "政治就是影響投資的最大因素，你還能買美債嗎？  ft. 債券天后 顧姐｜EP37",
    "dur": 2521,
-   "public": 110737,
-   "likes": 1151,
+   "public": 112450,
+   "likes": 1158,
    "comments": 127,
-   "views": 110389,
-   "ev": 47302,
-   "minutes": 424299,
-   "avgDur": 534,
-   "avgPct": 21.21,
-   "shares": 1052,
-   "subs": 878,
+   "views": 111780,
+   "ev": 47711,
+   "minutes": 427383,
+   "avgDur": 533,
+   "avgPct": 21.17,
+   "shares": 1057,
+   "subs": 882,
    "subsLost": 14,
    "traffic": {
     "SUBSCRIBER": 84.1,
@@ -4539,25 +4650,25 @@
    "subscribedWatch": 30.5,
    "age": {
     "18-24": 0.6,
-    "25-34": 14.4,
+    "25-34": 14.3,
     "35-44": 29.2,
-    "45-54": 30.4,
+    "45-54": 30.6,
     "55-64": 18.7,
     "65-": 6.8
    },
    "female": 15.9,
-   "age45": 55.9,
-   "age35_54": 59.6,
+   "age45": 56.1,
+   "age35_54": 59.8,
    "device": {
-    "MOBILE": 54.1,
+    "MOBILE": 54.0,
     "DESKTOP": 20.7,
-    "TV": 17.4,
+    "TV": 17.5,
     "TABLET": 7.9
    },
    "search": [
     [
      "美好證券",
-     223
+     231
     ],
     [
      "美國選舉",
@@ -4597,7 +4708,7 @@
     [
      "AI Agent新賽局 簡立峰：全球掀五變革",
      "經濟日報EDN",
-     132
+     133
     ],
     [
      "每次股灾之前，富豪都在悄悄做这件事! 今年他们现金只剩7%, 19年来最低! 巴菲特指标比2000年泡沫还高! 普通人这",
@@ -4607,7 +4718,7 @@
     [
      "美股暴跌，你心慌了嗎？如果你現在正在套牢，請先把這支影片看完！ #intel #google  #比特幣",
      "Chief PaPa 張志雲",
-     130
+     131
     ],
     [
      "谷歌亞馬遜現金流災難　Anthropic IPO能救AI？｜#黃斐瑜｜#游庭皓｜#金臨天下 20261031 美股金週報",
@@ -4615,35 +4726,35 @@
      114
     ],
     [
-     "【下班國際線】外資狂賣台積電！台股5萬點卡關該賣嗎？張錫：這一年上看5000元！ft.張錫｜Ep.74｜路怡珍 @The",
-     "風傳媒 The Storm Media",
-     102
+     "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李維仁會計師｜EP4",
+     "美好證券 Good Finance",
+     106
     ]
    ],
    "ret30s": 59.0,
    "ret25": 28.9,
    "ret50": 22.6,
    "ret75": 16.8,
-   "ret95": 15.9
+   "ret95": 15.8
   },
   "KF0VLj1dNhk": {
    "show": "Good Invest 美好投資",
    "pub": "2026-09-01",
    "title": "AI資本支出喊停，會發生什麼事？為什麼會影響台灣公司的股價？  ｜EP36 #A",
    "dur": 1308,
-   "public": 10914,
+   "public": 10995,
    "likes": 139,
    "comments": 19,
-   "views": 10899,
-   "ev": 4105,
-   "minutes": 30254,
-   "avgDur": 438,
-   "avgPct": 33.55,
+   "views": 10948,
+   "ev": 4115,
+   "minutes": 30361,
+   "avgDur": 439,
+   "avgPct": 33.58,
    "shares": 67,
    "subs": 11,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 77.1,
+    "SUBSCRIBER": 77.2,
     "RELATED_VIDEO": 8.5,
     "YT_CHANNEL": 6.0,
     "YT_SEARCH": 1.9,
@@ -4654,8 +4765,8 @@
     "NOTIFICATION": 0.9,
     "EXT_URL": 0.4
    },
-   "subscribedViews": 53.7,
-   "subscribedWatch": 69.2,
+   "subscribedViews": 53.5,
+   "subscribedWatch": 69.1,
    "age": {
     "25-34": 16.8,
     "35-44": 27.8,
@@ -4668,14 +4779,14 @@
    "age35_54": 56.5,
    "device": {
     "MOBILE": 49.5,
-    "DESKTOP": 28.1,
-    "TV": 16.5,
+    "DESKTOP": 28.0,
+    "TV": 16.6,
     "TABLET": 6.0
    },
    "search": [
     [
      "美好證券",
-     63
+     64
     ],
     [
      "美好金融",
@@ -4715,7 +4826,7 @@
     [
      "看好0050長期會漲，就是看好正2？投資0050還是631L好？聊聊正2  ft. 李柏鋒｜EP35 #00631L #",
      "美好證券 Good Finance",
-     75
+     77
     ],
     [
      "功耗衝上 4,000 瓦傳統水冷會爆！為何台積電登高一呼喊出「微流道」AI 冷革命？｜2026/09/02 (三)",
@@ -4738,7 +4849,7 @@
      19
     ]
    ],
-   "ret30s": 61.4,
+   "ret30s": 61.5,
    "ret25": 42.7,
    "ret50": 36.5,
    "ret75": 31.2,
@@ -4749,19 +4860,19 @@
    "pub": "2026-08-13",
    "title": "看好0050長期會漲，就是看好正2？投資0050還是631L好？聊聊正2  ft",
    "dur": 1420,
-   "public": 102021,
-   "likes": 1162,
-   "comments": 187,
-   "views": 101424,
-   "ev": 75262,
-   "minutes": 583693,
+   "public": 103243,
+   "likes": 1169,
+   "comments": 189,
+   "views": 102610,
+   "ev": 75824,
+   "minutes": 588506,
    "avgDur": 464,
-   "avgPct": 32.69,
-   "shares": 1372,
-   "subs": 511,
+   "avgPct": 32.7,
+   "shares": 1388,
+   "subs": 514,
    "subsLost": 7,
    "traffic": {
-    "SUBSCRIBER": 57.5,
+    "SUBSCRIBER": 57.6,
     "RELATED_VIDEO": 31.3,
     "YT_SEARCH": 4.5,
     "NO_LINK_OTHER": 2.3,
@@ -4780,35 +4891,35 @@
     "18-24": 0.8,
     "25-34": 16.4,
     "35-44": 31.1,
-    "45-54": 32.3,
+    "45-54": 32.4,
     "55-64": 15.8,
     "65-": 3.6
    },
-   "female": 23.3,
-   "age45": 51.7,
-   "age35_54": 63.4,
+   "female": 23.4,
+   "age45": 51.8,
+   "age35_54": 63.5,
    "device": {
-    "MOBILE": 55.9,
+    "MOBILE": 55.8,
     "DESKTOP": 19.7,
-    "TV": 16.5,
-    "TABLET": 7.9
+    "TV": 16.6,
+    "TABLET": 7.8
    },
    "search": [
     [
      "正2",
-     718
+     729
     ],
     [
      "0050正2",
-     572
+     573
     ],
     [
      "00631l",
-     488
+     494
     ],
     [
      "00685l",
-     429
+     434
     ],
     [
      "0050",
@@ -4816,7 +4927,7 @@
     ],
     [
      "正二",
-     162
+     166
     ],
     [
      "美好證券",
@@ -4831,22 +4942,22 @@
     [
      "【存股看過來】009816再上新高！續抱還是先停利？009816跟0050誰才真正囊括台股冠軍？ ft. 李柏鋒｜EP3",
      "美好證券 Good Finance",
-     1013
+     1021
     ],
     [
      "賣0050改買正二？台股正二未來10萬路徑分析",
      "清流君",
-     1009
+     1015
     ],
     [
      "【錢鏡你家】0050、台積電、0050正2怎麼選？教授用12年數據揭答ft.北科大教授 吳牧恩",
      "鏡發財",
-     556
+     574
     ],
     [
      "0050正二同期績效勝0050四倍！定期定額長存必賺？用0050正二搭配現金效果最好！怎麼搭？！EP173 ft.股魚《",
      "投資嗨什麼",
-     490
+     495
     ],
     [
      "跑不贏0050，009826有必要買？4個說服我的理由。",
@@ -4859,7 +4970,7 @@
      369
     ]
    ],
-   "ret30s": 63.0,
+   "ret30s": 63.1,
    "ret25": 42.6,
    "ret50": 36.8,
    "ret75": 30.0,
@@ -4870,25 +4981,25 @@
    "pub": "2026-07-08",
    "title": "【主動式ETF】需求震盪，就是長線買點？  ft. 李柏鋒｜EP34 #0098",
    "dur": 2021,
-   "public": 59417,
+   "public": 59702,
    "likes": 769,
    "comments": 68,
-   "views": 59219,
-   "ev": 51323,
-   "minutes": 474615,
-   "avgDur": 554,
-   "avgPct": 27.43,
-   "shares": 649,
+   "views": 59561,
+   "ev": 51438,
+   "minutes": 475246,
+   "avgDur": 553,
+   "avgPct": 27.399999999999995,
+   "shares": 650,
    "subs": 364,
    "subsLost": 9,
    "traffic": {
-    "SUBSCRIBER": 59.3,
-    "RELATED_VIDEO": 31.2,
+    "SUBSCRIBER": 59.5,
+    "RELATED_VIDEO": 31.1,
     "NO_LINK_OTHER": 2.1,
     "YT_CHANNEL": 2.0,
     "YT_SEARCH": 1.6,
     "YT_OTHER_PAGE": 1.5,
-    "PLAYLIST": 1.1,
+    "PLAYLIST": 1.0,
     "EXT_URL": 0.5,
     "END_SCREEN": 0.4,
     "NOTIFICATION": 0.3,
@@ -4908,8 +5019,8 @@
    "age45": 71.3,
    "age35_54": 48.9,
    "device": {
-    "MOBILE": 54.1,
-    "TV": 18.8,
+    "MOBILE": 54.0,
+    "TV": 18.9,
     "DESKTOP": 17.2,
     "TABLET": 9.9
    },
@@ -4920,15 +5031,15 @@
     ],
     [
      "美好證券",
-     149
+     151
     ],
     [
      "00981a",
-     135
+     136
     ],
     [
      "李柏鋒",
-     49
+     54
     ],
     [
      "0050還可以買嗎",
@@ -4951,17 +5062,17 @@
     [
      "【存股看過來】009816再上新高！續抱還是先停利？009816跟0050誰才真正囊括台股冠軍？ ft. 李柏鋒｜EP3",
      "美好證券 Good Finance",
-     2225
+     2234
     ],
     [
      "看好0050長期會漲，就是看好正2？投資0050還是631L好？聊聊正2  ft. 李柏鋒｜EP35 #00631L #",
      "美好證券 Good Finance",
-     788
+     790
     ],
     [
      "【ETF總集篇】股價再創新高，今天就是購買0050的好時機？0050這樣買才對 ft. 李柏鋒 | EP30 #0050",
      "美好證券 Good Finance",
-     589
+     592
     ],
     [
      "工程師投資10年後，只留下0050、台積電跟美光？羅潘的配置邏輯｜ft.羅潘x羅盤｜日薪八百窮學徒",
@@ -4990,19 +5101,19 @@
    "pub": "2026-05-05",
    "title": "【存股看過來】009816再上新高！續抱還是先停利？009816跟0050誰才真",
    "dur": 1525,
-   "public": 355719,
-   "likes": 2988,
+   "public": 357983,
+   "likes": 2994,
    "comments": 228,
-   "views": 354690,
-   "ev": 312755,
-   "minutes": 2455975,
+   "views": 356771,
+   "ev": 313815,
+   "minutes": 2464317,
    "avgDur": 470,
-   "avgPct": 30.870000000000005,
-   "shares": 5409,
-   "subs": 2475,
+   "avgPct": 30.86,
+   "shares": 5425,
+   "subs": 2481,
    "subsLost": 23,
    "traffic": {
-    "SUBSCRIBER": 55.7,
+    "SUBSCRIBER": 55.8,
     "RELATED_VIDEO": 33.4,
     "YT_SEARCH": 4.9,
     "NO_LINK_OTHER": 1.9,
@@ -5029,14 +5140,14 @@
    "age35_54": 50.7,
    "device": {
     "MOBILE": 53.6,
-    "TV": 18.4,
+    "TV": 18.5,
     "DESKTOP": 18.4,
     "TABLET": 9.5
    },
    "search": [
     [
      "009816",
-     11065
+     11117
     ],
     [
      "0050",
@@ -5052,11 +5163,11 @@
     ],
     [
      "周冠男",
-     122
+     129
     ],
     [
      "009816 0050",
-     120
+     121
     ],
     [
      "00405a",
@@ -5064,43 +5175,43 @@
     ],
     [
      "006208",
-     86
+     88
     ]
    ],
    "related": [
     [
      "今年最紅ETF新兵 009816 VS 00403A，誰勝出？0050大哥笑而不語｜峰哥｜Smart智富．投資的一千零一",
      "Smart智富月刊",
-     2302
+     2305
     ],
     [
      "0050還是009816 ? 股添樂拆解它隱藏優勢｜楚狂人 ft. 證券分析師 股添樂｜財富狂犇｜玩股網20260404",
      "玩股網楚狂人",
-     1974
+     1981
     ],
     [
      "買0050就夠了？009816恐打回原型？0056害你領無退休金？【#財經鈔能力】｜20260309 趙慶翔 ft.清流",
      "TVBS財經",
-     1575
+     1593
     ],
     [
      "漲太慢！他問手上00919該「全換009816」？　凱基台灣TOP50成績好驚人｜懶錢包LazyWallet",
      "懶錢包 Lazy Wallet",
-     1470
+     1472
     ],
     [
      "看好0050長期會漲，就是看好正2？投資0050還是631L好？聊聊正2  ft. 李柏鋒｜EP35 #00631L #",
      "美好證券 Good Finance",
-     1366
+     1368
     ],
     [
-     "領股息還是求成長？ Allen 深度解析：0050 與 0056 是人生進度選擇題。現在的你最適合哪條賽道？",
-     "美好證券 Good Finance",
-     1222
+     "0050分割後又翻倍！現在進場買誰好？0050 vs 009816 大對決：老本別買錯！「這種人」買它賺更多！EP77 ",
+     "投資嗨什麼",
+     1270
     ]
    ],
    "ret30s": 72.2,
-   "ret25": 40.3,
+   "ret25": 40.2,
    "ret50": 33.3,
    "ret75": 25.5,
    "ret95": 22.0
@@ -5110,15 +5221,15 @@
    "pub": "2026-04-16",
    "title": "現金 100 萬到 1000 萬，不同水位該如何佈局避險？Fed真的轉「鷹」了？",
    "dur": 1281,
-   "public": 42569,
+   "public": 42723,
    "likes": 627,
    "comments": 118,
-   "views": 42551,
-   "ev": 40368,
-   "minutes": 298103,
+   "views": 42630,
+   "ev": 40400,
+   "minutes": 298330,
    "avgDur": 442,
    "avgPct": 34.57,
-   "shares": 717,
+   "shares": 718,
    "subs": 503,
    "subsLost": 0,
    "traffic": {
@@ -5128,7 +5239,7 @@
     "YT_CHANNEL": 2.3,
     "YT_OTHER_PAGE": 1.7,
     "PLAYLIST": 1.6,
-    "YT_SEARCH": 1.5,
+    "YT_SEARCH": 1.6,
     "EXT_URL": 0.5,
     "NOTIFICATION": 0.2,
     "END_SCREEN": 0.1
@@ -5219,29 +5330,29 @@
    ],
    "ret30s": 62.6,
    "ret25": 41.1,
-   "ret50": 37.9,
+   "ret50": 37.8,
    "ret75": 32.8,
-   "ret95": 28.6
+   "ret95": 28.7
   },
   "HkDmcyliGgs": {
    "show": "Good Invest 美好投資",
    "pub": "2026-03-10",
    "title": "BlackRock 貝萊德從反對到全力押注！現在連 Nasdaq 都跟上了。RW",
    "dur": 1103,
-   "public": 6427,
+   "public": 6469,
    "likes": 132,
    "comments": 15,
-   "views": 6414,
-   "ev": 6235,
-   "minutes": 30708,
-   "avgDur": 295,
-   "avgPct": 26.780000000000005,
+   "views": 6445,
+   "ev": 6254,
+   "minutes": 30909,
+   "avgDur": 296,
+   "avgPct": 26.88,
    "shares": 131,
    "subs": 42,
    "subsLost": 2,
    "traffic": {
     "SUBSCRIBER": 50.7,
-    "RELATED_VIDEO": 15.6,
+    "RELATED_VIDEO": 15.7,
     "EXT_URL": 8.8,
     "YT_CHANNEL": 8.6,
     "NO_LINK_OTHER": 5.1,
@@ -5250,8 +5361,8 @@
     "YT_OTHER_PAGE": 1.5,
     "NOTIFICATION": 1.2
    },
-   "subscribedViews": 35.0,
-   "subscribedWatch": 44.8,
+   "subscribedViews": 35.1,
+   "subscribedWatch": 45.0,
    "age": {
     "18-24": 2,
     "25-34": 13.3,
@@ -5265,9 +5376,9 @@
    "age35_54": 56.4,
    "device": {
     "MOBILE": 42.5,
-    "DESKTOP": 31.9,
-    "TV": 16.9,
-    "TABLET": 8.7
+    "DESKTOP": 31.7,
+    "TV": 17.1,
+    "TABLET": 8.6
    },
    "search": [
     [
@@ -5335,27 +5446,27 @@
      14
     ]
    ],
-   "ret30s": 62.6,
-   "ret25": 34.3,
-   "ret50": 27.8,
-   "ret75": 22.2,
-   "ret95": 18.9
+   "ret30s": 62.7,
+   "ret25": 34.4,
+   "ret50": 27.9,
+   "ret75": 22.3,
+   "ret95": 19.0
   },
   "fMD7JaI52O0": {
    "show": "Good Invest 美好投資",
    "pub": "2026-02-12",
    "title": "【ETF總集篇】股價再創新高，今天就是購買0050的好時機？0050這樣買才對 ",
    "dur": 1664,
-   "public": 172608,
-   "likes": 2067,
+   "public": 172967,
+   "likes": 2068,
    "comments": 143,
-   "views": 172451,
-   "ev": 168325,
-   "minutes": 1459193,
+   "views": 172790,
+   "ev": 168508,
+   "minutes": 1460891,
    "avgDur": 520,
    "avgPct": 31.25,
-   "shares": 2778,
-   "subs": 1503,
+   "shares": 2779,
+   "subs": 1505,
    "subsLost": 19,
    "traffic": {
     "SUBSCRIBER": 63.1,
@@ -5405,12 +5516,12 @@
      118
     ],
     [
-     "etf",
-     109
+     "李柏鋒",
+     117
     ],
     [
-     "李柏鋒",
-     105
+     "etf",
+     109
     ],
     [
      "009816",
@@ -5429,7 +5540,7 @@
     [
      "【存股看過來】009816再上新高！續抱還是先停利？009816跟0050誰才真正囊括台股冠軍？ ft. 李柏鋒｜EP3",
      "美好證券 Good Finance",
-     2988
+     3003
     ],
     [
      "【股票】台股漲太多？揭單押0050下場？抱3檔ETF資產7年翻倍？ft. 清流君｜下班經濟學687｜謝哲青、路怡珍",
@@ -5439,17 +5550,17 @@
     [
      "【主動式ETF】需求震盪，就是長線買點？  ft. 李柏鋒｜EP34 #00981a #台股 #AI #投資",
      "美好證券 Good Finance",
-     647
+     651
     ],
     [
      "領股息還是求成長？ Allen 深度解析：0050 與 0056 是人生進度選擇題。現在的你最適合哪條賽道？",
      "美好證券 Good Finance",
-     481
+     482
     ],
     [
      "看好0050長期會漲，就是看好正2？投資0050還是631L好？聊聊正2  ft. 李柏鋒｜EP35 #00631L #",
      "美好證券 Good Finance",
-     429
+     437
     ],
     [
      "1股不賣！不敗教主陳重銘「主動式ETF」這樣配教你賺贏大盤！【#賺錢放大術】20260212｜陳重銘、白昀霏｜#寰宇新聞",
@@ -5463,67 +5574,172 @@
    "ret75": 26.0,
    "ret95": 21.0
   },
+  "RwWFKbKzXOU": {
+   "show": "Better Living 美好生活",
+   "pub": "2026-11-26",
+   "title": "投資總是違反人性？睡不好是因為你太努力了！有錢但不快樂你願意嗎？ft. 哇賽心理",
+   "dur": 1265,
+   "public": 46896,
+   "likes": 303,
+   "comments": 7,
+   "views": 7751,
+   "ev": 2881,
+   "minutes": 19862,
+   "avgDur": 383,
+   "avgPct": 30.329999999999995,
+   "shares": 57,
+   "subs": 4,
+   "subsLost": 0,
+   "traffic": {
+    "SUBSCRIBER": 89.5,
+    "RELATED_VIDEO": 6.0,
+    "NO_LINK_OTHER": 1.2,
+    "YT_OTHER_PAGE": 0.8,
+    "NOTIFICATION": 0.8,
+    "YT_SEARCH": 0.6,
+    "YT_CHANNEL": 0.6,
+    "PLAYLIST": 0.4,
+    "EXT_URL": 0.2
+   },
+   "subscribedViews": 35.8,
+   "subscribedWatch": 43.6,
+   "age": {
+    "25-34": 11.5,
+    "35-44": 29.6,
+    "45-54": 36.8,
+    "55-64": 18.2,
+    "65-": 4.1
+   },
+   "female": 23.6,
+   "age45": 59.1,
+   "age35_54": 66.4,
+   "device": {
+    "MOBILE": 49.1,
+    "TV": 22.4,
+    "DESKTOP": 21.0,
+    "TABLET": 7.5
+   },
+   "search": [
+    [
+     "美好證券",
+     14
+    ],
+    [
+     "財富自由",
+     2
+    ],
+    [
+     "kelly tsai",
+     1
+    ],
+    [
+     "郝哥",
+     1
+    ]
+   ],
+   "related": [
+    [
+     "從朋友家打地鋪、比特幣被洗光、炒股被套牢...他悟出「投資奧義」：不管賺賠，生活別跟著股價跑！｜ft.黃鐙輝｜投資改變了",
+     "【CMoney理財寶】官方頻道",
+     34
+    ],
+    [
+     "【又上知識】股災走了嗎?犀利媽也做資產配置，闕老師分析資產配置的秘訣。",
+     "又上財經學院",
+     14
+    ],
+    [
+     "師父商學院 EP85 - 吳淡如談 2027 投資佈局，新的生意機會、陷阱在哪裡？該買房還是買 ETF？ft.人生實用商",
+     "陳修平的師父商學院",
+     12
+    ],
+    [
+     "2026/11/27(五)外資大賣3.4兆選後大盤 還護得住嗎? 華爾街多空論戰 抄底還是逃命？【早晨財經速解讀】",
+     "游庭皓的財經皓角",
+     9
+    ],
+    [
+     "川普親赴台積電亞利桑那廠擴建典禮！卻喊關稅200%，給保護傘還是開帳單？｜2026/11/26 (四）",
+     "美好證券 Good Finance",
+     7
+    ],
+    [
+     "外資遲早認錯？台積電照拚5000 仁勳之亂撿甜價 神山、發哥先搶誰？世芯KY、奇鋐有搞頭《鈔錢部署》盧燕俐 ft.張錫 ",
+     "鈔錢部署–華視優選",
+     7
+    ]
+   ],
+   "ret30s": 63.6,
+   "ret25": 39.9,
+   "ret50": 29.4,
+   "ret75": 24.9,
+   "ret95": 20.7
+  },
   "9qOTiDCAQpw": {
    "show": "Better Living 美好生活",
    "pub": "2026-11-12",
    "title": "投資 10 年輸給定存！30、40、50 理財建議！退休準備你從第一步就想錯了！",
    "dur": 1275,
-   "public": 28496,
-   "likes": 193,
+   "public": 32078,
+   "likes": 199,
    "comments": 12,
-   "views": 26407,
-   "ev": 10189,
-   "minutes": 62014,
-   "avgDur": 353,
-   "avgPct": 27.71,
-   "shares": 115,
-   "subs": 21,
+   "views": 30591,
+   "ev": 11671,
+   "minutes": 70435,
+   "avgDur": 346,
+   "avgPct": 27.200000000000003,
+   "shares": 128,
+   "subs": 25,
    "subsLost": 1,
    "traffic": {
-    "SUBSCRIBER": 85.9,
-    "RELATED_VIDEO": 8.1,
-    "YT_CHANNEL": 2.0,
+    "SUBSCRIBER": 85.8,
+    "RELATED_VIDEO": 8.4,
+    "YT_CHANNEL": 1.8,
     "NO_LINK_OTHER": 1.2,
-    "PLAYLIST": 0.7,
+    "PLAYLIST": 0.8,
     "YT_OTHER_PAGE": 0.7,
     "EXT_URL": 0.6,
     "YT_SEARCH": 0.4,
     "NOTIFICATION": 0.2,
     "SHORTS_CONTENT_LINKS": 0.0
    },
-   "subscribedViews": 22.6,
-   "subscribedWatch": 28.9,
+   "subscribedViews": 20.5,
+   "subscribedWatch": 27.0,
    "age": {
-    "25-34": 9.4,
-    "35-44": 31.5,
-    "45-54": 42.6,
-    "55-64": 16.6
+    "25-34": 9.0,
+    "35-44": 30.2,
+    "45-54": 43.9,
+    "55-64": 16.8
    },
-   "female": 30.4,
-   "age45": 59.2,
+   "female": 30.9,
+   "age45": 60.7,
    "age35_54": 74.1,
    "device": {
-    "MOBILE": 52.2,
-    "DESKTOP": 20.6,
-    "TV": 18.2,
+    "MOBILE": 50.6,
+    "TV": 20.5,
+    "DESKTOP": 20.0,
     "TABLET": 9.0
    },
    "search": [
     [
      "美好證券",
-     25
+     26
+    ],
+    [
+     "雨果",
+     9
     ],
     [
      "美好金融",
      8
     ],
     [
-     "雨果",
+     "指數化投資",
      6
     ],
     [
-     "指數化投資",
-     5
+     "退休",
+     3
     ],
     [
      "better living",
@@ -5536,65 +5752,61 @@
     [
      "中月半年",
      1
-    ],
-    [
-     "花中有話",
-     1
     ]
    ],
    "related": [
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
      "美好證券 Good Finance",
-     240
-    ],
-    [
-     "定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
-     "美好證券 Good Finance",
-     45
+     544
     ],
     [
      "55 歲我還在學理財！只靠工作收入，退休夠用嗎？我不可能幫孩子理財一輩子！",
      "美好證券 Good Finance",
-     39
+     61
+    ],
+    [
+     "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #0050 #回彈 #抗跌ETF",
+     "美好證券 Good Finance",
+     49
     ],
     [
      "0056 配息從 1.07 元驟降又暴衝 1.72 元！房租菜錢不會打折，靠高股息退休該怎麼活？",
      "美好證券 Good Finance",
-     37
+     38
     ],
     [
      "借300萬買正2 暴跌崩潰了！借錢買股票先搞懂這眉角 TISA與0050都贏高股息ETF│Stay Rich│俞璘ft.",
      "StayRich小資理財藍圖",
-     20
+     21
     ],
     [
      "五十歲退休後段班莫慌！「月存兩萬三」10年逆轉退休金！- 闕又上 劉寶傑《寶傑怎麼說》20261112-2",
      "寶傑點兵／寶傑怎麼說",
-     20
+     21
     ]
    ],
-   "ret30s": 57.0,
-   "ret25": 34.3,
-   "ret50": 28.5,
-   "ret75": 24.7,
-   "ret95": 17.9
+   "ret30s": 56.9,
+   "ret25": 33.5,
+   "ret50": 27.8,
+   "ret75": 23.9,
+   "ret95": 17.4
   },
   "9wNUf_jztmM": {
    "show": "Better Living 美好生活",
    "pub": "2026-09-24",
    "title": "55 歲我還在學理財！只靠工作收入，退休夠用嗎？我不可能幫孩子理財一輩子！",
    "dur": 536,
-   "public": 109338,
-   "likes": 570,
+   "public": 110413,
+   "likes": 569,
    "comments": 62,
-   "views": 108832,
-   "ev": 42858,
-   "minutes": 143290,
+   "views": 109966,
+   "ev": 43184,
+   "minutes": 144319,
    "avgDur": 196,
-   "avgPct": 36.7,
-   "shares": 504,
-   "subs": 141,
+   "avgPct": 36.66,
+   "shares": 505,
+   "subs": 142,
    "subsLost": 5,
    "traffic": {
     "SUBSCRIBER": 85.0,
@@ -5609,7 +5821,7 @@
     "SHORTS_CONTENT_LINKS": 0.0,
     "END_SCREEN": 0.0
    },
-   "subscribedViews": 11.0,
+   "subscribedViews": 10.9,
    "subscribedWatch": 14.2,
    "age": {
     "18-24": 0.4,
@@ -5631,7 +5843,7 @@
    "search": [
     [
      "美好證券",
-     201
+     204
     ],
     [
      "工作收入",
@@ -5666,7 +5878,7 @@
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
      "美好證券 Good Finance",
-     4133
+     4168
     ],
     [
      "中了1,000萬還是要上班？你對工作還有熱情嗎？年輕世代為何都在瘋半退休？【聽你這young說】｜台新證券",
@@ -5694,10 +5906,10 @@
      42
     ]
    ],
-   "ret30s": 64.8,
-   "ret25": 45.8,
-   "ret50": 35.2,
-   "ret75": 29.6,
+   "ret30s": 64.7,
+   "ret25": 45.7,
+   "ret50": 35.1,
+   "ret75": 29.5,
    "ret95": 25.7
   },
   "oj17_P9Z6_U": {
@@ -5705,26 +5917,26 @@
    "pub": "2026-08-27",
    "title": "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
    "dur": 831,
-   "public": 873115,
-   "likes": 2456,
+   "public": 896569,
+   "likes": 2502,
    "comments": 177,
-   "views": 863720,
-   "ev": 349766,
-   "minutes": 1432408,
+   "views": 884921,
+   "ev": 356946,
+   "minutes": 1466645,
    "avgDur": 241,
-   "avgPct": 29.04,
-   "shares": 3807,
-   "subs": 1303,
-   "subsLost": 33,
+   "avgPct": 29.03,
+   "shares": 3872,
+   "subs": 1319,
+   "subsLost": 34,
    "traffic": {
-    "SUBSCRIBER": 94.5,
-    "RELATED_VIDEO": 3.3,
+    "SUBSCRIBER": 94.6,
+    "RELATED_VIDEO": 3.2,
     "NO_LINK_OTHER": 0.7,
     "YT_OTHER_PAGE": 0.4,
     "PLAYLIST": 0.3,
     "YT_SEARCH": 0.3,
     "YT_CHANNEL": 0.2,
-    "EXT_URL": 0.2,
+    "EXT_URL": 0.1,
     "SHORTS_CONTENT_LINKS": 0.1,
     "NOTIFICATION": 0.0,
     "END_SCREEN": 0.0,
@@ -5736,33 +5948,33 @@
    "age": {
     "13-17": 0,
     "18-24": 0.2,
-    "25-34": 6.1,
-    "35-44": 13.0,
-    "45-54": 27.6,
-    "55-64": 35.5,
-    "65-": 17.4
+    "25-34": 6,
+    "35-44": 12.9,
+    "45-54": 27.5,
+    "55-64": 35.7,
+    "65-": 17.7
    },
-   "female": 52.9,
-   "age45": 80.5,
-   "age35_54": 40.6,
+   "female": 53.3,
+   "age45": 80.9,
+   "age35_54": 40.4,
    "device": {
-    "TV": 42.8,
+    "TV": 42.9,
     "MOBILE": 37.3,
-    "DESKTOP": 11.9,
+    "DESKTOP": 11.8,
     "TABLET": 8.0
    },
    "search": [
     [
      "退休",
-     422
+     428
     ],
     [
      "美好證券",
-     230
+     231
     ],
     [
      "退休生活",
-     212
+     219
     ],
     [
      "美好金融",
@@ -5774,7 +5986,7 @@
     ],
     [
      "退休規劃",
-     24
+     27
     ],
     [
      "財富自由",
@@ -5789,7 +6001,7 @@
     [
      "55 歲我還在學理財！只靠工作收入，退休夠用嗎？我不可能幫孩子理財一輩子！",
      "美好證券 Good Finance",
-     641
+     647
     ],
     [
      "52歲、月收8萬，理財專家只給1分? 別再焦慮！中年人的財務翻身術ft.人生底氣教練 郭莉芳｜EP234",
@@ -5799,7 +6011,7 @@
     [
      "普通人變有錢的唯一方法，如何致富的終極秘密？",
      "陳修平的師父商學院",
-     230
+     232
     ],
     [
      "周冠男談校務基金：不投資，就是把風險留給下一代｜投資你來講EP.146｜Feat. 政大商學院 副院長 周冠男 教授",
@@ -5819,7 +6031,7 @@
    ],
    "ret30s": 61.8,
    "ret25": 33.0,
-   "ret50": 28.6,
+   "ret50": 28.5,
    "ret75": 26.9,
    "ret95": 17.5
   },
@@ -5828,22 +6040,22 @@
    "pub": "2026-07-30",
    "title": "45 歲當阿公開始學投資？舉家搬到恆春卻遇上財務危機？！自由地賺錢很重要！fea",
    "dur": 1132,
-   "public": 30402,
-   "likes": 363,
+   "public": 30553,
+   "likes": 364,
    "comments": 34,
-   "views": 30359,
-   "ev": 23359,
-   "minutes": 81754,
+   "views": 30481,
+   "ev": 23411,
+   "minutes": 81973,
    "avgDur": 209,
    "avgPct": 18.48,
    "shares": 218,
    "subs": 134,
    "subsLost": 6,
    "traffic": {
-    "SUBSCRIBER": 82.4,
+    "SUBSCRIBER": 82.3,
     "RELATED_VIDEO": 6.1,
     "YT_CHANNEL": 3.7,
-    "YT_SEARCH": 2.5,
+    "YT_SEARCH": 2.6,
     "NO_LINK_OTHER": 1.4,
     "PLAYLIST": 1.3,
     "EXT_URL": 1.1,
@@ -5852,8 +6064,8 @@
     "SHORTS_CONTENT_LINKS": 0.2,
     "END_SCREEN": 0.1
    },
-   "subscribedViews": 18.2,
-   "subscribedWatch": 26.9,
+   "subscribedViews": 18.1,
+   "subscribedWatch": 27.0,
    "age": {
     "18-24": 0.3,
     "25-34": 10.6,
@@ -5869,12 +6081,12 @@
     "MOBILE": 46.2,
     "DESKTOP": 24.9,
     "TV": 19.2,
-    "TABLET": 9.8
+    "TABLET": 9.7
    },
    "search": [
     [
      "老喬",
-     359
+     373
     ],
     [
      "老喬joe chen",
@@ -5909,7 +6121,7 @@
     [
      "6 年積蓄一天 All In！唯一賣出的一檔股票？自由是不工作嗎？feat. 瓦基 @readingoutpost",
      "美好證券 Good Finance",
-     383
+     385
     ],
     [
      "退休到底要存多少才夠？樂活大叔施昇輝公開「22倍公式」：0050、0056這樣配！#退休理財【#小豪出任務】",
@@ -5940,7 +6152,7 @@
    "ret30s": 57.0,
    "ret25": 22.5,
    "ret50": 16.8,
-   "ret75": 15.7,
+   "ret75": 15.8,
    "ret95": 13.0
   },
   "GIEKO1DQMsU": {
@@ -5948,15 +6160,15 @@
    "pub": "2026-06-25",
    "title": "6 年積蓄一天 All In！唯一賣出的一檔股票？自由是不工作嗎？feat. 瓦",
    "dur": 1416,
-   "public": 87459,
-   "likes": 1309,
-   "comments": 77,
-   "views": 87354,
-   "ev": 82372,
-   "minutes": 438319,
+   "public": 87611,
+   "likes": 1306,
+   "comments": 75,
+   "views": 87531,
+   "ev": 82445,
+   "minutes": 438884,
    "avgDur": 319,
-   "avgPct": 22.53,
-   "shares": 1055,
+   "avgPct": 22.54,
+   "shares": 1056,
    "subs": 572,
    "subsLost": 8,
    "traffic": {
@@ -5966,7 +6178,7 @@
     "YT_CHANNEL": 1.5,
     "YT_OTHER_PAGE": 1.3,
     "PLAYLIST": 1.2,
-    "YT_SEARCH": 1.1,
+    "YT_SEARCH": 1.2,
     "EXT_URL": 0.7,
     "NOTIFICATION": 0.2,
     "END_SCREEN": 0.1,
@@ -5994,7 +6206,7 @@
    "search": [
     [
      "瓦基",
-     574
+     579
     ],
     [
      "美好證券",
@@ -6029,12 +6241,12 @@
     [
      "45+ 理財怎麼做？高薪為什麼還是活得很累？最實用的 30、40、50 歲理財建議！Feat. 理財作家 十方 @dai",
      "美好證券 Good Finance",
-     1512
+     1514
     ],
     [
      "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電前財務主管 郝旭烈 @haovoice",
      "美好證券 Good Finance",
-     601
+     603
     ],
     [
      "有錢人不會告訴你的「投資秘訣」ft.蔡宇哲、郝旭烈 EP121 #小青書 #謝哲青",
@@ -6054,7 +6266,7 @@
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
      "美好證券 Good Finance",
-     121
+     122
     ]
    ],
    "ret30s": 51.7,
@@ -6068,19 +6280,19 @@
    "pub": "2026-05-28",
    "title": "45+ 理財怎麼做？高薪為什麼還是活得很累？最實用的 30、40、50 歲理財建",
    "dur": 1512,
-   "public": 245248,
-   "likes": 5140,
+   "public": 245815,
+   "likes": 5147,
    "comments": 284,
-   "views": 244969,
-   "ev": 231764,
-   "minutes": 1505634,
+   "views": 245519,
+   "ev": 232078,
+   "minutes": 1508401,
    "avgDur": 389,
-   "avgPct": 25.759999999999998,
-   "shares": 7951,
-   "subs": 2918,
+   "avgPct": 25.77,
+   "shares": 7959,
+   "subs": 2921,
    "subsLost": 54,
    "traffic": {
-    "SUBSCRIBER": 76.4,
+    "SUBSCRIBER": 76.3,
     "RELATED_VIDEO": 12.2,
     "NO_LINK_OTHER": 3.5,
     "YT_SEARCH": 2.4,
@@ -6115,15 +6327,15 @@
    "search": [
     [
      "十方",
-     2602
+     2620
     ],
     [
      "十方老師",
-     862
+     874
     ],
     [
      "理財",
-     311
+     315
     ],
     [
      "美好證券",
@@ -6135,7 +6347,7 @@
     ],
     [
      "45+",
-     51
+     53
     ],
     [
      "美好金融",
@@ -6150,27 +6362,27 @@
     [
      "【#博音】EP237 | 理財策略不應該是用年齡區分 ft. 十方",
      "曾博恩",
-     1987
+     1990
     ],
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
      "美好證券 Good Finance",
-     755
+     782
     ],
     [
      "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電前財務主管 郝旭烈 @haovoice",
      "美好證券 Good Finance",
-     500
+     506
+    ],
+    [
+     "高薪不代表財務安全？理財作家十方告別菜市人生，28歲辭去大學教職，她如何打造不怕中年失業的財務安全網，在43歲實現財富自",
+     "哈佛商業評論",
+     340
     ],
     [
      "你在財富階梯的哪一層？找對位置，比找到方法更重要｜經理人讀書會《財富階梯》",
      "經理人",
      334
-    ],
-    [
-     "高薪不代表財務安全？理財作家十方告別菜市人生，28歲辭去大學教職，她如何打造不怕中年失業的財務安全網，在43歲實現財富自",
-     "哈佛商業評論",
-     328
     ],
     [
      "6 年積蓄一天 All In！唯一賣出的一檔股票？自由是不工作嗎？feat. 瓦基 @readingoutpost",
@@ -6189,20 +6401,20 @@
    "pub": "2026-04-30",
    "title": "優人神鼓創辦人談：藝術創作者如何理財？60 歲開始學習靠被動收入「賺錢」！從排斥",
    "dur": 1290,
-   "public": 4121,
-   "likes": 127,
+   "public": 4130,
+   "likes": 128,
    "comments": 12,
-   "views": 4119,
-   "ev": 3945,
-   "minutes": 19301,
-   "avgDur": 293,
-   "avgPct": 22.72,
+   "views": 4126,
+   "ev": 3950,
+   "minutes": 19317,
+   "avgDur": 292,
+   "avgPct": 22.71,
    "shares": 126,
    "subs": 45,
    "subsLost": 3,
    "traffic": {
     "SUBSCRIBER": 50.9,
-    "YT_CHANNEL": 15.9,
+    "YT_CHANNEL": 16.0,
     "NO_LINK_OTHER": 8.2,
     "RELATED_VIDEO": 8.1,
     "PLAYLIST": 7.2,
@@ -6267,7 +6479,7 @@
     [
      "如何跟孩子聊「錢」？留給孩子的富養 3 能力？與兒子徒步環島 40 天療癒的卻是自己！feat. 提提研 TTM 創辦人",
      "美好證券 Good Finance",
-     96
+     97
     ],
     [
      "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電前財務主管 郝旭烈 @haovoice",
@@ -6306,14 +6518,14 @@
    "pub": "2026-03-26",
    "title": "如何跟孩子聊「錢」？留給孩子的富養 3 能力？與兒子徒步環島 40 天療癒的卻是",
    "dur": 957,
-   "public": 6085,
+   "public": 6112,
    "likes": 136,
    "comments": 9,
-   "views": 6082,
-   "ev": 5610,
-   "minutes": 26829,
-   "avgDur": 286,
-   "avgPct": 29.94,
+   "views": 6105,
+   "ev": 5627,
+   "minutes": 27011,
+   "avgDur": 287,
+   "avgPct": 30.010000000000005,
    "shares": 156,
    "subs": 36,
    "subsLost": 1,
@@ -6321,8 +6533,8 @@
     "SUBSCRIBER": 41.8,
     "EXT_URL": 15.5,
     "YT_CHANNEL": 14.4,
-    "RELATED_VIDEO": 13.6,
-    "NO_LINK_OTHER": 6.8,
+    "RELATED_VIDEO": 13.7,
+    "NO_LINK_OTHER": 6.7,
     "PLAYLIST": 4.1,
     "YT_OTHER_PAGE": 1.7,
     "YT_SEARCH": 1.3,
@@ -6330,8 +6542,8 @@
     "END_SCREEN": 0.2,
     "SHORTS_CONTENT_LINKS": 0.1
    },
-   "subscribedViews": 28.1,
-   "subscribedWatch": 37.2,
+   "subscribedViews": 28.2,
+   "subscribedWatch": 37.3,
    "age": {
     "25-34": 4.4,
     "35-44": 29.3,
@@ -6342,9 +6554,9 @@
    "age45": 66.3,
    "age35_54": 80.7,
    "device": {
-    "MOBILE": 44.5,
-    "DESKTOP": 28.3,
-    "TV": 20.1,
+    "MOBILE": 44.4,
+    "DESKTOP": 28.2,
+    "TV": 20.3,
     "TABLET": 7.1
    },
    "search": [
@@ -6370,12 +6582,12 @@
     [
      "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電前財務主管 郝旭烈 @haovoice",
      "美好證券 Good Finance",
-     50
+     51
     ],
     [
      "45+ 理財怎麼做？高薪為什麼還是活得很累？最實用的 30、40、50 歲理財建議！Feat. 理財作家 十方 @dai",
      "美好證券 Good Finance",
-     27
+     28
     ],
     [
      "0050 vs. 0056 不用選？多少錢才能安心退休？退休後 1000 萬年領 50 萬還能留給孩子！feat. 樂活",
@@ -6390,12 +6602,12 @@
     [
      "40% 稅率大戶的必修課：捐贈不是多花錢！解析 5 大捐贈類別與固定收益時間差規劃｜EP1",
      "美好證券 Good Finance",
-     11
+     12
     ]
    ],
    "ret30s": 58.0,
-   "ret25": 33.6,
-   "ret50": 30.4,
+   "ret25": 33.7,
+   "ret50": 30.5,
    "ret75": 28.4,
    "ret95": 23.6
   },
@@ -6404,27 +6616,27 @@
    "pub": "2026-02-26",
    "title": "當老闆一點也不好玩！？心跳掉到 38 下、連續虧損 7 年，李昆霖揭露創業最難的",
    "dur": 1201,
-   "public": 8672,
+   "public": 8711,
    "likes": 159,
    "comments": 16,
-   "views": 8660,
-   "ev": 7553,
-   "minutes": 37858,
-   "avgDur": 300,
-   "avgPct": 25,
+   "views": 8694,
+   "ev": 7567,
+   "minutes": 37888,
+   "avgDur": 299,
+   "avgPct": 24.97,
    "shares": 195,
    "subs": 59,
    "subsLost": 4,
    "traffic": {
-    "SUBSCRIBER": 53.6,
-    "RELATED_VIDEO": 14.5,
-    "EXT_URL": 10.7,
+    "SUBSCRIBER": 53.7,
+    "RELATED_VIDEO": 14.4,
+    "EXT_URL": 10.6,
     "YT_CHANNEL": 8.3,
-    "NO_LINK_OTHER": 6.5,
+    "NO_LINK_OTHER": 6.4,
     "PLAYLIST": 3.3,
     "YT_SEARCH": 1.5,
-    "YT_OTHER_PAGE": 1.4,
-    "NOTIFICATION": 0.2,
+    "YT_OTHER_PAGE": 1.3,
+    "NOTIFICATION": 0.1,
     "END_SCREEN": 0.1,
     "SHORTS_CONTENT_LINKS": 0.1
    },
@@ -6467,7 +6679,7 @@
     [
      "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電前財務主管 郝旭烈 @haovoice",
      "美好證券 Good Finance",
-     767
+     768
     ],
     [
      "0050 vs. 0056 不用選？多少錢才能安心退休？退休後 1000 萬年領 50 萬還能留給孩子！feat. 樂活",
@@ -6495,7 +6707,7 @@
      8
     ]
    ],
-   "ret30s": 60.4,
+   "ret30s": 60.3,
    "ret25": 32.5,
    "ret50": 24.5,
    "ret75": 19.8,
@@ -6506,16 +6718,16 @@
    "pub": "2026-01-29",
    "title": "離職後我焦慮了七年！？零用錢不要存下來！夫妻理財最重要一關鍵！feat. 台積電",
    "dur": 1499,
-   "public": 256684,
-   "likes": 3016,
+   "public": 257243,
+   "likes": 3021,
    "comments": 101,
-   "views": 256403,
-   "ev": 236878,
-   "minutes": 1679573,
+   "views": 256923,
+   "ev": 237118,
+   "minutes": 1681727,
    "avgDur": 425,
    "avgPct": 28.37,
-   "shares": 4860,
-   "subs": 1582,
+   "shares": 4862,
+   "subs": 1583,
    "subsLost": 28,
    "traffic": {
     "SUBSCRIBER": 73.5,
@@ -6552,19 +6764,19 @@
    "search": [
     [
      "郝旭烈",
-     1408
+     1409
     ],
     [
      "美好證券",
-     162
+     163
     ],
     [
      "郝旭烈podcast",
-     98
+     100
     ],
     [
      "郝哥",
-     96
+     97
     ],
     [
      "郝",
@@ -6587,7 +6799,7 @@
     [
      "45+ 理財怎麼做？高薪為什麼還是活得很累？最實用的 30、40、50 歲理財建議！Feat. 理財作家 十方 @dai",
      "美好證券 Good Finance",
-     2697
+     2704
     ],
     [
      "【商戰】別再幻想了！退休沒你想的爽？一事無成是自己害的？ft.台積電財務高層 郝旭烈｜下班經濟學675｜謝哲青、張瓊方@",
@@ -6597,17 +6809,17 @@
     [
      "0050 vs. 0056 不用選？多少錢才能安心退休？退休後 1000 萬年領 50 萬還能留給孩子！feat. 樂活",
      "美好證券 Good Finance",
-     1272
+     1274
     ],
     [
      "台積電前主管：人最可怕的地方，就是能把討厭的事當成一輩子的志業｜【初日會客室】 郝旭烈",
      "Cofit x 宋晏仁醫師 - 初日醫學",
-     927
+     928
     ],
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
      "美好證券 Good Finance",
-     870
+     878
     ],
     [
      "省錢是犧牲生活嗎？月存 3000 也能變千萬？25 歲開始最輕鬆的滾雪球計畫 feat. YouTuber 李勛 @SH",
@@ -6626,58 +6838,58 @@
    "pub": "2026-11-05",
    "title": "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李",
    "dur": 923,
-   "public": 96152,
-   "likes": 703,
+   "public": 100772,
+   "likes": 730,
    "comments": 129,
-   "views": 94309,
-   "ev": 36645,
-   "minutes": 174439,
+   "views": 98906,
+   "ev": 38288,
+   "minutes": 182877,
    "avgDur": 279,
-   "avgPct": 30.320000000000004,
-   "shares": 1044,
-   "subs": 259,
-   "subsLost": 3,
+   "avgPct": 30.260000000000005,
+   "shares": 1084,
+   "subs": 269,
+   "subsLost": 4,
    "traffic": {
-    "SUBSCRIBER": 91.0,
-    "RELATED_VIDEO": 4.8,
+    "SUBSCRIBER": 91.1,
+    "RELATED_VIDEO": 4.7,
     "NO_LINK_OTHER": 1.3,
     "YT_CHANNEL": 0.8,
     "YT_OTHER_PAGE": 0.7,
     "EXT_URL": 0.5,
     "YT_SEARCH": 0.4,
-    "PLAYLIST": 0.3,
+    "PLAYLIST": 0.4,
     "NOTIFICATION": 0.1,
     "SHORTS_CONTENT_LINKS": 0.0,
     "ANNOTATION": 0.0,
     "END_SCREEN": 0.0
    },
-   "subscribedViews": 14.2,
-   "subscribedWatch": 18.5,
+   "subscribedViews": 14.0,
+   "subscribedWatch": 18.1,
    "age": {
     "18-24": 0.2,
-    "25-34": 8.6,
-    "35-44": 25.5,
-    "45-54": 38.3,
-    "55-64": 21.9,
-    "65-": 5.6
+    "25-34": 8.3,
+    "35-44": 25.8,
+    "45-54": 38.5,
+    "55-64": 21.8,
+    "65-": 5.3
    },
    "female": 21.1,
-   "age45": 65.8,
-   "age35_54": 63.8,
+   "age45": 65.6,
+   "age35_54": 64.3,
    "device": {
-    "MOBILE": 45.7,
-    "TV": 25.1,
-    "DESKTOP": 20.3,
-    "TABLET": 8.9
+    "MOBILE": 45.1,
+    "TV": 26.0,
+    "DESKTOP": 20.1,
+    "TABLET": 8.8
    },
    "search": [
     [
      "美好證券",
-     83
+     86
     ],
     [
      "會計師",
-     14
+     16
     ],
     [
      "高股息",
@@ -6708,54 +6920,54 @@
     [
      "高股息拖累財富？40歲提早退休 砍光飆股只留這檔！獨創「505退休提領法」10年多賺1700萬？解密正2槓桿迷思與新ET",
      "TVBS財經",
-     136
+     138
     ],
     [
      "有5張00919「就贏過半投資人」！　怎樣月月領1萬~10萬元？｜懶錢包LazyWallet",
      "懶錢包 Lazy Wallet",
-     72
+     73
     ],
     [
      "0056 配息從 1.07 元驟降又暴衝 1.72 元！房租菜錢不會打折，靠高股息退休該怎麼活？",
      "美好證券 Good Finance",
-     64
+     70
+    ],
+    [
+     "退休月領 10 萬！先搞懂錢放哪，才能穩穩領一輩子｜EP3",
+     "美好證券 Good Finance",
+     42
     ],
     [
      "買台積電還是0050？前政大校長揭散戶「常見錯誤」｜周行一、王志郁｜【富足今周起】EP62精華",
      "今周刊",
-     38
+     39
     ],
     [
      "台廠豪砸 2,300 億的德州翻藍！神秘 450 億建廠案曝光，台積電伺服器鏈會踩煞車嗎？｜2026/11/05 (四）",
      "美好證券 Good Finance",
      38
-    ],
-    [
-     "退休月領 10 萬！先搞懂錢放哪，才能穩穩領一輩子｜EP3",
-     "美好證券 Good Finance",
-     34
     ]
    ],
-   "ret30s": 63.5,
+   "ret30s": 63.4,
    "ret25": 38.5,
-   "ret50": 30.8,
-   "ret75": 25.5,
-   "ret95": 19.3
+   "ret50": 30.7,
+   "ret75": 25.4,
+   "ret95": 19.2
   },
   "FL5YdkNX6-0": {
    "show": "Good Income",
    "pub": "2026-09-09",
    "title": "退休月領 10 萬！先搞懂錢放哪，才能穩穩領一輩子｜EP3",
    "dur": 526,
-   "public": 48114,
-   "likes": 257,
+   "public": 48380,
+   "likes": 258,
    "comments": 56,
-   "views": 47999,
-   "ev": 19154,
-   "minutes": 66460,
+   "views": 48266,
+   "ev": 19256,
+   "minutes": 66908,
    "avgDur": 204,
-   "avgPct": 38.9,
-   "shares": 317,
+   "avgPct": 38.92,
+   "shares": 318,
    "subs": 96,
    "subsLost": 0,
    "traffic": {
@@ -6763,7 +6975,7 @@
     "RELATED_VIDEO": 6.1,
     "YT_CHANNEL": 2.0,
     "NO_LINK_OTHER": 1.0,
-    "PLAYLIST": 0.7,
+    "PLAYLIST": 0.8,
     "YT_OTHER_PAGE": 0.7,
     "YT_SEARCH": 0.6,
     "EXT_URL": 0.3,
@@ -6783,9 +6995,9 @@
    "age45": 82.4,
    "age35_54": 52.8,
    "device": {
-    "MOBILE": 36.6,
-    "TV": 33.2,
-    "DESKTOP": 19.5,
+    "MOBILE": 36.5,
+    "TV": 33.3,
+    "DESKTOP": 19.6,
     "TABLET": 10.6
    },
    "search": [
@@ -6826,7 +7038,7 @@
     [
      "55 歲我還在學理財！只靠工作收入，退休夠用嗎？我不可能幫孩子理財一輩子！",
      "美好證券 Good Finance",
-     227
+     228
     ],
     [
      "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
@@ -6836,7 +7048,7 @@
     [
      "美債 ETF 應該買台灣發行，還是美國發行？外行人看費用，內行人看稅務成本！｜EP2",
      "美好證券 Good Finance",
-     134
+     144
     ],
     [
      "40% 稅率大戶的必修課：捐贈不是多花錢！解析 5 大捐贈類別與固定收益時間差規劃｜EP1",
@@ -6851,11 +7063,11 @@
     [
      "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李維仁會計師｜EP4",
      "美好證券 Good Finance",
-     26
+     27
     ]
    ],
    "ret30s": 60.7,
-   "ret25": 48.6,
+   "ret25": 48.7,
    "ret50": 42.1,
    "ret75": 32.3,
    "ret95": 26.1
@@ -6865,20 +7077,20 @@
    "pub": "2026-08-04",
    "title": "美債 ETF 應該買台灣發行，還是美國發行？外行人看費用，內行人看稅務成本！｜E",
    "dur": 794,
-   "public": 98338,
-   "likes": 1222,
+   "public": 98644,
+   "likes": 1227,
    "comments": 182,
-   "views": 98228,
-   "ev": 77679,
-   "minutes": 332067,
+   "views": 98525,
+   "ev": 77830,
+   "minutes": 332860,
    "avgDur": 255,
-   "avgPct": 32.22,
-   "shares": 1184,
-   "subs": 979,
+   "avgPct": 32.23,
+   "shares": 1187,
+   "subs": 983,
    "subsLost": 6,
    "traffic": {
-    "SUBSCRIBER": 82.8,
-    "RELATED_VIDEO": 9.3,
+    "SUBSCRIBER": 82.7,
+    "RELATED_VIDEO": 9.4,
     "NO_LINK_OTHER": 1.8,
     "YT_SEARCH": 1.7,
     "YT_CHANNEL": 1.4,
@@ -6911,7 +7123,7 @@
    "search": [
     [
      "美債etf",
-     134
+     136
     ],
     [
      "美債",
@@ -6919,7 +7131,7 @@
     ],
     [
      "債券",
-     108
+     111
     ],
     [
      "債券etf",
@@ -6931,7 +7143,7 @@
     ],
     [
      "美好證券",
-     37
+     39
     ],
     [
      "美債20年 etf",
@@ -6951,12 +7163,12 @@
     [
      "退休月領 10 萬！先搞懂錢放哪，才能穩穩領一輩子｜EP3",
      "美好證券 Good Finance",
-     386
+     389
     ],
     [
      "美债5.2%｜现在买划算吗？会亏吗？",
      "在美理财",
-     133
+     134
     ],
     [
      "2026/8/7(五)DRAM缺貨燒到i18 7月ETF申購金額再創高!散戶沒在怕?【早晨財經速解讀】",
@@ -6977,7 +7189,7 @@
    "ret30s": 60.7,
    "ret25": 38.9,
    "ret50": 35.2,
-   "ret75": 29.6,
+   "ret75": 29.7,
    "ret95": 22.2
   },
   "8cB1BlwWBPY": {
@@ -6985,26 +7197,26 @@
    "pub": "2026-05-14",
    "title": "40% 稅率大戶的必修課：捐贈不是多花錢！解析 5 大捐贈類別與固定收益時間差規",
    "dur": 954,
-   "public": 38867,
+   "public": 38962,
    "likes": 685,
    "comments": 60,
-   "views": 38838,
-   "ev": 37315,
-   "minutes": 192422,
+   "views": 38926,
+   "ev": 37354,
+   "minutes": 192752,
    "avgDur": 309,
-   "avgPct": 32.41,
+   "avgPct": 32.42,
    "shares": 1351,
-   "subs": 487,
+   "subs": 488,
    "subsLost": 3,
    "traffic": {
     "SUBSCRIBER": 78.2,
-    "RELATED_VIDEO": 11.3,
+    "RELATED_VIDEO": 11.4,
     "NO_LINK_OTHER": 2.9,
     "YT_CHANNEL": 2.5,
     "YT_OTHER_PAGE": 1.7,
     "PLAYLIST": 1.7,
     "EXT_URL": 0.9,
-    "YT_SEARCH": 0.6,
+    "YT_SEARCH": 0.5,
     "NOTIFICATION": 0.2,
     "END_SCREEN": 0.0,
     "HASHTAGS": 0.0
@@ -7025,7 +7237,7 @@
    "device": {
     "MOBILE": 48.0,
     "DESKTOP": 23.2,
-    "TV": 17.5,
+    "TV": 17.6,
     "TABLET": 11.2
    },
    "search": [
@@ -7071,7 +7283,7 @@
     [
      "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李維仁會計師｜EP4",
      "美好證券 Good Finance",
-     329
+     344
     ],
     [
      "國稅局不會提醒你！你的稅可能白繳了，沒搞懂，小心多繳幾十萬甚至幾百萬！【武哥聊時事】",
@@ -7081,7 +7293,7 @@
     [
      "退休月領 10 萬！先搞懂錢放哪，才能穩穩領一輩子｜EP3",
      "美好證券 Good Finance",
-     101
+     103
     ],
     [
      "報稅別再傻傻按「下一步」！從股息、扣除額到常見錯誤 一次搞懂如何節稅！｜胡碩勻、王志郁｜【富足今周起】EP102",
@@ -7089,12 +7301,12 @@
      92
     ],
     [
-     "你的稅多繳了嗎？#綜所稅 報稅別再傻傻按「下一步」！？！ft.胡碩勻會計師【貴客臨門07】",
+     "你的稅多繳了嗎？#綜所稅 報稅別再傻傻按「下一步」！？ft.胡碩勻會計師【貴客臨門07】",
      "好事貸 House Loan",
      28
     ]
    ],
-   "ret30s": 58.7,
+   "ret30s": 58.8,
    "ret25": 45.3,
    "ret50": 37.0,
    "ret75": 32.9,
@@ -7105,22 +7317,22 @@
    "pub": "2026-09-17",
    "title": "「買好資產，就是跟時間做朋友！」美好證券董事長 Hank 深度導讀：巴菲特如何從",
    "dur": 4972,
-   "public": 84525,
+   "public": 84946,
    "likes": 921,
    "comments": 102,
-   "views": 84372,
-   "ev": 45347,
-   "minutes": 760896,
+   "views": 84753,
+   "ev": 45572,
+   "minutes": 764921,
    "avgDur": 1004,
-   "avgPct": 20.2,
-   "shares": 1240,
-   "subs": 643,
+   "avgPct": 20.21,
+   "shares": 1245,
+   "subs": 645,
    "subsLost": 10,
    "traffic": {
     "SUBSCRIBER": 61.8,
     "RELATED_VIDEO": 27.9,
     "NO_LINK_OTHER": 2.4,
-    "YT_SEARCH": 2.3,
+    "YT_SEARCH": 2.4,
     "YT_CHANNEL": 2.1,
     "YT_OTHER_PAGE": 1.9,
     "PLAYLIST": 0.6,
@@ -7131,7 +7343,7 @@
     "HASHTAGS": 0.0
    },
    "subscribedViews": 23.6,
-   "subscribedWatch": 27.6,
+   "subscribedWatch": 27.5,
    "age": {
     "18-24": 0.6,
     "25-34": 15.5,
@@ -7152,11 +7364,11 @@
    "search": [
     [
      "美好證券",
-     454
+     475
     ],
     [
      "巴菲特",
-     354
+     359
     ],
     [
      "價值投資",
@@ -7176,7 +7388,7 @@
     ],
     [
      "价值投资",
-     13
+     14
     ],
     [
      "投資",
@@ -7187,12 +7399,12 @@
     [
      "NVIDIA 市值 5 兆美元還能買嗎？2030 年挑戰市值 10 兆！為什麼現在的輝達很有可能是「最便宜」的科技巨頭？",
      "美好證券 Good Finance",
-     1416
+     1422
     ],
     [
      "万字解读《滚雪球》：巴菲特与芒格，如何从捡烟蒂进化到买好公司",
      "小A学财经",
-     175
+     179
     ],
     [
      "美債下跌能抄底買進嗎？AI股沒泡沫，蘋果是大功臣？ft. 台新新光金首席經濟學家 李鎮宇 | 斐姨所思【阿姨想知道】 E",
@@ -7212,11 +7424,11 @@
     [
      "万字解读《聪明的投资者》: 投资界圣经，一本书让你看懂投资",
      "小A学财经",
-     86
+     92
     ]
    ],
    "ret30s": 81.3,
-   "ret25": 26.5,
+   "ret25": 26.4,
    "ret50": 19.7,
    "ret75": 16.2,
    "ret95": 13.2
@@ -7226,15 +7438,15 @@
    "pub": "2026-06-29",
    "title": "NVIDIA 市值 5 兆美元還能買嗎？2030 年挑戰市值 10 兆！為什麼現",
    "dur": 5818,
-   "public": 41545,
-   "likes": 1203,
-   "comments": 139,
-   "views": 41503,
-   "ev": 35379,
-   "minutes": 605311,
+   "public": 41636,
+   "likes": 1201,
+   "comments": 140,
+   "views": 41597,
+   "ev": 35436,
+   "minutes": 606787,
    "avgDur": 1026,
-   "avgPct": 17.64,
-   "shares": 1410,
+   "avgPct": 17.65,
+   "shares": 1411,
    "subs": 1003,
    "subsLost": 9,
    "traffic": {
@@ -7273,7 +7485,7 @@
    "search": [
     [
      "美好證券",
-     309
+     314
     ],
     [
      "nvidia",
@@ -7296,11 +7508,11 @@
      6
     ],
     [
-     "價值投資",
+     "价值投资",
      4
     ],
     [
-     "英伟达",
+     "價值投資",
      4
     ]
    ],
@@ -7308,7 +7520,7 @@
     [
      "「買好資產，就是跟時間做朋友！」美好證券董事長 Hank 深度導讀：巴菲特如何從價值投資，進化成史上最強的資本配置者？",
      "美好證券 Good Finance",
-     712
+     715
     ],
     [
      "台積電牽手華邦電殺入「WoW 晶圓堆疊」最核心：解密距離趨近於零的微型銅接點，訊號直上直下的速度碾壓！｜2026/06/",
@@ -7328,7 +7540,7 @@
     [
      "投資總是焦慮？創辦人11年心法：用總經大數據過濾雜訊，賺到大波段財富｜ft.財經M平方Rachel【理財資優生】EP81",
      "【CMoney理財寶】官方頻道",
-     91
+     92
     ],
     [
      "【主動式ETF】需求震盪，就是長線買點？  ft. 李柏鋒｜EP34 #00981a #台股 #AI #投資",
@@ -7339,7 +7551,7 @@
    "ret30s": 79.7,
    "ret25": 22.6,
    "ret50": 18.1,
-   "ret75": 14.5,
+   "ret75": 14.6,
    "ret95": 13.0
   }
  }
