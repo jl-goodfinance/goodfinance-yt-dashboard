@@ -1,11 +1,11 @@
 {
  "videos": {
   "3-p35lkvmlo": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-06",
    "since": {
-    "impr": 277000,
-    "ctr": 6.9,
-    "views": 50000,
+    "impr": 287000,
+    "ctr": 6.8,
+    "views": 52000,
     "from": "2026年11月20日 下午15:00"
    },
    "h24": {
@@ -15,7 +15,7 @@
     "from": "2026年11月20日 下午15:00"
    },
    "evFromImpr": 19000,
-   "avd": "5:46",
+   "avd": "5:47",
    "abLog": [
     {
      "metric": "觀看時間占比",
@@ -53,10 +53,10 @@
    },
    "traffic": {
     "瀏覽功能": 75.5,
-    "推薦影片": 19.2,
-    "YouTube 搜尋": 1.2,
+    "推薦影片": 18.9,
+    "YouTube 搜尋": 1.4,
     "直接或不明來源": 1.2,
-    "其他": 2.8
+    "其他": 3.1
    }
   },
   "Pizxa8HVRWI": {
@@ -718,12 +718,12 @@
    }
   },
   "PkFgm1NB7HY": {
-   "asOf": "2026-11-20",
+   "asOf": "2026-12-06",
    "since": {
-    "impr": 751000,
+    "impr": 761000,
     "ctr": 3.7,
-    "views": 84000,
-    "from": null
+    "views": 85000,
+    "from": "2026年9月17日 下午17:03"
    },
    "h24": {
     "impr": 110000,
@@ -731,8 +731,8 @@
     "views": 14000,
     "from": "2026年9月17日 下午17:03"
    },
-   "evFromImpr": 27000,
-   "avd": "15:03",
+   "evFromImpr": 28000,
+   "avd": "15:01",
    "ab": {
     "metric": "觀看時間占比",
     "status": "已完成",
@@ -754,10 +754,11 @@
     "tests": "縮圖"
    },
    "traffic": {
-    "瀏覽功能": 61.9,
+    "瀏覽功能": 61.4,
     "推薦影片": 27.9,
-    "直接或不明來源": 2.4,
-    "YouTube 搜尋": 2.3
+    "直接或不明來源": 2.5,
+    "YouTube 搜尋": 2.4,
+    "其他": 5.8
    }
   },
   "rhj-cJfMdy0": {
@@ -1582,107 +1583,111 @@
    }
   },
   "kZ7VYUGpfJ0": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-06",
    "since": {
-    "impr": 20000,
-    "ctr": 7.0,
-    "views": 4820,
+    "impr": 22000,
+    "ctr": 6.7,
+    "views": 5078,
     "from": "2026年11月27日 上午11:54"
    },
    "h24": {
     "impr": 18000,
     "ctr": 7.4,
-    "views": 4469,
+    "views": 4446,
     "from": "2026年11月27日 上午11:54"
    },
-   "evFromImpr": 1412,
-   "avd": "6:53",
+   "evFromImpr": 1481,
+   "avd": "6:45",
    "ab": {
     "metric": "觀看時間占比",
-    "status": "執行中",
-    "period": "",
+    "status": "已由你停止",
+    "period": "2026年11月27日至30日",
     "variants": [
      {
       "title": "蘋果 iPhone Duo 成本率 64%！鉸鏈缺貨卡關，鴻海、新日興誰受惠？｜2026/11/27 (五）",
-      "share": 48.6
+      "share": 48.7,
+      "thumb": "https://i9.ytimg.com/vi/kZ7VYUGpfJ0/mqdefault_custom_1.jpg?v=6b08fed4&sqp=CPyk1NgG&rs=AOn4CLCF_ehexF9bp8k5iqdy1p5TJikxYQ"
      },
      {
       "title": "神達喊美 301 調查影響輕微，明年成長毫無懸念！總座親揭四大挑戰竟因缺電卡關？｜2026/11/27 (五）",
-      "share": 51.4
+      "share": 51.3,
+      "thumb": "https://i9.ytimg.com/vi/kZ7VYUGpfJ0/mqdefault_custom_2.jpg?v=6b08fed4&sqp=CPyk1NgG&rs=AOn4CLDemCxU8xbYBpQ4l-VcLkZTWAEMeA"
      }
     ],
     "tests": "標題＋縮圖"
    },
    "traffic": {
-    "瀏覽功能": 78.4,
-    "推薦影片": 11.3,
-    "YouTube 搜尋": 4.7,
-    "直接或不明來源": 1.6,
-    "其他": 4.0
+    "瀏覽功能": 76.8,
+    "推薦影片": 10.9,
+    "YouTube 搜尋": 5.9,
+    "頻道頁面": 1.6,
+    "其他": 4.7
    }
   },
   "RwWFKbKzXOU": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-06",
    "since": {
-    "impr": 200000,
-    "ctr": 6.4,
-    "views": 47000,
+    "impr": 376000,
+    "ctr": 6.0,
+    "views": 84000,
     "from": "2026年11月26日 下午14:00"
    },
    "h24": {
-    "impr": 29000,
-    "ctr": 6.3,
-    "views": 6965,
+    "impr": 30000,
+    "ctr": 6.4,
+    "views": 6947,
     "from": "2026年11月26日 下午14:00"
    },
-   "evFromImpr": 11000,
-   "avd": "6:39",
+   "evFromImpr": 22000,
+   "avd": "6:26",
    "traffic": {
-    "瀏覽功能": 93.4,
-    "推薦影片": 3.7,
-    "其他 YouTube 功能": 0.8,
-    "直接或不明來源": 0.8,
+    "瀏覽功能": 92.9,
+    "推薦影片": 4.4,
+    "其他 YouTube 功能": 0.7,
+    "直接或不明來源": 0.6,
     "其他": 1.4
    }
   },
   "0MAQt4Akd5w": {
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-06",
    "since": {
-    "impr": 67000,
-    "ctr": 6.2,
-    "views": 17000,
+    "impr": 73000,
+    "ctr": 6.1,
+    "views": 18000,
     "from": "2026年11月28日 下午14:00"
    },
    "h24": {
     "impr": 59000,
-    "ctr": 6.2,
+    "ctr": 6.1,
     "views": 15000,
     "from": "2026年11月28日 下午14:00"
    },
-   "evFromImpr": 3796,
-   "avd": "5:37",
+   "evFromImpr": 4463,
+   "avd": "5:40",
    "ab": {
     "metric": "觀看時間占比",
-    "status": "執行中",
-    "period": "",
+    "status": "已由你停止",
+    "period": "2026年11月28日至30日",
     "variants": [
      {
       "title": "輝達、台積電股價重挫不急著護盤！加股利、砸錢擴產背後藏什麼盤算？",
-      "share": 48.3
+      "share": 48.3,
+      "thumb": "https://i9.ytimg.com/vi/0MAQt4Akd5w/mqdefault_custom_1.jpg?v=6b0944b0&sqp=CPyk1NgG&rs=AOn4CLB3xVqd-08T1LnVWl_3prdCfHreqg"
      },
      {
       "title": "輝達、台積電重挫跌深能反彈？先看懂經營層動作、法人籌碼與基本面",
-      "share": 51.7
+      "share": 51.7,
+      "thumb": "https://i9.ytimg.com/vi/0MAQt4Akd5w/mqdefault_custom_2.jpg?v=6b0944b0&sqp=CPyk1NgG&rs=AOn4CLAPt866BID7HtVm_Si7PZWZSrZHww"
      }
     ],
     "tests": "標題＋縮圖"
    },
    "traffic": {
-    "瀏覽功能": 92.6,
-    "推薦影片": 3.6,
-    "YouTube 搜尋": 1.6,
-    "直接或不明來源": 0.7,
-    "其他": 1.5
+    "瀏覽功能": 91.2,
+    "推薦影片": 3.7,
+    "YouTube 搜尋": 2.7,
+    "直接或不明來源": 0.6,
+    "其他": 1.8
    }
   },
   "0WU_s1JjMzI": {
@@ -1764,8 +1769,222 @@
     "通知": 1.5,
     "其他": 3.9
    }
+  },
+  "Dbkq_FItbSg": {
+   "asOf": "2026-12-06",
+   "since": {
+    "impr": 51000,
+    "ctr": 7.8,
+    "views": 13000,
+    "from": "2026年11月30日 上午11:58"
+   },
+   "h24": {
+    "impr": 42000,
+    "ctr": 8.1,
+    "views": 11000,
+    "from": "2026年11月30日 上午11:58"
+   },
+   "evFromImpr": 4024,
+   "avd": "6:10",
+   "ab": {
+    "metric": "觀看時間占比",
+    "status": "已由你停止",
+    "period": "2026年11月30日至12月1日",
+    "variants": [
+     {
+      "title": "輝達 GTC 來了！力推貨櫃式AI運算系統破用電難題，鴻海東元聯手搶大單｜2026/11/30 (一）",
+      "share": 46.5,
+      "thumb": "https://i9.ytimg.com/vi/Dbkq_FItbSg/mqdefault_custom_1.jpg?v=6b0d11f5&sqp=CPyk1NgG&rs=AOn4CLAoZxASnBQqYZK0xs-ILq_krsOyBw"
+     },
+     {
+      "title": "台積電年營收三年內衝 9.9 兆！傳蘋果將成台積 A14 首發客戶，準備擠下輝達｜2026/11/30 (一）",
+      "share": 53.5,
+      "thumb": "https://i9.ytimg.com/vi/Dbkq_FItbSg/mqdefault_custom_2.jpg?v=6b0d11f5&sqp=CPyk1NgG&rs=AOn4CLA-F5Vs4k1bCtYjq3YYBOK_ord-bg"
+     }
+    ],
+    "tests": "標題＋縮圖"
+   },
+   "traffic": {
+    "瀏覽功能": 86.1,
+    "推薦影片": 7.0,
+    "YouTube 搜尋": 2.1,
+    "直接或不明來源": 1.3,
+    "其他": 3.6
+   }
+  },
+  "PxhyF1jRxNA": {
+   "asOf": "2026-12-06",
+   "since": {
+    "impr": 41000,
+    "ctr": 5.9,
+    "views": 8407,
+    "from": "2026年12月1日 上午11:44"
+   },
+   "h24": {
+    "impr": 38000,
+    "ctr": 6.0,
+    "views": 7983,
+    "from": "2026年12月1日 上午11:44"
+   },
+   "evFromImpr": 2425,
+   "avd": "6:51",
+   "ab": {
+    "metric": "觀看時間占比",
+    "status": "已由你停止",
+    "period": "2026年12月1日至2日",
+    "variants": [
+     {
+      "title": "特斯拉、SpaceX 世紀合併倒數！台積電、鴻海衝鋒，誰先拿到真訂單？｜2026/12/01 (二）",
+      "share": 52.1,
+      "thumb": "https://i9.ytimg.com/vi/PxhyF1jRxNA/mqdefault_custom_1.jpg?v=6b0e427c&sqp=CPyk1NgG&rs=AOn4CLCiygYNs-MNQRvf3uz1mjq2yn0CKA"
+     },
+     {
+      "title": "MLCC缺貨，三星電機拒降價！國巨產能滿載、華新科接外溢訂單？｜2026/12/01 (二）",
+      "share": 47.9,
+      "thumb": "https://i9.ytimg.com/vi/PxhyF1jRxNA/mqdefault_custom_2.jpg?v=6b0e427c&sqp=CPyk1NgG&rs=AOn4CLDliX2PAA6fBVrEJj7n8Iv60ZFWqA"
+     }
+    ],
+    "tests": "標題＋縮圖"
+   },
+   "traffic": {
+    "瀏覽功能": 77.1,
+    "推薦影片": 15.7,
+    "YouTube 搜尋": 2.9,
+    "頻道頁面": 1.1,
+    "其他": 3.2
+   }
+  },
+  "RPNPQStbzN8": {
+   "asOf": "2026-12-06",
+   "since": {
+    "impr": 70000,
+    "ctr": 7.4,
+    "views": 18000,
+    "from": "2026年12月2日 中午12:02"
+   },
+   "h24": {
+    "impr": 35000,
+    "ctr": 7.1,
+    "views": 8316,
+    "from": "2026年12月2日 中午12:02"
+   },
+   "evFromImpr": 4634,
+   "avd": "6:04",
+   "ab": {
+    "metric": "觀看時間占比",
+    "status": "已由你停止",
+    "period": "2026年12月2日至3日",
+    "variants": [
+     {
+      "title": "輝達聯手 SpaceX 攻太空AI！明年升空，台鏈營收看兩指標｜2026/12/02 (三）",
+      "share": 45.2,
+      "thumb": "https://i9.ytimg.com/vi/RPNPQStbzN8/mqdefault_custom_1.jpg?v=6b0f987d&sqp=CPyk1NgG&rs=AOn4CLDDlt2jOzxeKJm0sYap3hSVo9ixRQ"
+     },
+     {
+      "title": "鴻海獨吞輝達貨櫃訂單！模組化AI工廠明年初交付，劉揚偉揭勝出關鍵｜2026/12/02 (三）",
+      "share": 54.8,
+      "thumb": "https://i9.ytimg.com/vi/RPNPQStbzN8/mqdefault_custom_2.jpg?v=6b0f987d&sqp=CPyk1NgG&rs=AOn4CLALzGBe1kFoc4dj8VZGjznDkacOgw"
+     }
+    ],
+    "tests": "標題＋縮圖"
+   },
+   "traffic": {
+    "瀏覽功能": 88.4,
+    "推薦影片": 7.7,
+    "YouTube 搜尋": 1.1,
+    "直接或不明來源": 0.8,
+    "其他": 2.1
+   }
+  },
+  "KDJP5me6f1U": {
+   "asOf": "2026-12-06",
+   "since": {
+    "impr": 19000,
+    "ctr": 7.1,
+    "views": 4884,
+    "from": "2026年12月3日 上午11:56"
+   },
+   "h24": {
+    "impr": 18000,
+    "ctr": 7.3,
+    "views": 4466,
+    "from": "2026年12月3日 上午11:56"
+   },
+   "evFromImpr": 1373,
+   "avd": "7:16",
+   "ab": {
+    "metric": "觀看時間占比",
+    "status": "已由你停止",
+    "period": "2026年12月3日至4日",
+    "variants": [
+     {
+      "title": "巴菲特生前警告市場如賭場！AI 與台股震盪如何在恐慌找價值？｜2026/12/03 (四）",
+      "share": 51.9,
+      "thumb": "https://i9.ytimg.com/vi/KDJP5me6f1U/mqdefault_custom_1.jpg?v=6b10e851&sqp=CPyk1NgG&rs=AOn4CLA1296oJIPsXgDGkdzD_BP-G82Axw"
+     },
+     {
+      "title": "波克夏握 3500 億現金！巴菲特最後一課：AI 狂熱不追高、恐慌留籌碼｜2026/12/03 (四）",
+      "share": 48.1,
+      "thumb": "https://i9.ytimg.com/vi/KDJP5me6f1U/mqdefault_custom_2.jpg?v=6b10e851&sqp=CPyk1NgG&rs=AOn4CLAZUFXT2tbpB7BLix2zB8rkCEQyGA"
+     }
+    ],
+    "tests": "標題＋縮圖"
+   },
+   "traffic": {
+    "瀏覽功能": 79.3,
+    "推薦影片": 11.9,
+    "直接或不明來源": 1.8,
+    "頻道頁面": 1.7,
+    "其他": 5.3
+   }
+  },
+  "6uvXXIJe01c": {
+   "asOf": "2026-12-06",
+   "since": {
+    "impr": 121000,
+    "ctr": 7.1,
+    "views": 33000,
+    "from": "2026年12月4日 上午11:45"
+   },
+   "h24": {
+    "impr": 101000,
+    "ctr": 7.3,
+    "views": 28000,
+    "from": "2026年12月4日 上午11:45"
+   },
+   "evFromImpr": 7713,
+   "avd": "4:28",
+   "ab": {
+    "metric": "觀看時間占比",
+    "status": "已完成",
+    "period": "2026年12月4日",
+    "variants": [
+     {
+      "title": "龍潭三期有譜！日本國家隊 Rapidus 量產卡關，台積電優勢估拉大兩世代！｜2026/12/04 (五）",
+      "win": true,
+      "share": 60.0,
+      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_1.jpg?v=6b12376d&sqp=CPyk1NgG&rs=AOn4CLAiBO7Xe01YtI4znBiu5nvsSE_3aQ"
+     },
+     {
+      "title": "聯發科ASIC接單再升級！結盟光通訊獨角獸，搭台積電光子平台搶商機｜2026/12/04 (五）",
+      "share": 40.0,
+      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_2.jpg?v=6b12376d&sqp=CPyk1NgG&rs=AOn4CLAvBUYA0G8UHxpsQOHCnXLQHyeHpg"
+     }
+    ],
+    "notes": [
+     "現在起，所有觀眾都會看見這張縮圖"
+    ],
+    "tests": "標題＋縮圖"
+   },
+   "traffic": {
+    "瀏覽功能": 93.5,
+    "推薦影片": 4.1,
+    "直接或不明來源": 0.7,
+    "YouTube 搜尋": 0.6,
+    "其他": 1.2
+   }
   }
  },
- "updated": "2026-11-30",
+ "updated": "2026-12-06",
  "note": "Studio 影片分析〈觸及〉分頁逐集抓取：h24＝上線前 24 小時曝光與 CTR（團隊 KR 口徑）、since＝自發布至今、ab＝A/B 測試各版本與觀看時間占比。"
 }
