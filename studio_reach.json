@@ -1,11 +1,11 @@
 {
  "videos": {
   "3-p35lkvmlo": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-11",
    "since": {
-    "impr": 287000,
+    "impr": 292000,
     "ctr": 6.8,
-    "views": 52000,
+    "views": 53000,
     "from": "2026年11月20日 下午15:00"
    },
    "h24": {
@@ -53,10 +53,10 @@
    },
    "traffic": {
     "瀏覽功能": 75.5,
-    "推薦影片": 18.9,
-    "YouTube 搜尋": 1.4,
-    "直接或不明來源": 1.2,
-    "其他": 3.1
+    "推薦影片": 18.6,
+    "YouTube 搜尋": 1.5,
+    "頻道頁面": 1.2,
+    "其他": 3.2
    }
   },
   "Pizxa8HVRWI": {
@@ -718,11 +718,11 @@
    }
   },
   "PkFgm1NB7HY": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-11",
    "since": {
-    "impr": 761000,
+    "impr": 764000,
     "ctr": 3.7,
-    "views": 85000,
+    "views": 86000,
     "from": "2026年9月17日 下午17:03"
    },
    "h24": {
@@ -732,7 +732,7 @@
     "from": "2026年9月17日 下午17:03"
    },
    "evFromImpr": 28000,
-   "avd": "15:01",
+   "avd": "15:00",
    "ab": {
     "metric": "觀看時間占比",
     "status": "已完成",
@@ -754,10 +754,10 @@
     "tests": "縮圖"
    },
    "traffic": {
-    "瀏覽功能": 61.4,
-    "推薦影片": 27.9,
+    "瀏覽功能": 61.2,
+    "推薦影片": 28.0,
     "直接或不明來源": 2.5,
-    "YouTube 搜尋": 2.4,
+    "YouTube 搜尋": 2.5,
     "其他": 5.8
    }
   },
@@ -1625,11 +1625,11 @@
    }
   },
   "RwWFKbKzXOU": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-11",
    "since": {
-    "impr": 376000,
+    "impr": 399000,
     "ctr": 6.0,
-    "views": 84000,
+    "views": 89000,
     "from": "2026年11月26日 下午14:00"
    },
    "h24": {
@@ -1638,13 +1638,13 @@
     "views": 6947,
     "from": "2026年11月26日 下午14:00"
    },
-   "evFromImpr": 22000,
+   "evFromImpr": 23000,
    "avd": "6:26",
    "traffic": {
-    "瀏覽功能": 92.9,
-    "推薦影片": 4.4,
+    "瀏覽功能": 92.7,
+    "推薦影片": 4.6,
     "其他 YouTube 功能": 0.7,
-    "直接或不明來源": 0.6,
+    "播放清單": 0.6,
     "其他": 1.4
    }
   },
@@ -1939,21 +1939,21 @@
    }
   },
   "6uvXXIJe01c": {
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-11",
    "since": {
-    "impr": 121000,
-    "ctr": 7.1,
-    "views": 33000,
+    "impr": 136000,
+    "ctr": 6.9,
+    "views": 36000,
     "from": "2026年12月4日 上午11:45"
    },
    "h24": {
     "impr": 101000,
     "ctr": 7.3,
-    "views": 28000,
+    "views": 27000,
     "from": "2026年12月4日 上午11:45"
    },
-   "evFromImpr": 7713,
-   "avd": "4:28",
+   "evFromImpr": 9410,
+   "avd": "4:20",
    "ab": {
     "metric": "觀看時間占比",
     "status": "已完成",
@@ -1963,12 +1963,12 @@
       "title": "龍潭三期有譜！日本國家隊 Rapidus 量產卡關，台積電優勢估拉大兩世代！｜2026/12/04 (五）",
       "win": true,
       "share": 60.0,
-      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_1.jpg?v=6b12376d&sqp=CPyk1NgG&rs=AOn4CLAiBO7Xe01YtI4znBiu5nvsSE_3aQ"
+      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_1.jpg?v=6b12376d&sqp=CMzg79gG&rs=AOn4CLDbZO9gLEPBdSdbXmV5atTRr79uQw"
      },
      {
       "title": "聯發科ASIC接單再升級！結盟光通訊獨角獸，搭台積電光子平台搶商機｜2026/12/04 (五）",
       "share": 40.0,
-      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_2.jpg?v=6b12376d&sqp=CPyk1NgG&rs=AOn4CLAvBUYA0G8UHxpsQOHCnXLQHyeHpg"
+      "thumb": "https://i9.ytimg.com/vi/6uvXXIJe01c/mqdefault_custom_2.jpg?v=6b12376d&sqp=CMzg79gG&rs=AOn4CLA4SeFQFVY1r_22wmADxjgZnb2AeQ"
      }
     ],
     "notes": [
@@ -1977,14 +1977,128 @@
     "tests": "標題＋縮圖"
    },
    "traffic": {
-    "瀏覽功能": 93.5,
-    "推薦影片": 4.1,
+    "瀏覽功能": 93.1,
+    "推薦影片": 4.0,
+    "YouTube 搜尋": 0.7,
     "直接或不明來源": 0.7,
-    "YouTube 搜尋": 0.6,
-    "其他": 1.2
+    "其他": 1.4
+   }
+  },
+  "4hxkqGq3spw": {
+   "asOf": "2026-12-11",
+   "since": {
+    "impr": 22000,
+    "ctr": 7.1,
+    "views": 5642,
+    "from": "2026年12月10日 上午11:21"
+   },
+   "h24": {
+    "impr": 21000,
+    "ctr": 7.1,
+    "views": 5441,
+    "from": "2026年12月10日 上午11:21"
+   },
+   "evFromImpr": 1555,
+   "avd": "6:44",
+   "traffic": {
+    "瀏覽功能": 77.1,
+    "推薦影片": 8.7,
+    "YouTube 搜尋": 7.9,
+    "相關 Shorts": 2.1,
+    "其他": 4.3
+   }
+  },
+  "NRO0UocxWNk": {
+   "asOf": "2026-12-11",
+   "since": {
+    "impr": 66000,
+    "ctr": 7.2,
+    "views": 16000,
+    "from": "2026年12月8日 上午11:05"
+   },
+   "h24": {
+    "impr": 57000,
+    "ctr": 7.6,
+    "views": 14000,
+    "from": "2026年12月8日 上午11:05"
+   },
+   "evFromImpr": 4796,
+   "avd": "5:28",
+   "traffic": {
+    "瀏覽功能": 88.3,
+    "推薦影片": 7.4,
+    "YouTube 搜尋": 1.1,
+    "直接或不明來源": 0.9,
+    "其他": 2.3
+   }
+  },
+  "sGdtFqO3IvU": {
+   "asOf": "2026-12-11",
+   "since": {
+    "impr": 16000,
+    "ctr": 8.6,
+    "views": 4544,
+    "from": "2026年12月11日 上午11:38"
+   },
+   "evFromImpr": 889,
+   "avd": "5:54",
+   "traffic": {
+    "瀏覽功能": 84.3,
+    "推薦影片": 7.7,
+    "YouTube 搜尋": 3.4,
+    "通知": 1.7,
+    "其他": 2.9
+   }
+  },
+  "eYsNqTveNlw": {
+   "asOf": "2026-12-11",
+   "since": {
+    "impr": 24000,
+    "ctr": 7.3,
+    "views": 5664,
+    "from": "2026年12月9日 上午11:27"
+   },
+   "h24": {
+    "impr": 22000,
+    "ctr": 7.2,
+    "views": 5070,
+    "from": "2026年12月9日 上午11:27"
+   },
+   "evFromImpr": 1800,
+   "avd": "6:02",
+   "traffic": {
+    "瀏覽功能": 71.6,
+    "推薦影片": 13.4,
+    "YouTube 搜尋": 9.4,
+    "頻道頁面": 1.4,
+    "其他": 4.2
+   }
+  },
+  "JcNHe1g5l8o": {
+   "asOf": "2026-12-11",
+   "since": {
+    "impr": 73000,
+    "ctr": 6.3,
+    "views": 17000,
+    "from": "2026年12月7日 上午11:06"
+   },
+   "h24": {
+    "impr": 69000,
+    "ctr": 6.4,
+    "views": 16000,
+    "from": "2026年12月7日 上午11:06"
+   },
+   "evFromImpr": 4618,
+   "avd": "5:14",
+   "traffic": {
+    "瀏覽功能": 87.8,
+    "推薦影片": 8.7,
+    "YouTube 搜尋": 0.9,
+    "直接或不明來源": 0.7,
+    "其他": 2.0
    }
   }
  },
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "note": "Studio 影片分析〈觸及〉分頁逐集抓取：h24＝上線前 24 小時曝光與 CTR（團隊 KR 口徑）、since＝自發布至今、ab＝A/B 測試各版本與觀看時間占比。"
 }
