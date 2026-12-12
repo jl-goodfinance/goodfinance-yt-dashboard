@@ -1,818 +1,818 @@
 {
- "period": "2026/11/13–2026/12/10",
- "channel": {
-  "impressions": 3395000,
-  "ctr": 6.3,
-  "views28": 771000,
-  "period": "2026-11-13~2026-12-10"
- },
- "shows": {
-  "Better Living 美好生活": {
-   "impr": 590000,
-   "videos": 2,
-   "ctr": 5.6,
-   "topctr": {
-    "id": "RwWFKbKzXOU",
-    "title": "投資總是違反人性？睡不好是因為你太努力了！有錢但不快樂你願意嗎？ft. 哇賽心理",
-    "ctr": 6.0,
-    "views": 89705
-   }
-  },
-  "Good Invest 美好投資": {
-   "impr": 292000,
-   "videos": 1,
-   "ctr": 6.8,
-   "topctr": {
-    "id": "3-p35lkvmlo",
-    "title": "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #",
-    "ctr": 6.8,
-    "views": 53507
-   }
-  },
-  "Entrepreneurship": {
-   "impr": 703000,
-   "videos": 1,
-   "ctr": 3.7,
-   "topctr": {
-    "id": "PkFgm1NB7HY",
-    "title": "「買好資產，就是跟時間做朋友！」美好證券董事長 Hank 深度導讀：巴菲特如何從",
-    "ctr": 3.7,
-    "views": 78158
-   }
-  },
-  "Good Morning 美好": {
-   "impr": 1439000,
-   "videos": 23,
-   "ctr": 7.4,
-   "topctr": {
-    "id": "gMmk9lpygaY",
-    "title": "輝達 Vera Rubin 傳延後放量！鴻海廣達沒事，為何「換新材料的速度」才是",
-    "ctr": 9.6,
-    "views": 23655
-   }
-  },
-  "Good Income": {
-   "impr": 444000,
-   "videos": 1,
-   "ctr": 5.5,
-   "topctr": {
-    "id": "vicl_sFj8kY",
-    "title": "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李",
-    "ctr": 5.5,
-    "views": 91908
-   }
-  }
- },
- "videos": {
-  "GIEKO1DQMsU": {
-   "ctr": 7.2,
-   "impr": 698797
-  },
-  "7iFxcXD2Ru8": {
-   "ctr": 5.4,
-   "impr": 502562
-  },
-  "g_17YMQRXvI": {
-   "ctr": 5.7,
-   "impr": 494484
-  },
-  "rhj-cJfMdy0": {
-   "ctr": 4.1,
-   "impr": 277515
-  },
-  "ZAQe284luAE": {
-   "ctr": 6.9,
-   "impr": 227494
-  },
-  "iafFE0iEXtE": {
-   "ctr": 6.6,
-   "impr": 165287
-  },
-  "I79Z8p8wTFk": {
-   "ctr": 7.8,
-   "impr": 157272
-  },
-  "KS5UEKlrezA": {
-   "ctr": 6.8,
-   "impr": 150485
-  },
-  "h6KX7WXkfzU": {
-   "ctr": 8.0,
-   "impr": 139948
-  },
-  "pNPMEDoIhrw": {
-   "ctr": 8.6,
-   "impr": 124152
-  },
-  "MB6NF35pI9c": {
-   "ctr": 6.2,
-   "impr": 105442
-  },
-  "egqD41-P6Jg": {
-   "ctr": 10.2,
-   "impr": 96423
-  },
-  "8d3huL8b4Ng": {
-   "ctr": 10.0,
-   "impr": 89784
-  },
-  "vMn0bPtsKVo": {
-   "ctr": 7.7,
-   "impr": 76203
-  },
-  "szWe052Mlp8": {
-   "ctr": 8.5,
-   "impr": 72768
-  },
-  "QFeNsNMzIMo": {
-   "ctr": 8.9,
-   "impr": 58690
-  },
-  "pP3UCseTJxc": {
-   "ctr": 8.0,
-   "impr": 56174
-  },
-  "JHLiFF3j4aw": {
-   "ctr": 6.7,
-   "impr": 53335
-  },
-  "bbKNIG79Izk": {
-   "ctr": 8.9,
-   "impr": 46726
-  },
-  "64uzCevRsrM": {
-   "ctr": 11.3,
-   "impr": 45956
-  },
-  "1Jov9OQ6QO0": {
-   "ctr": 7.6,
-   "impr": 45478
-  },
-  "XbUBQEHehVs": {
-   "ctr": 10.7,
-   "impr": 43004
-  },
-  "McXYAe9KvWc": {
-   "ctr": 9.3,
-   "impr": 42166
-  },
-  "W2fmpAPLWi0": {
-   "ctr": 10.0,
-   "impr": 41418
-  },
-  "mNHUpX2VleA": {
-   "ctr": 9.3,
-   "impr": 41113
-  },
-  "aLSX2SYQ12Y": {
-   "ctr": 9.8,
-   "impr": 39189
-  },
-  "3r6uOwTqP_Y": {
-   "ctr": 9.1,
-   "impr": 36989
-  },
-  "0y81JOe5BTE": {
-   "ctr": 6.6,
-   "impr": 36385
-  },
-  "0UMcpRWKOpw": {
-   "ctr": 7.2,
-   "impr": 28371
-  },
-  "44mxk7UgAsI": {
-   "ctr": 6.9,
-   "impr": 26709
-  },
-  "NlcW0mxBPNw": {
-   "ctr": 4.6,
-   "impr": 23881
-  },
-  "65MMo6_gA5Y": {
-   "ctr": 5.3,
-   "impr": 22434
-  },
-  "JLNoq73XD78": {
-   "ctr": 6.7,
-   "impr": 21692
-  },
-  "DPhdD5_FsF4": {
-   "ctr": 4.4,
-   "impr": 19970
-  },
-  "C0YeArPX8NE": {
-   "ctr": 8.4,
-   "impr": 14295
-  },
-  "-3iFkurES4Y": {
-   "ctr": 11.5,
-   "impr": 12536
-  },
-  "xa0ZyGtqz4k": {
-   "ctr": 7.2,
-   "impr": 10639
-  },
-  "wNnnv517yjE": {
-   "ctr": 1.8,
-   "impr": 10278
-  },
-  "FRP7s6r6SQM": {
-   "ctr": 8.2,
-   "impr": 7707
-  },
-  "vJVAPN63VNc": {
-   "ctr": 3.7,
-   "impr": 7582
-  },
-  "3hWck9jTXcw": {
-   "ctr": 6.4,
-   "impr": 6822
-  },
-  "-nMoZvQAGMo": {
-   "ctr": 3.7,
-   "impr": 6373
-  },
-  "8cB1BlwWBPY": {
-   "ctr": 3.6,
-   "impr": 4096
-  },
-  "_XxKcsDBZrw": {
-   "ctr": 7.8,
-   "impr": 32000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "RAkGFgdlAAg": {
-   "ctr": 7.5,
-   "impr": 68000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "-IpIfh-dD1Y": {
-   "ctr": 8.1,
-   "impr": 56000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "DysNnVojwsg": {
-   "ctr": 8.6,
-   "impr": 29000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "tahLffs4ZDE": {
-   "ctr": 8.6,
-   "impr": 58000,
-   "src": "since_publish",
-   "date": "2026-10-30"
-  },
-  "4MSzaa8mUZU": {
-   "ctr": 7.8,
-   "impr": 74000,
-   "src": "since_publish",
-   "date": "2026-10-28"
-  },
-  "wjIgB450-CE": {
-   "ctr": 8.8,
-   "impr": 50000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "rS9agSHxsnw": {
-   "ctr": 6.8,
-   "impr": 58000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "QAu3YX8J5hY": {
-   "ctr": 6.6,
-   "impr": 77000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "rO52MWadA0c": {
-   "ctr": 8.5,
-   "impr": 104000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "p1OuOyBkVNM": {
-   "ctr": 6.9,
-   "impr": 32000,
-   "src": "since_publish",
-   "date": "2026-10-13"
-  },
-  "gDWv1d-hHSw": {
-   "ctr": 7.3,
-   "impr": 62000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "pzqWbNEmo68": {
-   "ctr": 9.9,
-   "impr": 217000,
-   "src": "since_publish",
-   "date": "2026-10-08"
-  },
-  "b3t0vTvWXss": {
-   "ctr": 8.6,
-   "impr": 138000,
-   "src": "since_publish",
-   "date": "2026-10-08"
-  },
-  "ZhKPCV8pd-o": {
-   "ctr": 7.2,
-   "impr": 40000,
-   "src": "since_publish",
-   "date": "2026-10-08"
-  },
-  "Zs3Qcyo-PbM": {
-   "ctr": 10.7,
-   "impr": 147000,
-   "src": "since_publish",
-   "date": "2026-10-08"
-  },
-  "rqadvGCJfUA": {
-   "ctr": 7.9,
-   "impr": 70000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "BN2icqAp6NU": {
-   "ctr": 9.7,
-   "impr": 56000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "7bgYJpcOspk": {
-   "ctr": 6.8,
-   "impr": 33000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "IzAgC9zGKe0": {
-   "ctr": 10.1,
-   "impr": 150000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "x6Nv9-M_G7U": {
-   "ctr": 6.7,
-   "impr": 32000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "gAN6UkRg6T4": {
-   "ctr": 8.2,
-   "impr": 108000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "d1oSSTNmz-s": {
-   "ctr": 8.8,
-   "impr": 74000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "SU05e_EDV6Q": {
-   "ctr": 7.2,
-   "impr": 34000,
-   "src": "since_publish",
-   "date": "2026-10-28"
-  },
-  "RJsxtLp1SXs": {
-   "ctr": 7.8,
-   "impr": 84000,
-   "src": "since_publish",
-   "date": "2026-10-25"
-  },
-  "iJOo86XGLlw": {
-   "ctr": 6.7,
-   "impr": 64000,
-   "src": "since_publish",
-   "date": "2026-10-22"
-  },
-  "s5P4FVmAJQo": {
-   "ctr": 8.9,
-   "impr": 115000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "XkDyD08uedI": {
-   "ctr": 5.6,
-   "impr": 108000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "hqIVNoootfc": {
-   "ctr": 8.2,
-   "impr": 47000,
-   "src": "since_publish",
-   "date": "2026-10-14"
-  },
-  "CmLASVI6wHs": {
-   "ctr": 7.6,
-   "impr": 40000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "KF0VLj1dNhk": {
-   "ctr": 5.0,
-   "impr": 44000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "oj17_P9Z6_U": {
-   "ctr": 6.7,
-   "impr": 2875000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "FL5YdkNX6-0": {
-   "ctr": 5.1,
-   "impr": 218000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "PkFgm1NB7HY": {
-   "ctr": 3.7,
-   "impr": 703000,
-   "src": "since_publish",
-   "date": "2026-10-17"
-  },
-  "9wNUf_jztmM": {
-   "ctr": 5.8,
-   "impr": 422000,
-   "src": "since_publish",
-   "date": "2026-10-22"
-  },
-  "v8TaNViPUBQ": {
-   "ctr": 8.6,
-   "impr": 33000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "ElH8TTbk0u4": {
-   "ctr": 8.6,
-   "impr": 52000,
-   "src": "since_publish",
-   "date": "2026-10-04"
-  },
-  "x1RwDsGxiVI": {
-   "ctr": 9.3,
-   "impr": 232000,
-   "src": "since_publish",
-   "date": "2026-10-31"
-  },
-  "uALbXGyov90": {
-   "ctr": 7.6,
-   "impr": 53000,
-   "src": "since_publish",
-   "date": "2026-11-03"
-  },
-  "VvlO4mfBtjw": {
-   "ctr": 8.7,
-   "impr": 103000,
-   "src": "since_publish",
-   "date": "2026-11-02"
-  },
-  "TEWqdTxGoR0": {
-   "ctr": 7.4,
-   "impr": 34000,
-   "src": "since_publish",
-   "date": "2026-11-05"
-  },
-  "blacSH9Vcjc": {
-   "ctr": 6.8,
-   "impr": 85000,
-   "src": "since_publish",
-   "date": "2026-11-04"
-  },
-  "nyNC4vGZmW0": {
-   "ctr": 7.8,
-   "impr": 71000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "7xd2oIE0Ro8": {
-   "ctr": 6.9,
-   "impr": 59000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "aTcsW62HWwc": {
-   "ctr": 7.6,
-   "impr": 45000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "Fxh0r9DUUhM": {
-   "ctr": 7.0,
-   "impr": 99000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "moR-m8s7KA8": {
-   "ctr": 6.2,
-   "impr": 95000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "XX0ovWBeiDQ": {
-   "ctr": 7.5,
-   "impr": 89000,
-   "src": "since_publish",
-   "date": "2026-11-17"
-  },
-  "4P6OItGsAss": {
-   "ctr": 6.2,
-   "impr": 56000,
-   "src": "since_publish",
-   "date": "2026-11-16"
-  },
-  "Iqb4xtxYJLI": {
-   "ctr": 8.9,
-   "impr": 130000,
-   "src": "since_publish",
-   "date": "2026-11-09"
-  },
-  "sSVlhAiG3bA": {
-   "ctr": 5.7,
-   "impr": 54000,
-   "src": "since_publish",
-   "date": "2026-11-18"
-  },
-  "-gGbmhvW52M": {
-   "ctr": 7.3,
-   "impr": 43000,
-   "src": "since_publish",
-   "date": "2026-11-19"
-  },
-  "24iMDBM3-Mw": {
-   "ctr": 7.2,
-   "impr": 40000,
-   "src": "since_publish",
-   "date": "2026-11-25"
-  },
-  "Tb0l_cjiV08": {
-   "ctr": 9.0,
-   "impr": 50000,
-   "src": "since_publish",
-   "date": "2026-11-24"
-  },
-  "e-A_BKDBBIs": {
-   "ctr": 7.0,
-   "impr": 40000,
-   "src": "since_publish",
-   "date": "2026-11-26"
-  },
-  "_0nI4vtrx0s": {
-   "ctr": 10.9,
-   "impr": 10000,
-   "src": "since_publish",
-   "date": "2026-11-26"
-  },
-  "JBaJlvN4Bj8": {
-   "ctr": 6.8,
-   "impr": 40000,
-   "src": "since_publish",
-   "date": "2026-11-26"
-  },
-  "Pizxa8HVRWI": {
-   "ctr": 5.5,
-   "impr": 571000,
-   "src": "since_publish",
-   "date": "2026-11-26"
-  },
-  "Zn9lGEOU3P8": {
-   "ctr": 7.7,
-   "impr": 71000,
-   "src": "since_publish",
-   "date": "2026-11-26"
-  },
-  "RvaqKB8UcJo": {
-   "ctr": 7.2,
-   "impr": 74000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "uoQeeM6PL5A": {
-   "ctr": 6.6,
-   "impr": 67000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "vicl_sFj8kY": {
-   "ctr": 5.5,
-   "impr": 483000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "o_wLdLEK5tk": {
-   "ctr": 7.8,
-   "impr": 34000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "p8xylTGN5QQ": {
-   "ctr": 8.2,
-   "impr": 50000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "23XDH1gjJFA": {
-   "ctr": 9.0,
-   "impr": 42000,
-   "src": "since_publish",
-   "date": "2026-11-30"
-  },
-  "fQWqxBqIe7c": {
-   "ctr": 9.2,
-   "impr": 176000,
-   "src": "since_publish",
-   "date": "2026-12-11"
-  },
-  "E6h8a6drDF0": {
-   "ctr": 8.3,
-   "impr": 34000,
-   "src": "since_publish",
-   "date": "2026-12-09"
-  },
-  "eFdwTkwJpeo": {
-   "ctr": 8.4,
-   "impr": 60000,
-   "src": "since_publish",
-   "date": "2026-12-09"
-  },
-  "xbkS7GYy4oE": {
-   "ctr": 7.8,
-   "impr": 80000,
-   "src": "since_publish",
-   "date": "2026-12-08"
-  },
-  "40etm2xKbtg": {
-   "ctr": 8.5,
-   "impr": 39000,
-   "src": "since_publish",
-   "date": "2026-12-06"
-  },
-  "9qOTiDCAQpw": {
-   "ctr": 4.9,
-   "impr": 191000,
-   "src": "since_publish",
-   "date": "2026-12-09"
-  },
-  "HRVb5wvuFZs": {
-   "ctr": 5.7,
-   "impr": 218000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "gMmk9lpygaY": {
-   "ctr": 9.6,
-   "impr": 83000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "-i5zM58Hvk8": {
-   "ctr": 7.0,
-   "impr": 52000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "2oH3VMGO97I": {
-   "ctr": 8.2,
-   "impr": 45000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "HHcVX8BI-KQ": {
-   "ctr": 8.2,
-   "impr": 31000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "4E0_9STbzVM": {
-   "ctr": 7.5,
-   "impr": 23000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "3-p35lkvmlo": {
-   "ctr": 6.8,
-   "impr": 292000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "poocX6HiPZE": {
-   "ctr": 7.1,
-   "impr": 20000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "EHsby5WLPUU": {
-   "ctr": 9.0,
-   "impr": 53000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "0MAQt4Akd5w": {
-   "ctr": 6.1,
-   "impr": 73000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "kZ7VYUGpfJ0": {
-   "ctr": 6.7,
-   "impr": 22000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "0WU_s1JjMzI": {
-   "ctr": 7.1,
-   "impr": 27000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "g9N0czX0EX0": {
-   "ctr": 6.9,
-   "impr": 26000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "RwWFKbKzXOU": {
-   "ctr": 6.0,
-   "impr": 400000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "6uvXXIJe01c": {
-   "ctr": 6.9,
-   "impr": 136000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "KDJP5me6f1U": {
-   "ctr": 6.8,
-   "impr": 21000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "RPNPQStbzN8": {
-   "ctr": 7.4,
-   "impr": 82000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "PxhyF1jRxNA": {
-   "ctr": 5.8,
-   "impr": 42000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "Dbkq_FItbSg": {
-   "ctr": 7.8,
-   "impr": 52000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "JcNHe1g5l8o": {
-   "ctr": 6.3,
-   "impr": 72000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "eYsNqTveNlw": {
-   "ctr": 7.3,
-   "impr": 25000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "NRO0UocxWNk": {
-   "ctr": 7.2,
-   "impr": 66000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  },
-  "4hxkqGq3spw": {
-   "ctr": 7.0,
-   "impr": 22000,
-   "src": "since_publish",
-   "date": "2026-12-12"
-  }
- },
- "viewerMix": {
-  "new": 32.1,
-  "casual": 47.4,
-  "regular": 20.5,
-  "monthly": 216000,
-  "asOf": "2026-12-10"
- },
- "subsStudio": {
-  "n": 74100,
-  "date": "2026-12-12",
-  "time": "07:23"
- },
- "showsNote": "各節目 CTR＝近 30 天上片（11/11–12/9）集數的 Studio「自發布至今」曝光加權（逐支由每日任務 12/11 抓取）；Good Invest＝EP38、Better Living＝EP22＋EP23；無新片節目（Good Income、Entrepreneurship）沿用前期值",
- "channelNote": "2026-12-11（週五，涵蓋 12/7–12/11）：內建瀏覽器 social@ 身分抓取。Studio 28 天（11/13–12/10）影片縮圖曝光 339.5 萬＠6.3%（上期 11/8–12/5 372.9 萬＠6.2%）、因曝光產生的互動觀看 21.4 萬、平均觀看 5:24；觀看：影片 77.1 萬／Shorts 約 34.2 萬，合計 111.3 萬（典型 42.8–75.8 萬）、觀看時間 3.0 萬小時（典型 3.1–4.7 萬，偏低）；訂閱 28 天 +1,223（上期 +1,364；Studio 標新訂閱者較前期少 45.3%）；精確訂閱 74,089（12/11 20:43；12/9 12:02 為 73,978、12/6 15:43 為 73,880，5.2 天 +209、每天約 +40）。流量（影片）瀏覽 86.1%／推薦 8.2%／搜尋 1.9%；未訂閱者觀看時間 69.4%；男 75.4%／女 24.6%，45 歲以上 74.8%（65 歲以上 20.4%）；裝置 手機 49.7%／電視 24.6%／電腦 16.9%；台灣 78.7%；「全部通知」10.1%。每月觀眾 21.6 萬（新 32.1%／一般 47.4%／忠實 20.5%）。觀眾在線時段：平日 12:00–13:00 與 16:00–22:00「許多」、上午 7:00–11:00「一些」；週五 12:00 起與週末 9:00–22:00「許多」。過去 48 小時觀看 133,874：美出口管制 Shorts 2.9 萬、美禁中國修機台 Shorts 2.1 萬、Rapidus Shorts 1.6 萬。28 天熱門（影片）：退休集 13.8 萬、BL EP23 8.9 萬、GI EP38 5.3 萬、0056 集 4.7 萬、黃仁勳集 3.6 萬；含 Shorts 第二名是 Rapidus Shorts 11.2 萬。新觀眾最愛：退休集 9.1 萬、Rapidus Shorts 3.8 萬、EP23 1.3 萬、台積電 9.9 兆 Shorts 1.1 萬。推動成長（90 天）：EP37、台積電 9.9 兆 Shorts、Rapidus Shorts、Hank 集、1.4 奈米集皆「中」。0:30 續看：12/3 巴菲特 72%、11/27 72%、11/18 70%、11/23 70%、12/1 70%、12/9 載板 69%。觀眾也在看的頻道：寶傑怎麼說、TVBS 財經、小宇宙大爆發、風傳媒、CMoney；觀眾 7 天看的內容：言究院〈黃仁勳參院聽證 37 分鐘精華〉246.9 萬、中天〈黃仁勳回應參議員〉Shorts 174.8 萬、財訊〈黃仁勳事件後 台灣的勝算在哪裡 ft. 黃欽勇〉50.5 萬、AI時代說明書〈魏哲家：半導體最強的國家是美國〉Shorts 37.1 萬、大紀元〈川普在台積電新廠奠基典禮演講〉15.6 萬。逐支（Studio 前 24 小時＠曝光）：GM 12/7 6.4%＠6.9 萬（11:06 上片）、12/8 7.6%＠5.7 萬（11:05）、12/9 7.2%＠2.2 萬（11:27，搜尋 9.4%）、12/10 7.1%＠2.1 萬（11:21，搜尋 7.9%）、12/11 上片九小時 8.6%＠1.6 萬（11:38，00919）；本週五集都沒有開 A/B（Slack 每日回報「縮圖無測試」）。12/4 Rapidus 集累計 6.9%＠13.6 萬。BL EP23 累計 6.0%＠39.9 萬、觀看 8.9 萬，線上縮圖已換回「我現在只買 ETF」。GI EP38 累計 6.8%＠29.2 萬。Hank 集累計 3.7%＠76.4 萬。Slack 每日讀數：12/7 6.4%、12/8 8.5%（Studio 前 24 小時 7.6%，差 0.9 點）、12/9 7.2%、12/10 7.1%。｜2026-12-06（週日補跑，涵蓋 11/30–12/06；12/4 週五排程未啟動）：內建瀏覽器 social@ 身分抓取。Studio 28 天（11/8–12/5）影片縮圖曝光 372.9 萬＠6.2%（上期 10/27–11/23 398.9 萬＠6.1%）、因曝光產生的互動觀看 23.3 萬、平均觀看 5:20；觀看：影片 82.6 萬／Shorts 22.2 萬，資訊主頁 28 天合計 99.3 萬（典型 38.4–72.6 萬）、觀看時間 3.2 萬小時（典型 3.5–5.0 萬，偏低）；訂閱 28 天 +1,364（上期 +1,953）；精確訂閱 73,880（12/6 15:43；11/30 03:55 為 73,524，6.5 天 +356、每天約 +55）。流量（影片）瀏覽 85.8%／推薦 8.6%／搜尋 1.8%；未訂閱者觀看時間 68.3%；男 75.0%／女 25.1%，45 歲以上 71.4%；裝置 手機 48.7%／電視 24.4%／電腦 18.0%；台灣 82.9%；「全部通知」10.1%。每月觀眾 20.6 萬（新 30.9%／一般 47.8%／忠實 21.3%）。觀眾在 YouTube 上的時段：平日 17:00–22:00「許多」、白天只有「一些」，週五 12:00 與週末 9:00–22:00「許多」。28 天熱門：退休集 12.5 萬、GFI EP4 8.5 萬、BL EP23 8.4 萬、EP38 5.2 萬、黃仁勳集 4.7 萬；新觀眾最愛：退休集 8.8 萬、GFI EP4 1.9 萬、Rapidus Shorts 1.3 萬、EP23 1.1 萬。過去 48 小時：Rapidus Shorts 7.7 萬、12/4 GM 2.4 萬、退休集 1.4 萬。推動成長（90 天）：EP37／Hank 集／1.4 奈米集／GFI EP4「中」。0:30 續看：12/3 巴菲特 72%、11/27 72%、11/23 70%、12/1 70%。觀眾也在看的頻道：寶傑點兵、TVBS 財經、小宇宙大爆發、風傳媒、游庭皓；觀眾 7 天看的內容：CMoney〈投資改變了他們的生活 ft. 黃鐙輝〉94.4 萬、師父商學院〈吳淡如談 2027 投資佈局〉51.9 萬、TVBS 金臨天下 11/28 34.0 萬、CMoney〈月存 1 萬 0050 還是 0056〉24.2 萬、Smart 智富〈破年線 0050 如何加碼〉8.6 萬。逐支（Studio 前 24 小時＠曝光）：GM 11/30 8.1%＠4.2 萬（A/B 台積電 9.9 兆 53.5% 對輝達 GTC 鴻海東元 46.5%，停止）、12/1 6.0%＠3.8 萬（特斯拉 SpaceX 52.1% 對 MLCC 47.9%，停止）、12/2 7.1%＠3.5 萬、累計 7.4%＠7.0 萬（鴻海獨吞 54.8% 對輝達 SpaceX 太空 AI 45.2%，停止）、12/3 7.3%＠1.8 萬（巴菲特同題兩種寫法 51.9／48.1，停止）、12/4 7.3%＠10.1 萬、累計 7.1%＠12.1 萬、觀看 3.3 萬（龍潭三期／Rapidus 60.0% 勝聯發科 ASIC 40.0%，完成）；上片時間 11:58、11:44、12:02、11:56、11:45。11/27 A/B 結果 48.7／51.3 停止、11/28 48.3／51.7 停止。BL EP23 十天 6.0%＠37.6 萬、觀看 8.4 萬、訂閱 +138、新觀眾 9%／一般 55%／忠實 35%、女性 28.7%、未訂閱觀看時間 80.0%、無 A/B。GI EP38 十六天 6.8%＠28.7 萬。Hank 集累計 76.1 萬＠3.7%（巴菲特辭世週未見重推）。新觀眾比：GM 11/27 4%、11/28 5%、11/30 4%、12/1 5%、12/2 5%、12/3 1%（忠實 81%）。Slack 每日讀數：11/30 8.2%、12/1 6.1%、12/2 9.0%（Studio 前 24 小時 7.1%，差 1.9 點）、12/3 7.3%。｜2026-11-30（週一凌晨補跑，涵蓋 11/23–11/29）：Studio 頻道洞察 28 天（11/1–11/28）觀看 88.1 萬（典型 37 萬–72.7 萬，高於平常）、觀看時間 3.4 萬小時、訂閱 +1,953（影片 +1,733、Shorts +29；上期 +2,346）；內容分頁影片 83.7 萬／Shorts 4.3 萬、新觀眾 5.2 萬、忠實觀眾 3.6 萬；流量 瀏覽 80.8%／推薦 9.2%／Shorts 推薦 3.4%／搜尋 2.2%；回訪觀眾僅看影片 92%；每月觀眾 18.8 萬（新 32%／一般 46%／忠實 21%，11/28）；精確訂閱 73,524（11/30 03:55；11/26 17:02 為 73,408、11/20 12:20 為 73,263，9.6 天 +261、每天約 +27）。過去 48 小時觀看 80,271：BL EP23 蔡宇哲 3.6 萬、週六 GM 1.8 萬、退休集 9,889。28 天熱門：退休集 11.2 萬、GFI EP4 10.0 萬、EP37 6.7 萬。頻道層縮圖曝光／CTR 卡片本週在 hub_content 與 tab-content 都報「系統發生錯誤」，channel.impressions 沿用 11/24 的 10/27–11/23 值。逐支（Studio 前 24 小時＠曝光）：GM 11/23 7.8%＠1.7 萬、11/24 9.9%＠4.4 萬（A/B 台積電打破沉默 64.8% 勝黃仁勳復職）、11/25 8.2%＠2.0 萬（台積電德州 59.2% 勝黃仁勳台股狂漲）、11/26 8.2%＠2.2 萬（川普關稅 53.3%，已停止）、11/27 7.4%＠1.8 萬（iPhone Duo 48.6% 對神達 51.4% 執行中）、週六 11/28 6.2%＠5.9 萬（A/B 執行中 48.3／51.7）；BL EP23（11/26 14:00）24 小時 6.3%＠2.9 萬、三天累計 6.4%＠20.0 萬、觀看 4.7 萬、瀏覽 93.4%；GI EP38 十天 6.9%＠27.7 萬、觀看 5.0 萬。新觀眾比（social@）：GM 11/23 3%、11/24 3%、11/25 2%、11/26 3%；EP38 10%。｜2026-11-24（週二加跑）：Chrome 的 Studio 分頁重抓頻道層，28 天（10/27–11/23）影片曝光 398.9 萬＠6.1%、觀看 83.5 萬、每月觀眾 18.7 萬（新 32.2%／一般 46.6%／忠實 21.2%）。｜2026-11-20 週更（改為每週五中午）：Studio 28 天（10/22–11/18）影片縮圖曝光 370.4 萬、點閱率 6.1%（上期 10/17–11/13 341.6 萬＠6.0%）、平均觀看 5:51；總覽觀看 81.9 萬、內容分頁影片 77.8 萬／Shorts 4.3 萬、觀看時間 3.3 萬小時；訂閱 +2,346（影片 +2,049、Shorts +26；上期 +2,226）；精確訂閱 73,263（11/20 12:20；11/15 22:02 為 73,038，4.6 天 +225）。流量（影片）瀏覽 82.7%／推薦 10.2%／搜尋 2.4%；未訂閱者觀看時間 66.1%；男 76.4%／女 23.6%，45 歲以上 66.4%；裝置 手機 49.8%／電視 21.0%／電腦 20.5%；台灣 81.9%；「全部通知」訂閱者 10.1%。通常獲得的觀看（最初 28 天）：影片 1.4–2.2 萬、Shorts 3,500–7,200；回訪觀眾僅看影片 92%。28 天熱門：EP37 10.9 萬、退休集 10.1 萬、GFI EP4 9.1 萬、黃仁勳集 4.7 萬、0056 集 4.3 萬。過去 48 小時觀看 40,275。每月觀眾 18.1 萬：新 33.1%／一般 46.3%／忠實 20.6%（11/18）；深受新觀眾喜愛：退休集 6.6 萬、EP37 3.1 萬、GFI EP4 1.7 萬、黃仁勳集 1.1 萬、EP33 9,485；推動成長（90 天）：退休集「非常高」、EP37／Hank 集／1.4 奈米集「中」、30 座廠集「低」。觀眾也在看的頻道：風傳媒、TVBS 財經、游庭皓、關我什麼事、言究院；觀眾 7 天看的內容：邦妮區塊鏈〈黃仁勳為何必須走〉86.3 萬、小宇宙大爆發〈毀滅性崩盤還沒完？ft. 闕又上〉65.8 萬、商業周刊〈新台幣為何大縮水〉59.6 萬、玩股網〈006208 一拆八 vs 0050〉15.9 萬、BC 股倉〈高股息 ETF 配息排行榜〉10.8 萬。逐支重點：11/16 Vera Rubin 集 9.9%＠8.0 萬／訂閱 +45／新觀眾 6%（A/B 61.4% 勝友達賣廠版）、11/17 聯發科 TPU 集 7.3%＠4.8 萬（A/B 55.8%，「台股狂瀉 2,635 點」版 44.2%，已停止）、11/18 BIS 集 8.7%＠4.1 萬、11/19 親飛輝達集一天 9.4%＠2.4 萬、11/20 國安基金集兩小時 11.7%＠6,227（A/B 54.2% 執行中）；0056 集六天 5.8%＠19.7 萬／+64／一般觀眾 55%／未訂閱 77.5%；雨果 EP22 八天 4.9%＠13.2 萬／+20／新觀眾 4%；GFI EP4 5.5%＠44.5 萬／+245。｜前期紀錄：2026-11-15：Studio 已改版為「頻道洞察資料」（hub_overview／hub_content／hub_audience），影片層同步改為 hub_reach／hub_audience。28 天（10/17–11/13）：縮圖曝光 341.6 萬、點閱率 6.0%（上期 10/11–11/7 325.8 萬＠6.0%；漏斗卡另標 353.0 萬）、平均觀看 6:02；總覽觀看 75.0 萬（一般 36.6 萬–71.9 萬，高於平常）、內容分頁 71.1 萬、觀看時間 3.2 萬小時（一般 3.0–4.5 萬）；訂閱 +2,226（上期 +2,240）；精確訂閱 72,986（11/15 13:50；11/8 72,578、七天 +408）。流量 瀏覽 81.0%／推薦 11.5%／搜尋 2.8%；未訂閱者觀看時間 65.1%；性別 男 77.6%／女 22.3%，45 歲以上 65.3%（45–54 歲 28.8、55–64 歲 23.9、65+ 12.6）；裝置 手機 50.6%／電腦 20.7%／電視 20.3%；台灣 77.6%。28 天熱門：顧姐 EP37 10.8 萬、退休集 8.8 萬、GFI EP4 7.6 萬、黃仁勳集 3.1 萬、EP33 2.3 萬。過去 48 小時觀看 96,380：黃仁勳集 3.5 萬、0056 集 2.4 萬、GFI EP4 8,930。每月觀眾 17.0 萬：新 33.2%／游離 46.4%／一般 20.4%（11/13）；深受新觀眾喜愛：退休集 5.6 萬、EP37 3.1 萬、GFI EP4 1.4 萬、EP33 1.1 萬、55 歲集 7,472；推動成長（90 天）：退休集「非常高」、EP35／Hank 集／EP37／1.4 奈米集「中」。開場 0:30 續看：記憶體集 73%、旺宏 69%、388 億 69%、侯永清前段設備集 69%、二奈米 68%、SpaceX 68%。觀眾也在看的頻道：風傳媒、TVBS 財經、游庭皓、關我什麼事、言究院；觀眾 7 天看的內容：風傳媒〈台股為何大跌？施俊吉〉36.6 萬、今周刊〈買台積電還是 0050？周行一〉33.3 萬、TVBS〈高股息拖累財富？505 退休提領法〉25.5 萬、TVBS 金臨天下 24.1 萬、柴鼠 ETF 人氣榜 20.3 萬。逐支重點：黃仁勳集 9.3%＠13.8 萬（標題 A/B「台股 AI 鏈」版 60.1% 勝「黃仁勳全面退出輝達」版）、0056 集一天 6.3%＠10.5 萬／訂閱 +36（A/B 勝「大台北」版 58.8%）、侯永清集 8.8%＠3.0 萬、Terafab 7.8%＠7.7 萬（A/B 勝「黃仁勳遭情報調查」版 66.6%）、GFI EP4 5.6%＠38.7 萬／訂閱 +213／新觀眾 12%／未訂閱 80.4%、EP37 5.6%＠55.8 萬／+852／新觀眾 25%、雨果 EP22 5.6%＠6.6 萬／+12。｜前期紀錄：2026-11-08：Studio 28 天（10/11–11/7）：縮圖曝光 325.8 萬、點閱率 6.0%（上期 10/8–11/4 317.8 萬＠5.9%；Studio 標「與前 28 天相比少 38%」）、平均觀看 6:22；總覽觀看 72.0 萬「與平常差不多」（一般 35 萬–74.2 萬）、內容分頁影片 66.8 萬「比平常多 11.1 萬」（一般 30.2–55.7 萬）、觀看時間 3.3 萬小時；訂閱 +2,240「比平常少 360」（一般 2,600–3,700；上期 +2,238 少 362、再上期 +1,557 少 1,043）；流量 瀏覽 77.9%／推薦 13.0%／搜尋 4.1%；未訂閱者觀看時間 65.5%；28 天性別 男 77.8%／女 22.2%，45 歲以上 65.7%；裝置 手機 51.5%／電視 20.3%／電腦 20.0%；台灣 78.7%。28 天熱門：顧姐 EP37 10.6 萬（8:52／21.1%）、退休集 8.1 萬、GFI EP4 3.7 萬（4:45／31.0%）、魏哲家集 3.4 萬。過去 48 小時觀看 58,354，其中 GFI EP4 29,095、退休集 8,787、省稅 Shorts 2,936。最新影片 11/06 GM〈費半暴跌 12%〉上傳 2 天 10 小時 9,817 觀看（一般 9,000–1.7 萬）、CTR 8.7%、Studio 標「點閱率較高但觀看時間較短」（4:58，一般 5:37–6:00）。開場續看：記憶體集 73%、HBM 集 71%、旺宏 70%、388 億廠房 69%、二奈米 69%（高於一般）；GFI EP4 63%、魏哲家 62%、南亞科 56%（低於一般）。觀眾分頁：每月觀眾 新 35.3%／游離 45.1%／一般 19.6%（11/7）；推動成長 退休集「非常高」、EP2／EP35／Hank 集／1.4 奈米集「中」、EP37 資料蒐集中、侯永清集「低」；鈴鐺全部通知 10.1%。觀眾也在看的頻道（28 天）：風傳媒、游庭皓、關我什麼事、蔡明翰、非凡；觀眾 7 天看的內容：風傳媒〈外資狂賣台積電！5 萬點卡關該賣嗎？張錫〉42.2 萬、言究院〈黑色星期五？Intel 一天蒸發三成〉45.3 萬、經濟艙〈年底先大漲、2027 整年放空〉25.3 萬、游庭皓 11/2〈費半暴跌 7%〉26.9 萬、蔡明翰〈費半 -7.2%、買點到了？〉22.1 萬。"
+  "period": "2026/11/13–2026/12/10",
+  "channel": {
+    "impressions": 3395000,
+    "ctr": 6.3,
+    "views28": 771000,
+    "period": "2026-11-13~2026-12-10"
+  },
+  "shows": {
+    "Better Living 美好生活": {
+      "impr": 590000,
+      "videos": 2,
+      "ctr": 5.6,
+      "topctr": {
+        "id": "RwWFKbKzXOU",
+        "title": "投資總是違反人性？睡不好是因為你太努力了！有錢但不快樂你願意嗎？ft. 哇賽心理",
+        "ctr": 6.0,
+        "views": 89705
+      }
+    },
+    "Good Invest 美好投資": {
+      "impr": 292000,
+      "videos": 1,
+      "ctr": 6.8,
+      "topctr": {
+        "id": "3-p35lkvmlo",
+        "title": "台股跌得比美股更重？定期定額投資大盤，還有這個選擇 ft. 李柏鋒｜EP38 #",
+        "ctr": 6.8,
+        "views": 53507
+      }
+    },
+    "Entrepreneurship": {
+      "impr": 703000,
+      "videos": 1,
+      "ctr": 3.7,
+      "topctr": {
+        "id": "PkFgm1NB7HY",
+        "title": "「買好資產，就是跟時間做朋友！」美好證券董事長 Hank 深度導讀：巴菲特如何從",
+        "ctr": 3.7,
+        "views": 78158
+      }
+    },
+    "Good Morning 美好": {
+      "impr": 1439000,
+      "videos": 23,
+      "ctr": 7.4,
+      "topctr": {
+        "id": "gMmk9lpygaY",
+        "title": "輝達 Vera Rubin 傳延後放量！鴻海廣達沒事，為何「換新材料的速度」才是",
+        "ctr": 9.6,
+        "views": 23655
+      }
+    },
+    "Good Income": {
+      "impr": 444000,
+      "videos": 1,
+      "ctr": 5.5,
+      "topctr": {
+        "id": "vicl_sFj8kY",
+        "title": "#高股息 配 5%，拿到手剩 3.5%？會計師揭退休族領息的稅務陷阱 ft. 李",
+        "ctr": 5.5,
+        "views": 91908
+      }
+    }
+  },
+  "videos": {
+    "GIEKO1DQMsU": {
+      "ctr": 7.2,
+      "impr": 698797
+    },
+    "7iFxcXD2Ru8": {
+      "ctr": 5.4,
+      "impr": 502562
+    },
+    "g_17YMQRXvI": {
+      "ctr": 5.7,
+      "impr": 494484
+    },
+    "rhj-cJfMdy0": {
+      "ctr": 4.1,
+      "impr": 277515
+    },
+    "ZAQe284luAE": {
+      "ctr": 6.9,
+      "impr": 227494
+    },
+    "iafFE0iEXtE": {
+      "ctr": 6.6,
+      "impr": 165287
+    },
+    "I79Z8p8wTFk": {
+      "ctr": 7.8,
+      "impr": 157272
+    },
+    "KS5UEKlrezA": {
+      "ctr": 6.8,
+      "impr": 150485
+    },
+    "h6KX7WXkfzU": {
+      "ctr": 8.0,
+      "impr": 139948
+    },
+    "pNPMEDoIhrw": {
+      "ctr": 8.6,
+      "impr": 124152
+    },
+    "MB6NF35pI9c": {
+      "ctr": 6.2,
+      "impr": 105442
+    },
+    "egqD41-P6Jg": {
+      "ctr": 10.2,
+      "impr": 96423
+    },
+    "8d3huL8b4Ng": {
+      "ctr": 10.0,
+      "impr": 89784
+    },
+    "vMn0bPtsKVo": {
+      "ctr": 7.7,
+      "impr": 76203
+    },
+    "szWe052Mlp8": {
+      "ctr": 8.5,
+      "impr": 72768
+    },
+    "QFeNsNMzIMo": {
+      "ctr": 8.9,
+      "impr": 58690
+    },
+    "pP3UCseTJxc": {
+      "ctr": 8.0,
+      "impr": 56174
+    },
+    "JHLiFF3j4aw": {
+      "ctr": 6.7,
+      "impr": 53335
+    },
+    "bbKNIG79Izk": {
+      "ctr": 8.9,
+      "impr": 46726
+    },
+    "64uzCevRsrM": {
+      "ctr": 11.3,
+      "impr": 45956
+    },
+    "1Jov9OQ6QO0": {
+      "ctr": 7.6,
+      "impr": 45478
+    },
+    "XbUBQEHehVs": {
+      "ctr": 10.7,
+      "impr": 43004
+    },
+    "McXYAe9KvWc": {
+      "ctr": 9.3,
+      "impr": 42166
+    },
+    "W2fmpAPLWi0": {
+      "ctr": 10.0,
+      "impr": 41418
+    },
+    "mNHUpX2VleA": {
+      "ctr": 9.3,
+      "impr": 41113
+    },
+    "aLSX2SYQ12Y": {
+      "ctr": 9.8,
+      "impr": 39189
+    },
+    "3r6uOwTqP_Y": {
+      "ctr": 9.1,
+      "impr": 36989
+    },
+    "0y81JOe5BTE": {
+      "ctr": 6.6,
+      "impr": 36385
+    },
+    "0UMcpRWKOpw": {
+      "ctr": 7.2,
+      "impr": 28371
+    },
+    "44mxk7UgAsI": {
+      "ctr": 6.9,
+      "impr": 26709
+    },
+    "NlcW0mxBPNw": {
+      "ctr": 4.6,
+      "impr": 23881
+    },
+    "65MMo6_gA5Y": {
+      "ctr": 5.3,
+      "impr": 22434
+    },
+    "JLNoq73XD78": {
+      "ctr": 6.7,
+      "impr": 21692
+    },
+    "DPhdD5_FsF4": {
+      "ctr": 4.4,
+      "impr": 19970
+    },
+    "C0YeArPX8NE": {
+      "ctr": 8.4,
+      "impr": 14295
+    },
+    "-3iFkurES4Y": {
+      "ctr": 11.5,
+      "impr": 12536
+    },
+    "xa0ZyGtqz4k": {
+      "ctr": 7.2,
+      "impr": 10639
+    },
+    "wNnnv517yjE": {
+      "ctr": 1.8,
+      "impr": 10278
+    },
+    "FRP7s6r6SQM": {
+      "ctr": 8.2,
+      "impr": 7707
+    },
+    "vJVAPN63VNc": {
+      "ctr": 3.7,
+      "impr": 7582
+    },
+    "3hWck9jTXcw": {
+      "ctr": 6.4,
+      "impr": 6822
+    },
+    "-nMoZvQAGMo": {
+      "ctr": 3.7,
+      "impr": 6373
+    },
+    "8cB1BlwWBPY": {
+      "ctr": 3.6,
+      "impr": 4096
+    },
+    "_XxKcsDBZrw": {
+      "ctr": 7.8,
+      "impr": 32000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "RAkGFgdlAAg": {
+      "ctr": 7.5,
+      "impr": 68000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "-IpIfh-dD1Y": {
+      "ctr": 8.1,
+      "impr": 56000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "DysNnVojwsg": {
+      "ctr": 8.6,
+      "impr": 29000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "tahLffs4ZDE": {
+      "ctr": 8.6,
+      "impr": 58000,
+      "src": "since_publish",
+      "date": "2026-10-30"
+    },
+    "4MSzaa8mUZU": {
+      "ctr": 7.8,
+      "impr": 74000,
+      "src": "since_publish",
+      "date": "2026-10-28"
+    },
+    "wjIgB450-CE": {
+      "ctr": 8.8,
+      "impr": 50000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "rS9agSHxsnw": {
+      "ctr": 6.8,
+      "impr": 58000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "QAu3YX8J5hY": {
+      "ctr": 6.6,
+      "impr": 77000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "rO52MWadA0c": {
+      "ctr": 8.5,
+      "impr": 104000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "p1OuOyBkVNM": {
+      "ctr": 6.9,
+      "impr": 32000,
+      "src": "since_publish",
+      "date": "2026-10-13"
+    },
+    "gDWv1d-hHSw": {
+      "ctr": 7.3,
+      "impr": 62000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "pzqWbNEmo68": {
+      "ctr": 9.9,
+      "impr": 217000,
+      "src": "since_publish",
+      "date": "2026-10-08"
+    },
+    "b3t0vTvWXss": {
+      "ctr": 8.6,
+      "impr": 138000,
+      "src": "since_publish",
+      "date": "2026-10-08"
+    },
+    "ZhKPCV8pd-o": {
+      "ctr": 7.2,
+      "impr": 40000,
+      "src": "since_publish",
+      "date": "2026-10-08"
+    },
+    "Zs3Qcyo-PbM": {
+      "ctr": 10.7,
+      "impr": 147000,
+      "src": "since_publish",
+      "date": "2026-10-08"
+    },
+    "rqadvGCJfUA": {
+      "ctr": 7.9,
+      "impr": 70000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "BN2icqAp6NU": {
+      "ctr": 9.7,
+      "impr": 56000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "7bgYJpcOspk": {
+      "ctr": 6.8,
+      "impr": 33000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "IzAgC9zGKe0": {
+      "ctr": 10.1,
+      "impr": 150000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "x6Nv9-M_G7U": {
+      "ctr": 6.7,
+      "impr": 32000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "gAN6UkRg6T4": {
+      "ctr": 8.2,
+      "impr": 108000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "d1oSSTNmz-s": {
+      "ctr": 8.8,
+      "impr": 74000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "SU05e_EDV6Q": {
+      "ctr": 7.2,
+      "impr": 34000,
+      "src": "since_publish",
+      "date": "2026-10-28"
+    },
+    "RJsxtLp1SXs": {
+      "ctr": 7.8,
+      "impr": 84000,
+      "src": "since_publish",
+      "date": "2026-10-25"
+    },
+    "iJOo86XGLlw": {
+      "ctr": 6.7,
+      "impr": 64000,
+      "src": "since_publish",
+      "date": "2026-10-22"
+    },
+    "s5P4FVmAJQo": {
+      "ctr": 8.9,
+      "impr": 115000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "XkDyD08uedI": {
+      "ctr": 5.6,
+      "impr": 108000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "hqIVNoootfc": {
+      "ctr": 8.2,
+      "impr": 47000,
+      "src": "since_publish",
+      "date": "2026-10-14"
+    },
+    "CmLASVI6wHs": {
+      "ctr": 7.6,
+      "impr": 40000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "KF0VLj1dNhk": {
+      "ctr": 5.0,
+      "impr": 44000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "oj17_P9Z6_U": {
+      "ctr": 6.7,
+      "impr": 2875000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "FL5YdkNX6-0": {
+      "ctr": 5.1,
+      "impr": 218000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "PkFgm1NB7HY": {
+      "ctr": 3.7,
+      "impr": 703000,
+      "src": "since_publish",
+      "date": "2026-10-17"
+    },
+    "9wNUf_jztmM": {
+      "ctr": 5.8,
+      "impr": 422000,
+      "src": "since_publish",
+      "date": "2026-10-22"
+    },
+    "v8TaNViPUBQ": {
+      "ctr": 8.6,
+      "impr": 33000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "ElH8TTbk0u4": {
+      "ctr": 8.6,
+      "impr": 52000,
+      "src": "since_publish",
+      "date": "2026-10-04"
+    },
+    "x1RwDsGxiVI": {
+      "ctr": 9.3,
+      "impr": 232000,
+      "src": "since_publish",
+      "date": "2026-10-31"
+    },
+    "uALbXGyov90": {
+      "ctr": 7.6,
+      "impr": 53000,
+      "src": "since_publish",
+      "date": "2026-11-03"
+    },
+    "VvlO4mfBtjw": {
+      "ctr": 8.7,
+      "impr": 103000,
+      "src": "since_publish",
+      "date": "2026-11-02"
+    },
+    "TEWqdTxGoR0": {
+      "ctr": 7.4,
+      "impr": 34000,
+      "src": "since_publish",
+      "date": "2026-11-05"
+    },
+    "blacSH9Vcjc": {
+      "ctr": 6.8,
+      "impr": 85000,
+      "src": "since_publish",
+      "date": "2026-11-04"
+    },
+    "nyNC4vGZmW0": {
+      "ctr": 7.8,
+      "impr": 71000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "7xd2oIE0Ro8": {
+      "ctr": 6.9,
+      "impr": 59000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "aTcsW62HWwc": {
+      "ctr": 7.6,
+      "impr": 45000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "Fxh0r9DUUhM": {
+      "ctr": 7.0,
+      "impr": 99000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "moR-m8s7KA8": {
+      "ctr": 6.2,
+      "impr": 95000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "XX0ovWBeiDQ": {
+      "ctr": 7.5,
+      "impr": 89000,
+      "src": "since_publish",
+      "date": "2026-11-17"
+    },
+    "4P6OItGsAss": {
+      "ctr": 6.2,
+      "impr": 56000,
+      "src": "since_publish",
+      "date": "2026-11-16"
+    },
+    "Iqb4xtxYJLI": {
+      "ctr": 8.9,
+      "impr": 130000,
+      "src": "since_publish",
+      "date": "2026-11-09"
+    },
+    "sSVlhAiG3bA": {
+      "ctr": 5.7,
+      "impr": 54000,
+      "src": "since_publish",
+      "date": "2026-11-18"
+    },
+    "-gGbmhvW52M": {
+      "ctr": 7.3,
+      "impr": 43000,
+      "src": "since_publish",
+      "date": "2026-11-19"
+    },
+    "24iMDBM3-Mw": {
+      "ctr": 7.2,
+      "impr": 40000,
+      "src": "since_publish",
+      "date": "2026-11-25"
+    },
+    "Tb0l_cjiV08": {
+      "ctr": 9.0,
+      "impr": 50000,
+      "src": "since_publish",
+      "date": "2026-11-24"
+    },
+    "e-A_BKDBBIs": {
+      "ctr": 7.0,
+      "impr": 40000,
+      "src": "since_publish",
+      "date": "2026-11-26"
+    },
+    "_0nI4vtrx0s": {
+      "ctr": 10.9,
+      "impr": 10000,
+      "src": "since_publish",
+      "date": "2026-11-26"
+    },
+    "JBaJlvN4Bj8": {
+      "ctr": 6.8,
+      "impr": 40000,
+      "src": "since_publish",
+      "date": "2026-11-26"
+    },
+    "Pizxa8HVRWI": {
+      "ctr": 5.5,
+      "impr": 571000,
+      "src": "since_publish",
+      "date": "2026-11-26"
+    },
+    "Zn9lGEOU3P8": {
+      "ctr": 7.7,
+      "impr": 71000,
+      "src": "since_publish",
+      "date": "2026-11-26"
+    },
+    "RvaqKB8UcJo": {
+      "ctr": 7.2,
+      "impr": 74000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "uoQeeM6PL5A": {
+      "ctr": 6.6,
+      "impr": 67000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "vicl_sFj8kY": {
+      "ctr": 5.5,
+      "impr": 483000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "o_wLdLEK5tk": {
+      "ctr": 7.8,
+      "impr": 34000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "p8xylTGN5QQ": {
+      "ctr": 8.2,
+      "impr": 50000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "23XDH1gjJFA": {
+      "ctr": 9.0,
+      "impr": 42000,
+      "src": "since_publish",
+      "date": "2026-11-30"
+    },
+    "fQWqxBqIe7c": {
+      "ctr": 9.2,
+      "impr": 176000,
+      "src": "since_publish",
+      "date": "2026-12-11"
+    },
+    "E6h8a6drDF0": {
+      "ctr": 8.3,
+      "impr": 34000,
+      "src": "since_publish",
+      "date": "2026-12-09"
+    },
+    "eFdwTkwJpeo": {
+      "ctr": 8.4,
+      "impr": 60000,
+      "src": "since_publish",
+      "date": "2026-12-09"
+    },
+    "xbkS7GYy4oE": {
+      "ctr": 7.8,
+      "impr": 80000,
+      "src": "since_publish",
+      "date": "2026-12-08"
+    },
+    "40etm2xKbtg": {
+      "ctr": 8.5,
+      "impr": 39000,
+      "src": "since_publish",
+      "date": "2026-12-06"
+    },
+    "9qOTiDCAQpw": {
+      "ctr": 4.9,
+      "impr": 191000,
+      "src": "since_publish",
+      "date": "2026-12-09"
+    },
+    "HRVb5wvuFZs": {
+      "ctr": 5.7,
+      "impr": 218000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "gMmk9lpygaY": {
+      "ctr": 9.6,
+      "impr": 83000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "-i5zM58Hvk8": {
+      "ctr": 7.0,
+      "impr": 52000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "2oH3VMGO97I": {
+      "ctr": 8.2,
+      "impr": 45000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "HHcVX8BI-KQ": {
+      "ctr": 8.2,
+      "impr": 31000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "4E0_9STbzVM": {
+      "ctr": 7.5,
+      "impr": 23000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "3-p35lkvmlo": {
+      "ctr": 6.8,
+      "impr": 292000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "poocX6HiPZE": {
+      "ctr": 7.1,
+      "impr": 20000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "EHsby5WLPUU": {
+      "ctr": 9.0,
+      "impr": 53000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "0MAQt4Akd5w": {
+      "ctr": 6.1,
+      "impr": 73000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "kZ7VYUGpfJ0": {
+      "ctr": 6.7,
+      "impr": 22000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "0WU_s1JjMzI": {
+      "ctr": 7.1,
+      "impr": 27000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "g9N0czX0EX0": {
+      "ctr": 6.9,
+      "impr": 26000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "RwWFKbKzXOU": {
+      "ctr": 6.0,
+      "impr": 400000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "6uvXXIJe01c": {
+      "ctr": 6.9,
+      "impr": 136000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "KDJP5me6f1U": {
+      "ctr": 6.8,
+      "impr": 21000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "RPNPQStbzN8": {
+      "ctr": 7.4,
+      "impr": 82000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "PxhyF1jRxNA": {
+      "ctr": 5.8,
+      "impr": 42000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "Dbkq_FItbSg": {
+      "ctr": 7.8,
+      "impr": 52000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "JcNHe1g5l8o": {
+      "ctr": 6.3,
+      "impr": 72000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "eYsNqTveNlw": {
+      "ctr": 7.3,
+      "impr": 25000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "NRO0UocxWNk": {
+      "ctr": 7.2,
+      "impr": 66000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    },
+    "4hxkqGq3spw": {
+      "ctr": 7.0,
+      "impr": 22000,
+      "src": "since_publish",
+      "date": "2026-12-12"
+    }
+  },
+  "viewerMix": {
+    "new": 32.1,
+    "casual": 47.4,
+    "regular": 20.5,
+    "monthly": 216000,
+    "asOf": "2026-12-10"
+  },
+  "subsStudio": {
+    "n": 74129,
+    "date": "2026-12-12",
+    "time": "12:28"
+  },
+  "showsNote": "各節目 CTR＝近 30 天上片（11/11–12/9）集數的 Studio「自發布至今」曝光加權（逐支由每日任務 12/11 抓取）；Good Invest＝EP38、Better Living＝EP22＋EP23；無新片節目（Good Income、Entrepreneurship）沿用前期值",
+  "channelNote": "2026-12-11（週五，涵蓋 12/7–12/11）：內建瀏覽器 social@ 身分抓取。Studio 28 天（11/13–12/10）影片縮圖曝光 339.5 萬＠6.3%（上期 11/8–12/5 372.9 萬＠6.2%）、因曝光產生的互動觀看 21.4 萬、平均觀看 5:24；觀看：影片 77.1 萬／Shorts 約 34.2 萬，合計 111.3 萬（典型 42.8–75.8 萬）、觀看時間 3.0 萬小時（典型 3.1–4.7 萬，偏低）；訂閱 28 天 +1,223（上期 +1,364；Studio 標新訂閱者較前期少 45.3%）；精確訂閱 74,089（12/11 20:43；12/9 12:02 為 73,978、12/6 15:43 為 73,880，5.2 天 +209、每天約 +40）。流量（影片）瀏覽 86.1%／推薦 8.2%／搜尋 1.9%；未訂閱者觀看時間 69.4%；男 75.4%／女 24.6%，45 歲以上 74.8%（65 歲以上 20.4%）；裝置 手機 49.7%／電視 24.6%／電腦 16.9%；台灣 78.7%；「全部通知」10.1%。每月觀眾 21.6 萬（新 32.1%／一般 47.4%／忠實 20.5%）。觀眾在線時段：平日 12:00–13:00 與 16:00–22:00「許多」、上午 7:00–11:00「一些」；週五 12:00 起與週末 9:00–22:00「許多」。過去 48 小時觀看 133,874：美出口管制 Shorts 2.9 萬、美禁中國修機台 Shorts 2.1 萬、Rapidus Shorts 1.6 萬。28 天熱門（影片）：退休集 13.8 萬、BL EP23 8.9 萬、GI EP38 5.3 萬、0056 集 4.7 萬、黃仁勳集 3.6 萬；含 Shorts 第二名是 Rapidus Shorts 11.2 萬。新觀眾最愛：退休集 9.1 萬、Rapidus Shorts 3.8 萬、EP23 1.3 萬、台積電 9.9 兆 Shorts 1.1 萬。推動成長（90 天）：EP37、台積電 9.9 兆 Shorts、Rapidus Shorts、Hank 集、1.4 奈米集皆「中」。0:30 續看：12/3 巴菲特 72%、11/27 72%、11/18 70%、11/23 70%、12/1 70%、12/9 載板 69%。觀眾也在看的頻道：寶傑怎麼說、TVBS 財經、小宇宙大爆發、風傳媒、CMoney；觀眾 7 天看的內容：言究院〈黃仁勳參院聽證 37 分鐘精華〉246.9 萬、中天〈黃仁勳回應參議員〉Shorts 174.8 萬、財訊〈黃仁勳事件後 台灣的勝算在哪裡 ft. 黃欽勇〉50.5 萬、AI時代說明書〈魏哲家：半導體最強的國家是美國〉Shorts 37.1 萬、大紀元〈川普在台積電新廠奠基典禮演講〉15.6 萬。逐支（Studio 前 24 小時＠曝光）：GM 12/7 6.4%＠6.9 萬（11:06 上片）、12/8 7.6%＠5.7 萬（11:05）、12/9 7.2%＠2.2 萬（11:27，搜尋 9.4%）、12/10 7.1%＠2.1 萬（11:21，搜尋 7.9%）、12/11 上片九小時 8.6%＠1.6 萬（11:38，00919）；本週五集都沒有開 A/B（Slack 每日回報「縮圖無測試」）。12/4 Rapidus 集累計 6.9%＠13.6 萬。BL EP23 累計 6.0%＠39.9 萬、觀看 8.9 萬，線上縮圖已換回「我現在只買 ETF」。GI EP38 累計 6.8%＠29.2 萬。Hank 集累計 3.7%＠76.4 萬。Slack 每日讀數：12/7 6.4%、12/8 8.5%（Studio 前 24 小時 7.6%，差 0.9 點）、12/9 7.2%、12/10 7.1%。｜2026-12-06（週日補跑，涵蓋 11/30–12/06；12/4 週五排程未啟動）：內建瀏覽器 social@ 身分抓取。Studio 28 天（11/8–12/5）影片縮圖曝光 372.9 萬＠6.2%（上期 10/27–11/23 398.9 萬＠6.1%）、因曝光產生的互動觀看 23.3 萬、平均觀看 5:20；觀看：影片 82.6 萬／Shorts 22.2 萬，資訊主頁 28 天合計 99.3 萬（典型 38.4–72.6 萬）、觀看時間 3.2 萬小時（典型 3.5–5.0 萬，偏低）；訂閱 28 天 +1,364（上期 +1,953）；精確訂閱 73,880（12/6 15:43；11/30 03:55 為 73,524，6.5 天 +356、每天約 +55）。流量（影片）瀏覽 85.8%／推薦 8.6%／搜尋 1.8%；未訂閱者觀看時間 68.3%；男 75.0%／女 25.1%，45 歲以上 71.4%；裝置 手機 48.7%／電視 24.4%／電腦 18.0%；台灣 82.9%；「全部通知」10.1%。每月觀眾 20.6 萬（新 30.9%／一般 47.8%／忠實 21.3%）。觀眾在 YouTube 上的時段：平日 17:00–22:00「許多」、白天只有「一些」，週五 12:00 與週末 9:00–22:00「許多」。28 天熱門：退休集 12.5 萬、GFI EP4 8.5 萬、BL EP23 8.4 萬、EP38 5.2 萬、黃仁勳集 4.7 萬；新觀眾最愛：退休集 8.8 萬、GFI EP4 1.9 萬、Rapidus Shorts 1.3 萬、EP23 1.1 萬。過去 48 小時：Rapidus Shorts 7.7 萬、12/4 GM 2.4 萬、退休集 1.4 萬。推動成長（90 天）：EP37／Hank 集／1.4 奈米集／GFI EP4「中」。0:30 續看：12/3 巴菲特 72%、11/27 72%、11/23 70%、12/1 70%。觀眾也在看的頻道：寶傑點兵、TVBS 財經、小宇宙大爆發、風傳媒、游庭皓；觀眾 7 天看的內容：CMoney〈投資改變了他們的生活 ft. 黃鐙輝〉94.4 萬、師父商學院〈吳淡如談 2027 投資佈局〉51.9 萬、TVBS 金臨天下 11/28 34.0 萬、CMoney〈月存 1 萬 0050 還是 0056〉24.2 萬、Smart 智富〈破年線 0050 如何加碼〉8.6 萬。逐支（Studio 前 24 小時＠曝光）：GM 11/30 8.1%＠4.2 萬（A/B 台積電 9.9 兆 53.5% 對輝達 GTC 鴻海東元 46.5%，停止）、12/1 6.0%＠3.8 萬（特斯拉 SpaceX 52.1% 對 MLCC 47.9%，停止）、12/2 7.1%＠3.5 萬、累計 7.4%＠7.0 萬（鴻海獨吞 54.8% 對輝達 SpaceX 太空 AI 45.2%，停止）、12/3 7.3%＠1.8 萬（巴菲特同題兩種寫法 51.9／48.1，停止）、12/4 7.3%＠10.1 萬、累計 7.1%＠12.1 萬、觀看 3.3 萬（龍潭三期／Rapidus 60.0% 勝聯發科 ASIC 40.0%，完成）；上片時間 11:58、11:44、12:02、11:56、11:45。11/27 A/B 結果 48.7／51.3 停止、11/28 48.3／51.7 停止。BL EP23 十天 6.0%＠37.6 萬、觀看 8.4 萬、訂閱 +138、新觀眾 9%／一般 55%／忠實 35%、女性 28.7%、未訂閱觀看時間 80.0%、無 A/B。GI EP38 十六天 6.8%＠28.7 萬。Hank 集累計 76.1 萬＠3.7%（巴菲特辭世週未見重推）。新觀眾比：GM 11/27 4%、11/28 5%、11/30 4%、12/1 5%、12/2 5%、12/3 1%（忠實 81%）。Slack 每日讀數：11/30 8.2%、12/1 6.1%、12/2 9.0%（Studio 前 24 小時 7.1%，差 1.9 點）、12/3 7.3%。｜2026-11-30（週一凌晨補跑，涵蓋 11/23–11/29）：Studio 頻道洞察 28 天（11/1–11/28）觀看 88.1 萬（典型 37 萬–72.7 萬，高於平常）、觀看時間 3.4 萬小時、訂閱 +1,953（影片 +1,733、Shorts +29；上期 +2,346）；內容分頁影片 83.7 萬／Shorts 4.3 萬、新觀眾 5.2 萬、忠實觀眾 3.6 萬；流量 瀏覽 80.8%／推薦 9.2%／Shorts 推薦 3.4%／搜尋 2.2%；回訪觀眾僅看影片 92%；每月觀眾 18.8 萬（新 32%／一般 46%／忠實 21%，11/28）；精確訂閱 73,524（11/30 03:55；11/26 17:02 為 73,408、11/20 12:20 為 73,263，9.6 天 +261、每天約 +27）。過去 48 小時觀看 80,271：BL EP23 蔡宇哲 3.6 萬、週六 GM 1.8 萬、退休集 9,889。28 天熱門：退休集 11.2 萬、GFI EP4 10.0 萬、EP37 6.7 萬。頻道層縮圖曝光／CTR 卡片本週在 hub_content 與 tab-content 都報「系統發生錯誤」，channel.impressions 沿用 11/24 的 10/27–11/23 值。逐支（Studio 前 24 小時＠曝光）：GM 11/23 7.8%＠1.7 萬、11/24 9.9%＠4.4 萬（A/B 台積電打破沉默 64.8% 勝黃仁勳復職）、11/25 8.2%＠2.0 萬（台積電德州 59.2% 勝黃仁勳台股狂漲）、11/26 8.2%＠2.2 萬（川普關稅 53.3%，已停止）、11/27 7.4%＠1.8 萬（iPhone Duo 48.6% 對神達 51.4% 執行中）、週六 11/28 6.2%＠5.9 萬（A/B 執行中 48.3／51.7）；BL EP23（11/26 14:00）24 小時 6.3%＠2.9 萬、三天累計 6.4%＠20.0 萬、觀看 4.7 萬、瀏覽 93.4%；GI EP38 十天 6.9%＠27.7 萬、觀看 5.0 萬。新觀眾比（social@）：GM 11/23 3%、11/24 3%、11/25 2%、11/26 3%；EP38 10%。｜2026-11-24（週二加跑）：Chrome 的 Studio 分頁重抓頻道層，28 天（10/27–11/23）影片曝光 398.9 萬＠6.1%、觀看 83.5 萬、每月觀眾 18.7 萬（新 32.2%／一般 46.6%／忠實 21.2%）。｜2026-11-20 週更（改為每週五中午）：Studio 28 天（10/22–11/18）影片縮圖曝光 370.4 萬、點閱率 6.1%（上期 10/17–11/13 341.6 萬＠6.0%）、平均觀看 5:51；總覽觀看 81.9 萬、內容分頁影片 77.8 萬／Shorts 4.3 萬、觀看時間 3.3 萬小時；訂閱 +2,346（影片 +2,049、Shorts +26；上期 +2,226）；精確訂閱 73,263（11/20 12:20；11/15 22:02 為 73,038，4.6 天 +225）。流量（影片）瀏覽 82.7%／推薦 10.2%／搜尋 2.4%；未訂閱者觀看時間 66.1%；男 76.4%／女 23.6%，45 歲以上 66.4%；裝置 手機 49.8%／電視 21.0%／電腦 20.5%；台灣 81.9%；「全部通知」訂閱者 10.1%。通常獲得的觀看（最初 28 天）：影片 1.4–2.2 萬、Shorts 3,500–7,200；回訪觀眾僅看影片 92%。28 天熱門：EP37 10.9 萬、退休集 10.1 萬、GFI EP4 9.1 萬、黃仁勳集 4.7 萬、0056 集 4.3 萬。過去 48 小時觀看 40,275。每月觀眾 18.1 萬：新 33.1%／一般 46.3%／忠實 20.6%（11/18）；深受新觀眾喜愛：退休集 6.6 萬、EP37 3.1 萬、GFI EP4 1.7 萬、黃仁勳集 1.1 萬、EP33 9,485；推動成長（90 天）：退休集「非常高」、EP37／Hank 集／1.4 奈米集「中」、30 座廠集「低」。觀眾也在看的頻道：風傳媒、TVBS 財經、游庭皓、關我什麼事、言究院；觀眾 7 天看的內容：邦妮區塊鏈〈黃仁勳為何必須走〉86.3 萬、小宇宙大爆發〈毀滅性崩盤還沒完？ft. 闕又上〉65.8 萬、商業周刊〈新台幣為何大縮水〉59.6 萬、玩股網〈006208 一拆八 vs 0050〉15.9 萬、BC 股倉〈高股息 ETF 配息排行榜〉10.8 萬。逐支重點：11/16 Vera Rubin 集 9.9%＠8.0 萬／訂閱 +45／新觀眾 6%（A/B 61.4% 勝友達賣廠版）、11/17 聯發科 TPU 集 7.3%＠4.8 萬（A/B 55.8%，「台股狂瀉 2,635 點」版 44.2%，已停止）、11/18 BIS 集 8.7%＠4.1 萬、11/19 親飛輝達集一天 9.4%＠2.4 萬、11/20 國安基金集兩小時 11.7%＠6,227（A/B 54.2% 執行中）；0056 集六天 5.8%＠19.7 萬／+64／一般觀眾 55%／未訂閱 77.5%；雨果 EP22 八天 4.9%＠13.2 萬／+20／新觀眾 4%；GFI EP4 5.5%＠44.5 萬／+245。｜前期紀錄：2026-11-15：Studio 已改版為「頻道洞察資料」（hub_overview／hub_content／hub_audience），影片層同步改為 hub_reach／hub_audience。28 天（10/17–11/13）：縮圖曝光 341.6 萬、點閱率 6.0%（上期 10/11–11/7 325.8 萬＠6.0%；漏斗卡另標 353.0 萬）、平均觀看 6:02；總覽觀看 75.0 萬（一般 36.6 萬–71.9 萬，高於平常）、內容分頁 71.1 萬、觀看時間 3.2 萬小時（一般 3.0–4.5 萬）；訂閱 +2,226（上期 +2,240）；精確訂閱 72,986（11/15 13:50；11/8 72,578、七天 +408）。流量 瀏覽 81.0%／推薦 11.5%／搜尋 2.8%；未訂閱者觀看時間 65.1%；性別 男 77.6%／女 22.3%，45 歲以上 65.3%（45–54 歲 28.8、55–64 歲 23.9、65+ 12.6）；裝置 手機 50.6%／電腦 20.7%／電視 20.3%；台灣 77.6%。28 天熱門：顧姐 EP37 10.8 萬、退休集 8.8 萬、GFI EP4 7.6 萬、黃仁勳集 3.1 萬、EP33 2.3 萬。過去 48 小時觀看 96,380：黃仁勳集 3.5 萬、0056 集 2.4 萬、GFI EP4 8,930。每月觀眾 17.0 萬：新 33.2%／游離 46.4%／一般 20.4%（11/13）；深受新觀眾喜愛：退休集 5.6 萬、EP37 3.1 萬、GFI EP4 1.4 萬、EP33 1.1 萬、55 歲集 7,472；推動成長（90 天）：退休集「非常高」、EP35／Hank 集／EP37／1.4 奈米集「中」。開場 0:30 續看：記憶體集 73%、旺宏 69%、388 億 69%、侯永清前段設備集 69%、二奈米 68%、SpaceX 68%。觀眾也在看的頻道：風傳媒、TVBS 財經、游庭皓、關我什麼事、言究院；觀眾 7 天看的內容：風傳媒〈台股為何大跌？施俊吉〉36.6 萬、今周刊〈買台積電還是 0050？周行一〉33.3 萬、TVBS〈高股息拖累財富？505 退休提領法〉25.5 萬、TVBS 金臨天下 24.1 萬、柴鼠 ETF 人氣榜 20.3 萬。逐支重點：黃仁勳集 9.3%＠13.8 萬（標題 A/B「台股 AI 鏈」版 60.1% 勝「黃仁勳全面退出輝達」版）、0056 集一天 6.3%＠10.5 萬／訂閱 +36（A/B 勝「大台北」版 58.8%）、侯永清集 8.8%＠3.0 萬、Terafab 7.8%＠7.7 萬（A/B 勝「黃仁勳遭情報調查」版 66.6%）、GFI EP4 5.6%＠38.7 萬／訂閱 +213／新觀眾 12%／未訂閱 80.4%、EP37 5.6%＠55.8 萬／+852／新觀眾 25%、雨果 EP22 5.6%＠6.6 萬／+12。｜前期紀錄：2026-11-08：Studio 28 天（10/11–11/7）：縮圖曝光 325.8 萬、點閱率 6.0%（上期 10/8–11/4 317.8 萬＠5.9%；Studio 標「與前 28 天相比少 38%」）、平均觀看 6:22；總覽觀看 72.0 萬「與平常差不多」（一般 35 萬–74.2 萬）、內容分頁影片 66.8 萬「比平常多 11.1 萬」（一般 30.2–55.7 萬）、觀看時間 3.3 萬小時；訂閱 +2,240「比平常少 360」（一般 2,600–3,700；上期 +2,238 少 362、再上期 +1,557 少 1,043）；流量 瀏覽 77.9%／推薦 13.0%／搜尋 4.1%；未訂閱者觀看時間 65.5%；28 天性別 男 77.8%／女 22.2%，45 歲以上 65.7%；裝置 手機 51.5%／電視 20.3%／電腦 20.0%；台灣 78.7%。28 天熱門：顧姐 EP37 10.6 萬（8:52／21.1%）、退休集 8.1 萬、GFI EP4 3.7 萬（4:45／31.0%）、魏哲家集 3.4 萬。過去 48 小時觀看 58,354，其中 GFI EP4 29,095、退休集 8,787、省稅 Shorts 2,936。最新影片 11/06 GM〈費半暴跌 12%〉上傳 2 天 10 小時 9,817 觀看（一般 9,000–1.7 萬）、CTR 8.7%、Studio 標「點閱率較高但觀看時間較短」（4:58，一般 5:37–6:00）。開場續看：記憶體集 73%、HBM 集 71%、旺宏 70%、388 億廠房 69%、二奈米 69%（高於一般）；GFI EP4 63%、魏哲家 62%、南亞科 56%（低於一般）。觀眾分頁：每月觀眾 新 35.3%／游離 45.1%／一般 19.6%（11/7）；推動成長 退休集「非常高」、EP2／EP35／Hank 集／1.4 奈米集「中」、EP37 資料蒐集中、侯永清集「低」；鈴鐺全部通知 10.1%。觀眾也在看的頻道（28 天）：風傳媒、游庭皓、關我什麼事、蔡明翰、非凡；觀眾 7 天看的內容：風傳媒〈外資狂賣台積電！5 萬點卡關該賣嗎？張錫〉42.2 萬、言究院〈黑色星期五？Intel 一天蒸發三成〉45.3 萬、經濟艙〈年底先大漲、2027 整年放空〉25.3 萬、游庭皓 11/2〈費半暴跌 7%〉26.9 萬、蔡明翰〈費半 -7.2%、買點到了？〉22.1 萬。"
 }
