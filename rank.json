@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "industry": [
   {
    "name": "富邦證券",
@@ -10,7 +10,7 @@
    "views": 43910038,
    "videos": 522,
    "w7v": 3,
-   "recentAvg": 91421,
+   "recentAvg": 91602,
    "engage": 0.6,
    "shorts": 20,
    "top": {
@@ -19,7 +19,7 @@
     "views": 2323130
    },
    "w7": 1000,
-   "w7view": 293658
+   "w7view": 261990
   },
   {
    "name": "永豐金證券 豐雲學堂",
@@ -29,17 +29,17 @@
    "subs": 268000,
    "views": 44274650,
    "videos": 1269,
-   "w7v": 14,
-   "recentAvg": 15409,
+   "w7v": 11,
+   "recentAvg": 15643,
    "engage": 0.1,
-   "shorts": 7,
+   "shorts": 0,
    "top": {
     "id": "xSLWx6z7V6g",
     "title": "上班族的存股入門班 課程介紹",
     "views": 3415875
    },
    "w7": 1000,
-   "w7view": 335427
+   "w7view": 301044
   },
   {
    "name": "凱基 股股漲",
@@ -49,8 +49,8 @@
    "subs": 254000,
    "views": 13093863,
    "videos": 1640,
-   "w7v": 12,
-   "recentAvg": 5807,
+   "w7v": 10,
+   "recentAvg": 5833,
    "engage": 0.2,
    "shorts": 47,
    "top": {
@@ -59,7 +59,7 @@
     "views": 83135
    },
    "w7": 0,
-   "w7view": 120096
+   "w7view": 112262
   },
   {
    "name": "台新證券",
@@ -69,8 +69,8 @@
    "subs": 191000,
    "views": 5205393,
    "videos": 462,
-   "w7v": 15,
-   "recentAvg": 12200,
+   "w7v": 9,
+   "recentAvg": 12222,
    "engage": 0.3,
    "shorts": 7,
    "top": {
@@ -78,8 +78,8 @@
     "title": "Z世代每月花光薪水、生活費3萬塊、意外獲得100萬會馬上辭職！訂下40歲就要退休的目標？【你有辦法存到100萬嗎？】聽你",
     "views": 204584
    },
-   "w7": 3000,
-   "w7view": -200999
+   "w7": 2000,
+   "w7view": 146266
   },
   {
    "name": "群益期貨 KeensPie",
@@ -89,8 +89,8 @@
    "subs": 110000,
    "views": 12149693,
    "videos": 691,
-   "w7v": 8,
-   "recentAvg": 37844,
+   "w7v": 7,
+   "recentAvg": 38308,
    "engage": 1.3,
    "shorts": 0,
    "top": {
@@ -99,7 +99,7 @@
     "views": 199897
    },
    "w7": 0,
-   "w7view": 219577
+   "w7view": 174024
   },
   {
    "name": "元大投信",
@@ -119,7 +119,7 @@
     "views": 10736905
    },
    "w7": -1000,
-   "w7view": 302
+   "w7view": 263
   },
   {
    "name": "凱基證券 樂活投資人",
@@ -130,7 +130,7 @@
    "views": 67832360,
    "videos": 1483,
    "w7v": 5,
-   "recentAvg": 18766,
+   "recentAvg": 19000,
    "engage": 0.0,
    "shorts": 60,
    "top": {
@@ -138,8 +138,8 @@
     "title": "【凱基證券｜選擇凱基，開始累積】",
     "views": 25810959
    },
-   "w7": -200,
-   "w7view": 593096
+   "w7": -100,
+   "w7view": 524202
   },
   {
    "name": "美好證券 Good Finance",
@@ -148,18 +148,18 @@
    "handle": "@goodfinance",
    "subs": 74100,
    "views": 11064753,
-   "videos": 836,
-   "w7v": 19,
-   "recentAvg": 12007,
+   "videos": 837,
+   "w7v": 17,
+   "recentAvg": 11977,
    "engage": 1.0,
-   "shorts": 27,
+   "shorts": 20,
    "top": {
     "id": "oj17_P9Z6_U",
     "title": "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
     "views": 962540
    },
    "w7": 200,
-   "w7view": 349307
+   "w7view": 301725
   },
   {
    "name": "國泰世華銀行",
@@ -169,8 +169,8 @@
    "subs": 39200,
    "views": 193476616,
    "videos": 477,
-   "w7v": 8,
-   "recentAvg": 242096,
+   "w7v": 7,
+   "recentAvg": 242099,
    "engage": 0.0,
    "shorts": 20,
    "top": {
@@ -179,7 +179,7 @@
     "views": 11748357
    },
    "w7": 0,
-   "w7view": -1487286
+   "w7view": -1575443
   },
   {
    "name": "國泰投信 大樹下學投資",
@@ -190,7 +190,7 @@
    "views": 17448748,
    "videos": 134,
    "w7v": 0,
-   "recentAvg": 526277,
+   "recentAvg": 526652,
    "engage": 0.0,
    "shorts": 60,
    "top": {
@@ -199,7 +199,7 @@
     "views": 2466760
    },
    "w7": 0,
-   "w7view": 757041
+   "w7view": 625920
   },
   {
    "name": "中國信託 CTBC",
@@ -210,7 +210,7 @@
    "views": 63093105,
    "videos": 122,
    "w7v": 0,
-   "recentAvg": 766108,
+   "recentAvg": 766109,
    "engage": 0.0,
    "shorts": 33,
    "top": {
@@ -219,7 +219,7 @@
     "views": 8670118
    },
    "w7": 0,
-   "w7view": 4068
+   "w7view": 3777
   },
   {
    "name": "玉山銀行 E.SUN",
@@ -230,7 +230,7 @@
    "views": 167334184,
    "videos": 308,
    "w7v": 1,
-   "recentAvg": 104718,
+   "recentAvg": 104815,
    "engage": 0.0,
    "shorts": 87,
    "top": {
@@ -238,8 +238,8 @@
     "title": "玉山行動銀行 [ 行動 讓愛更靠近-爸爸的禮物 ]",
     "views": 5599459
    },
-   "w7": 20,
-   "w7view": 231357
+   "w7": 10,
+   "w7view": 210165
   },
   {
    "name": "元大證券",
@@ -259,7 +259,7 @@
     "views": 710743
    },
    "w7": 10,
-   "w7view": 1543
+   "w7view": 1342
   },
   {
    "name": "統一投信",
@@ -270,7 +270,7 @@
    "views": 19768501,
    "videos": 102,
    "w7v": 1,
-   "recentAvg": 250011,
+   "recentAvg": 250136,
    "engage": 0.0,
    "shorts": 7,
    "top": {
@@ -279,7 +279,7 @@
     "views": 850477
    },
    "w7": 0,
-   "w7view": 111963
+   "w7view": 104331
   },
   {
    "name": "兆豐銀行",
@@ -299,7 +299,7 @@
     "views": 1584517
    },
    "w7": 0,
-   "w7view": -6
+   "w7view": 95
   },
   {
    "name": "台新銀行 Richart",
@@ -328,7 +328,7 @@
    "views": 294001591,
    "videos": 168,
    "w7v": 1,
-   "recentAvg": 1555100,
+   "recentAvg": 1561875,
    "engage": 1.2,
    "shorts": 7,
    "top": {
@@ -337,7 +337,7 @@
     "views": 6073380
    },
    "w7": 10000,
-   "w7view": 1305463
+   "w7view": 976040
   },
   {
    "name": "柴鼠兄弟 ZRBros",
@@ -348,7 +348,7 @@
    "views": 103283671,
    "videos": 806,
    "w7v": 0,
-   "recentAvg": 108965,
+   "recentAvg": 108984,
    "engage": 1.4,
    "shorts": 13,
    "top": {
@@ -357,7 +357,7 @@
     "views": 2878191
    },
    "w7": 0,
-   "w7view": 91678
+   "w7view": 61884
   },
   {
    "name": "游庭皓的財經皓角",
@@ -366,18 +366,18 @@
    "handle": "@yutinghaofinance",
    "subs": 736000,
    "views": 130814019,
-   "videos": 1312,
+   "videos": 1313,
    "w7v": 6,
-   "recentAvg": 265617,
-   "engage": 1.5,
+   "recentAvg": 246704,
+   "engage": 1.4,
    "shorts": 0,
    "top": {
     "id": "4NXV699IUSU",
     "title": "【市場觀察】台灣8+9暴增 年輕人越來越暴力？滋事型網紅為何受歡迎？",
     "views": 716403
    },
-   "w7": 3000,
-   "w7view": 1459401
+   "w7": 2000,
+   "w7view": 1198412
   },
   {
    "name": "老王愛說笑",
@@ -387,8 +387,8 @@
    "subs": 612000,
    "views": 151628204,
    "videos": 2677,
-   "w7v": 16,
-   "recentAvg": 55031,
+   "w7v": 14,
+   "recentAvg": 55574,
    "engage": 1.7,
    "shorts": 0,
    "top": {
@@ -397,7 +397,7 @@
     "views": 507217
    },
    "w7": 1000,
-   "w7view": 1028726
+   "w7view": 911969
   },
   {
    "name": "SHIN LI 李勛",
@@ -407,8 +407,8 @@
    "subs": 470000,
    "views": 123468799,
    "videos": 1949,
-   "w7v": 7,
-   "recentAvg": 38638,
+   "w7v": 6,
+   "recentAvg": 39146,
    "engage": 0.8,
    "shorts": 7,
    "top": {
@@ -417,7 +417,7 @@
     "views": 2699082
    },
    "w7": 0,
-   "w7view": 672347
+   "w7view": 589845
   },
   {
    "name": "阿格力",
@@ -427,8 +427,8 @@
    "subs": 314000,
    "views": 59140904,
    "videos": 753,
-   "w7v": 7,
-   "recentAvg": 64917,
+   "w7v": 6,
+   "recentAvg": 65329,
    "engage": 1.3,
    "shorts": 13,
    "top": {
@@ -437,7 +437,7 @@
     "views": 671268
    },
    "w7": 0,
-   "w7view": 703079
+   "w7view": 610351
   },
   {
    "name": "清流君",
@@ -448,7 +448,7 @@
    "views": 24887758,
    "videos": 244,
    "w7v": 1,
-   "recentAvg": 137229,
+   "recentAvg": 137280,
    "engage": 1.7,
    "shorts": 33,
    "top": {
@@ -457,7 +457,7 @@
     "views": 1721343
    },
    "w7": 1000,
-   "w7view": 366874
+   "w7view": 360431
   },
   {
    "name": "Ms.Selena",
@@ -467,8 +467,8 @@
    "subs": 190000,
    "views": 13647424,
    "videos": 974,
-   "w7v": 1,
-   "recentAvg": 1485,
+   "w7v": 0,
+   "recentAvg": 1486,
    "engage": 1.4,
    "shorts": 40,
    "top": {
@@ -477,7 +477,7 @@
     "views": 296832
    },
    "w7": 0,
-   "w7view": 10774
+   "w7view": 8591
   },
   {
    "name": "股癌 Gooaye",
@@ -488,7 +488,7 @@
    "views": 17089672,
    "videos": 721,
    "w7v": 2,
-   "recentAvg": 58548,
+   "recentAvg": 58633,
    "engage": 1.0,
    "shorts": 0,
    "top": {
@@ -497,7 +497,7 @@
     "views": 89353
    },
    "w7": 0,
-   "w7view": 135236
+   "w7view": 128815
   },
   {
    "name": "Nicolas 楊應超",
@@ -507,8 +507,8 @@
    "subs": 176000,
    "views": 12487808,
    "videos": 101,
-   "w7v": 2,
-   "recentAvg": 115496,
+   "w7v": 1,
+   "recentAvg": 115561,
    "engage": 1.8,
    "shorts": 7,
    "top": {
@@ -517,7 +517,7 @@
     "views": 390560
    },
    "w7": 0,
-   "w7view": 210490
+   "w7view": 134317
   },
   {
    "name": "M觀點 Miula",
@@ -527,8 +527,8 @@
    "subs": 131000,
    "views": 16310614,
    "videos": 1614,
-   "w7v": 7,
-   "recentAvg": 11086,
+   "w7v": 6,
+   "recentAvg": 11341,
    "engage": 1.3,
    "shorts": 0,
    "top": {
@@ -537,7 +537,7 @@
     "views": 298961
    },
    "w7": 0,
-   "w7view": 57764
+   "w7view": 53566
   },
   {
    "name": "慢活夫妻",
@@ -547,8 +547,8 @@
    "subs": 121000,
    "views": 12385785,
    "videos": 427,
-   "w7v": 3,
-   "recentAvg": 29372,
+   "w7v": 2,
+   "recentAvg": 29402,
    "engage": 1.0,
    "shorts": 13,
    "top": {
@@ -557,7 +557,7 @@
     "views": 923460
    },
    "w7": 0,
-   "w7view": 53338
+   "w7view": 30223
   },
   {
    "name": "財報狗",
@@ -567,8 +567,8 @@
    "subs": 14900,
    "views": 533447,
    "videos": 1036,
-   "w7v": 7,
-   "recentAvg": 723,
+   "w7v": 6,
+   "recentAvg": 728,
    "engage": 1.1,
    "shorts": 7,
    "top": {
@@ -577,7 +577,7 @@
     "views": 60039
    },
    "w7": 100,
-   "w7view": 6601
+   "w7view": 5774
   },
   {
    "name": "雨果的投資理財生活觀",
@@ -597,7 +597,7 @@
     "views": 2850
    },
    "w7": 0,
-   "w7view": 723
+   "w7view": 702
   }
  ]
 }
