@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "industry": [
   {
    "name": "富邦證券",
@@ -9,17 +9,17 @@
    "subs": 513000,
    "views": 43990693,
    "videos": 523,
-   "w7v": 4,
-   "recentAvg": 61219,
+   "w7v": 3,
+   "recentAvg": 61433,
    "engage": 0.5,
    "shorts": 20,
    "top": {
     "id": "ciHP-zVDuKg",
     "title": "投資債券2大優勢",
-    "views": 2323130
+    "views": 2323133
    },
    "w7": 2000,
-   "w7view": 299253
+   "w7view": 273618
   },
   {
    "name": "永豐金證券 豐雲學堂",
@@ -29,17 +29,17 @@
    "subs": 269000,
    "views": 44333526,
    "videos": 1275,
-   "w7v": 17,
-   "recentAvg": 12026,
+   "w7v": 14,
+   "recentAvg": 12090,
    "engage": 0.1,
    "shorts": 7,
    "top": {
     "id": "xSLWx6z7V6g",
     "title": "上班族的存股入門班 課程介紹",
-    "views": 3415875
+    "views": 3415877
    },
    "w7": 2000,
-   "w7view": 330712
+   "w7view": 273640
   },
   {
    "name": "凱基 股股漲",
@@ -49,17 +49,17 @@
    "subs": 254000,
    "views": 13164387,
    "videos": 1644,
-   "w7v": 12,
-   "recentAvg": 8821,
+   "w7v": 10,
+   "recentAvg": 8837,
    "engage": 0.1,
    "shorts": 47,
    "top": {
     "id": "HcejBBx8J4A",
     "title": "第679集｜《出走特別企劃》2026 COMPUTEX 現場直擊 全球AI軍火庫 打造未來投資藍圖！《凱基股股漲》202",
-    "views": 83135
+    "views": 83139
    },
    "w7": 0,
-   "w7view": 161438
+   "w7view": 147488
   },
   {
    "name": "台新證券",
@@ -69,17 +69,17 @@
    "subs": 193000,
    "views": 5237458,
    "videos": 468,
-   "w7v": 14,
-   "recentAvg": 8584,
+   "w7v": 11,
+   "recentAvg": 9298,
    "engage": 0.6,
    "shorts": 0,
    "top": {
     "id": "75Z1Q5sFGYw",
     "title": "Z世代每月花光薪水、生活費3萬塊、意外獲得100萬會馬上辭職！訂下40歲就要退休的目標？【你有辦法存到100萬嗎？】聽你",
-    "views": 204584
+    "views": 205300
    },
    "w7": 4000,
-   "w7view": 128019
+   "w7view": 107393
   },
   {
    "name": "群益期貨 KeensPie",
@@ -90,16 +90,16 @@
    "views": 12242389,
    "videos": 694,
    "w7v": 9,
-   "recentAvg": 27959,
+   "recentAvg": 28043,
    "engage": 1.3,
    "shorts": 0,
    "top": {
     "id": "9cNh4-11Gyg",
     "title": "股票期貨當沖秘技大公開！新手跟著做～擺脫當沖賠錢宿命（上集）",
-    "views": 199897
+    "views": 200463
    },
    "w7": 0,
-   "w7view": 231001
+   "w7view": 209429
   },
   {
    "name": "元大投信",
@@ -116,10 +116,10 @@
    "top": {
     "id": "BAFCSimIvW0",
     "title": "AI如何創造未來？00990A掌握全球AI投資機會｜全片由Google Gemini製作｜元大投信 Yuanta Fun",
-    "views": 10736905
+    "views": 10736931
    },
-   "w7": -1000,
-   "w7view": 298
+   "w7": 0,
+   "w7view": 272
   },
   {
    "name": "凱基證券 樂活投資人",
@@ -129,17 +129,17 @@
    "subs": 87800,
    "views": 67999715,
    "videos": 1487,
-   "w7v": 9,
-   "recentAvg": 14354,
+   "w7v": 8,
+   "recentAvg": 14475,
    "engage": 0.0,
    "shorts": 53,
    "top": {
     "id": "hD2f5aZgImc",
     "title": "【凱基證券｜選擇凱基，開始累積】",
-    "views": 25810959
+    "views": 25811189
    },
    "w7": -100,
-   "w7view": 608466
+   "w7view": 592205
   },
   {
    "name": "美好證券 Good Finance",
@@ -149,17 +149,17 @@
    "subs": 74200,
    "views": 11204583,
    "videos": 841,
-   "w7v": 18,
-   "recentAvg": 15295,
+   "w7v": 16,
+   "recentAvg": 15458,
    "engage": 1.0,
    "shorts": 20,
    "top": {
     "id": "oj17_P9Z6_U",
     "title": "退休，錢從哪裡來？如何建立月月配穩定現金流？70 歲開始理財也能財務自由！",
-    "views": 962540
+    "views": 974976
    },
    "w7": 200,
-   "w7view": 411412
+   "w7view": 391647
   },
   {
    "name": "國泰世華銀行",
@@ -170,16 +170,16 @@
    "views": 193488023,
    "videos": 478,
    "w7v": 8,
-   "recentAvg": 121160,
+   "recentAvg": 121161,
    "engage": 0.0,
    "shorts": 20,
    "top": {
     "id": "OlAAYcUshU8",
     "title": "CUBE｜為簡單、好用、美感 打造全方位數位金融服務",
-    "views": 11748357
+    "views": 11748363
    },
    "w7": 0,
-   "w7view": -1596025
+   "w7view": -1601308
   },
   {
    "name": "國泰投信 大樹下學投資",
@@ -190,16 +190,16 @@
    "views": 17691558,
    "videos": 134,
    "w7v": 0,
-   "recentAvg": 540068,
+   "recentAvg": 540813,
    "engage": 0.0,
    "shorts": 60,
    "top": {
     "id": "eip3SZCiprQ",
     "title": "00830分割投票開跑！有望1拆5，11/16前投下同意票",
-    "views": 2466760
+    "views": 2466764
    },
    "w7": 0,
-   "w7view": 778981
+   "w7view": 701304
   },
   {
    "name": "中國信託 CTBC",
@@ -207,19 +207,19 @@
    "yt_title": "中國信託CTBC",
    "handle": "@ctbc9079",
    "subs": 11300,
-   "views": 63093706,
+   "views": 63093887,
    "videos": 122,
    "w7v": 0,
-   "recentAvg": 766120,
+   "recentAvg": 766121,
    "engage": 0.0,
    "shorts": 33,
    "top": {
     "id": "v1Iubg4_vdk",
     "title": "【家．如常｜平凡的每一刻，如此難能可貴】",
-    "views": 8670118
+    "views": 8670134
    },
    "w7": 0,
-   "w7view": 3775
+   "w7view": 3473
   },
   {
    "name": "玉山銀行 E.SUN",
@@ -230,16 +230,16 @@
    "views": 167453010,
    "videos": 311,
    "w7v": 4,
-   "recentAvg": 105978,
+   "recentAvg": 106094,
    "engage": 0.0,
    "shorts": 93,
    "top": {
     "id": "H00qmpwDrzo",
     "title": "玉山行動銀行 [ 行動 讓愛更靠近-爸爸的禮物 ]",
-    "views": 5599459
+    "views": 5599462
    },
    "w7": 20,
-   "w7view": 305345
+   "w7view": 289952
   },
   {
    "name": "元大證券",
@@ -256,10 +256,10 @@
    "top": {
     "id": "ko22K2e0Ctg",
     "title": "最好的投資就在台灣｜存好股 找元大｜元大證券形象廣告 Yuanta Securities",
-    "views": 710743
+    "views": 710747
    },
    "w7": 10,
-   "w7view": 1759
+   "w7view": 1553
   },
   {
    "name": "統一投信",
@@ -269,8 +269,8 @@
    "subs": 3930,
    "views": 19801239,
    "videos": 102,
-   "w7v": 1,
-   "recentAvg": 252068,
+   "w7v": 0,
+   "recentAvg": 252165,
    "engage": 0.0,
    "shorts": 7,
    "top": {
@@ -279,7 +279,7 @@
     "views": 850477
    },
    "w7": 0,
-   "w7view": 122222
+   "w7view": 106536
   },
   {
    "name": "兆豐銀行",
@@ -290,16 +290,16 @@
    "views": 10972839,
    "videos": 412,
    "w7v": 0,
-   "recentAvg": 21000,
+   "recentAvg": 21001,
    "engage": 0.0,
    "shorts": 33,
    "top": {
     "id": "o6zpWXwJKMU",
     "title": "兆豐機器人ＥＴＦ理財投資平台｜生活的優雅與精彩，投資未來現在就開始！",
-    "views": 1584517
+    "views": 1584524
    },
    "w7": 0,
-   "w7view": 195
+   "w7view": 220
   },
   {
    "name": "台新銀行 Richart",
@@ -328,16 +328,16 @@
    "views": 295199361,
    "videos": 168,
    "w7v": 1,
-   "recentAvg": 1589046,
+   "recentAvg": 1590625,
    "engage": 1.2,
    "shorts": 7,
    "top": {
     "id": "AMCUqgu_cTM",
     "title": "一口气了解迪拜经济和它奢华表面的背后...",
-    "views": 6073380
+    "views": 6078957
    },
    "w7": 0,
-   "w7view": 1947897
+   "w7view": 1863311
   },
   {
    "name": "柴鼠兄弟 ZRBros",
@@ -348,16 +348,16 @@
    "views": 103296351,
    "videos": 806,
    "w7v": 0,
-   "recentAvg": 109210,
+   "recentAvg": 109224,
    "engage": 1.4,
    "shorts": 13,
    "top": {
     "id": "zEDJ7LBZO4M",
     "title": "股票怎麼買？600秒學完股票交易基礎 | 夯翻鼠FQ30 投資理財",
-    "views": 2878191
+    "views": 2880518
    },
    "w7": 0,
-   "w7view": 58320
+   "w7view": 51783
   },
   {
    "name": "游庭皓的財經皓角",
@@ -368,16 +368,16 @@
    "views": 131334976,
    "videos": 1314,
    "w7v": 6,
-   "recentAvg": 247710,
+   "recentAvg": 229765,
    "engage": 1.4,
-   "shorts": 0,
+   "shorts": 7,
    "top": {
-    "id": "4NXV699IUSU",
-    "title": "【市場觀察】台灣8+9暴增 年輕人越來越暴力？滋事型網紅為何受歡迎？",
-    "views": 716403
+    "id": "HlgYiyxvoq4",
+    "title": "【市場觀察】少子化40年 日本AV女優為何越來越多?通縮經濟如何影響黑色產業?",
+    "views": 1554805
    },
    "w7": 3000,
-   "w7view": 1466132
+   "w7view": 1419484
   },
   {
    "name": "老王愛說笑",
@@ -387,17 +387,17 @@
    "subs": 612000,
    "views": 152037891,
    "videos": 2683,
-   "w7v": 18,
-   "recentAvg": 63216,
+   "w7v": 15,
+   "recentAvg": 63954,
    "engage": 1.9,
    "shorts": 0,
    "top": {
     "id": "ShxSsJC_mek",
     "title": "台股跌停崩盤可以撿便宜嗎？#台股 #股票 #shorts",
-    "views": 507217
+    "views": 511691
    },
    "w7": 1000,
-   "w7view": 1229486
+   "w7view": 1069477
   },
   {
    "name": "SHIN LI 李勛",
@@ -407,8 +407,8 @@
    "subs": 470000,
    "views": 123651006,
    "videos": 1951,
-   "w7v": 7,
-   "recentAvg": 40767,
+   "w7v": 6,
+   "recentAvg": 41110,
    "engage": 0.8,
    "shorts": 7,
    "top": {
@@ -417,7 +417,7 @@
     "views": 2699082
    },
    "w7": 0,
-   "w7view": 687453
+   "w7view": 620322
   },
   {
    "name": "阿格力",
@@ -427,17 +427,17 @@
    "subs": 314000,
    "views": 59351520,
    "videos": 754,
-   "w7v": 6,
-   "recentAvg": 59221,
+   "w7v": 5,
+   "recentAvg": 59429,
    "engage": 1.3,
    "shorts": 7,
    "top": {
     "id": "t4Iu2_9guEk",
     "title": "【阿格力】推坑親姊姊買房，台北市藍線宅租不如買？雙捷運超強格局兩房，河景與公園為鄰，誠品、寶雅、星巴克走路到，耐震係數超",
-    "views": 671268
+    "views": 672491
    },
    "w7": 0,
-   "w7view": 727266
+   "w7view": 665180
   },
   {
    "name": "清流君",
@@ -448,16 +448,16 @@
    "views": 24970170,
    "videos": 245,
    "w7v": 0,
-   "recentAvg": 134287,
+   "recentAvg": 134304,
    "engage": 1.7,
    "shorts": 40,
    "top": {
     "id": "q2yGisSGc0M",
     "title": "ALL IN 0050賺1800萬！ #0050 #006208 #台積電 #市值型 #ETF #0056 #00878",
-    "views": 1721343
+    "views": 1726292
    },
    "w7": 1000,
-   "w7view": 427270
+   "w7view": 416832
   },
   {
    "name": "Ms.Selena",
@@ -468,16 +468,16 @@
    "views": 13650207,
    "videos": 974,
    "w7v": 0,
-   "recentAvg": 1489,
+   "recentAvg": 1490,
    "engage": 1.4,
    "shorts": 40,
    "top": {
     "id": "9TmtNeNZ7iQ",
     "title": "被動收入有哪些？低成本就能打造的六種被動收入方法 || Ms. Selena",
-    "views": 296832
+    "views": 296836
    },
    "w7": 0,
-   "w7view": 9858
+   "w7view": 9098
   },
   {
    "name": "股癌 Gooaye",
@@ -487,17 +487,17 @@
    "subs": 180000,
    "views": 17102050,
    "videos": 722,
-   "w7v": 3,
-   "recentAvg": 57847,
+   "w7v": 2,
+   "recentAvg": 58070,
    "engage": 1.0,
    "shorts": 0,
    "top": {
     "id": "tkQr6bS77OE",
     "title": "EP20 | 財你個鳥富自由 討論騙人的話術",
-    "views": 89353
+    "views": 89382
    },
    "w7": 0,
-   "w7view": 136085
+   "w7view": 99594
   },
   {
    "name": "Nicolas 楊應超",
@@ -508,16 +508,16 @@
    "views": 12573619,
    "videos": 102,
    "w7v": 2,
-   "recentAvg": 120207,
+   "recentAvg": 120402,
    "engage": 1.8,
    "shorts": 0,
    "top": {
     "id": "bsgjD3Uf8T4",
     "title": "黃金白銀暴跌—只有川普可以拯救，普通人發財的機會真的到了。",
-    "views": 390560
+    "views": 390569
    },
    "w7": 0,
-   "w7view": 205402
+   "w7view": 201756
   },
   {
    "name": "M觀點 Miula",
@@ -527,17 +527,17 @@
    "subs": 131000,
    "views": 16334763,
    "videos": 1614,
-   "w7v": 5,
-   "recentAvg": 12000,
+   "w7v": 4,
+   "recentAvg": 12027,
    "engage": 1.3,
    "shorts": 0,
    "top": {
     "id": "wT9tc14Gxzg",
     "title": "【M理財】#4 投資理財之路上最可怕的陷阱? 坑殺無數人血汗積蓄的龐氏騙局到底是什麼? | M觀點",
-    "views": 298961
+    "views": 298970
    },
    "w7": 0,
-   "w7view": 67535
+   "w7view": 59872
   },
   {
    "name": "慢活夫妻",
@@ -548,16 +548,16 @@
    "views": 12391974,
    "videos": 427,
    "w7v": 2,
-   "recentAvg": 29521,
+   "recentAvg": 29534,
    "engage": 1.0,
    "shorts": 13,
    "top": {
     "id": "LXRzxAcRd_4",
     "title": "竹科百萬工程師，花10秒看個Line訊息都沒空？爆肝都只是民間的謠傳？我們在職3年工程師的Q&amp;A （🎉 最精彩的",
-    "views": 923460
+    "views": 923580
    },
    "w7": 0,
-   "w7view": 28591
+   "w7view": 25899
   },
   {
    "name": "財報狗",
@@ -567,8 +567,8 @@
    "subs": 14900,
    "views": 534852,
    "videos": 1038,
-   "w7v": 7,
-   "recentAvg": 685,
+   "w7v": 5,
+   "recentAvg": 694,
    "engage": 1.1,
    "shorts": 7,
    "top": {
@@ -577,7 +577,7 @@
     "views": 60039
    },
    "w7": 0,
-   "w7view": 6505
+   "w7view": 6216
   },
   {
    "name": "雨果的投資理財生活觀",
@@ -588,16 +588,16 @@
    "views": 37923,
    "videos": 127,
    "w7v": 2,
-   "recentAvg": 297,
+   "recentAvg": 299,
    "engage": 0.8,
    "shorts": 67,
    "top": {
     "id": "35cTRoWrcl0",
     "title": "退休規劃：450萬理財藍圖",
-    "views": 2850
+    "views": 2859
    },
    "w7": 0,
-   "w7view": 1348
+   "w7view": 1317
   }
  ]
 }
