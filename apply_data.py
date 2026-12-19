@@ -126,6 +126,22 @@ for _vid, _v in CD.get("videos", {}).items():
     _ctrd[_vid] = {"s": _launch.isoformat(), "i": _I, "c": _C, **({"e": _E} if any(e is not None for e in _E) else {}),
                    **({"p": 1} if _partial else {})}
 repl(r"const CTRD = \{.*?\};\n", "const CTRD = " + j({"u": CD.get("latest", ""), "v": _ctrd}) + ";\n")
+# 2027 定位與 55 歲以上觀眾占比（positioning.json＋episode_metrics.json；各節目依互動觀看加權）
+POS = load("positioning.json", {})
+if POS:
+    _EM = load("episode_metrics.json", {"videos": {}}).get("videos", {})
+    _acc = {}
+    for _x in _EM.values():
+        _a = _x.get("age")
+        if not _a or not _x.get("ev"):
+            continue
+        _t = _acc.setdefault(_x["show"], [0, 0.0, 0])
+        _t[0] += _x["ev"]; _t[1] += _x["ev"] * (_a.get("55-64", 0) + _a.get("65-", 0)); _t[2] += 1
+    POS = {**{k: v for k, v in POS.items() if k != "source"},
+           "channel": round(D["age"].get("age55-64", 0) + D["age"].get("age65-", 0), 1),
+           "shows": sorted(({"name": k, "p": round(v[1] / v[0], 1), "n": v[2]} for k, v in _acc.items() if v[0]), key=lambda r: -r["p"]),
+           "asOf": D["endDate"]}
+repl(r"const POSITION = \{.*?\};\n", "const POSITION = " + j(POS) + ";\n")
 # 3. 總量常數
 repl(r"const CHANNEL_TOTAL = [^;]+;",
      f"const CHANNEL_TOTAL = {ch['totalViews']}, TOTAL_2026 = {ch['views26']}, EV_LIFE = {ch.get('evLife') or 0}, EV_TOTAL_2026 = {ch.get('ev26') or 0};")
