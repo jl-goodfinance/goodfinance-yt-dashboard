@@ -126,28 +126,33 @@ for _vid, _v in CD.get("videos", {}).items():
     _ctrd[_vid] = {"s": _launch.isoformat(), "i": _I, "c": _C, **({"e": _E} if any(e is not None for e in _E) else {}),
                    **({"p": 1} if _partial else {})}
 repl(r"const CTRD = \{.*?\};\n", "const CTRD = " + j({"u": CD.get("latest", ""), "v": _ctrd}) + ";\n")
-# 2027 定位：TA 用需求辨認（準備退休、屆齡退休、傳承、安養、保值、節稅、增值），一律用互動觀看數
-# positioning.json：定位聲明、七種需求、每集人工標記（tags）、節目預設（default）
+# 2027 定位：每集從兩個角度標記——人生階段（準備退休、屆齡退休、傳承、安養）與理財目標（增值、保值、節稅），一律用互動觀看數
+# positioning.json：定位聲明、stages、goals、每集人工標記 tags{id:{s,g}}、節目預設 default
 POS = load("positioning.json", {})
 if POS:
     _tags, _dflt = POS.get("tags", {}), POS.get("default", {})
     _end = _date.fromisoformat(D["endDate"])
-    _agg = {}
+    _agg = {"s": {}, "g": {}}
     for _sh in D["shows"]:
         for _e in _sh.get("eps26", []):
-            _need = _tags.get(_e["id"]) or _dflt.get(_sh["name"])
-            if not _need:
-                continue
-            _g = _agg.setdefault(_need, {"n": 0, "ev": 0, "top": None, "by": {}})
+            _tg = _tags.get(_e["id"]) or _dflt.get(_sh["name"]) or {}
             _new = (_end - _date.fromisoformat(_e["pub"])).days < 7
             _ev = _e.get("ev") or 0
-            _g["n"] += 1; _g["ev"] += _ev
-            _g["by"][_sh["name"]] = _g["by"].get(_sh["name"], 0) + 1
-            if not _new and (_g["top"] is None or _ev > _g["top"]["ev"]):
-                _g["top"] = {"t": _e["t"], "show": _sh["name"], "ev": _ev, "pub": _e["pub"]}
-    _a = D["age"]
+            for _ax, _other in (("s", "g"), ("g", "s")):
+                _k = _tg.get(_ax)
+                if not _k:
+                    continue
+                _g = _agg[_ax].setdefault(_k, {"n": 0, "ev": 0, "top": None, "by": {}, "x": {}})
+                _g["n"] += 1; _g["ev"] += _ev
+                _g["by"][_sh["name"]] = _g["by"].get(_sh["name"], 0) + 1
+                if _tg.get(_other):
+                    _g["x"][_tg[_other]] = _g["x"].get(_tg[_other], 0) + 1
+                if not _new and (_g["top"] is None or _ev > _g["top"]["ev"]):
+                    _g["top"] = {"t": _e["t"], "show": _sh["name"], "ev": _ev, "pub": _e["pub"]}
+    _blank = {"n": 0, "ev": 0, "top": None, "by": {}, "x": {}}
     POS = {"since": POS.get("since"), "who": POS.get("who"), "what": POS.get("what"), "frame": POS.get("frame"),
-           "needs": [{**n, **{k: v for k, v in _agg.get(n["k"], {"n": 0, "ev": 0, "top": None, "by": {}}).items()}} for n in POS.get("needs", [])],
+           "stages": [{**n, **_agg["s"].get(n["k"], _blank)} for n in POS.get("stages", [])],
+           "goals": [{**n, **_agg["g"].get(n["k"], _blank)} for n in POS.get("goals", [])],
            "year": D["endDate"][:4]}
 repl(r"const POSITION = \{.*?\};\n", "const POSITION = " + j(POS) + ";\n")
 # 3. 總量常數
