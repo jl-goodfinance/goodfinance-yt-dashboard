@@ -133,9 +133,12 @@ if POS:
     _tags, _dflt = POS.get("tags", {}), POS.get("default", {})
     _end = _date.fromisoformat(D["endDate"])
     _agg = {"s": {}, "g": {}}
+    _un = {}
     for _sh in D["shows"]:
         for _e in _sh.get("eps26", []):
             _tg = _tags.get(_e["id"]) or _dflt.get(_sh["name"]) or {}
+            if not (_tg.get("s") or _tg.get("g")):
+                _un[_sh["name"]] = _un.get(_sh["name"], 0) + 1
             _new = (_end - _date.fromisoformat(_e["pub"])).days < 7
             _ev = _e.get("ev") or 0
             for _ax, _other in (("s", "g"), ("g", "s")):
@@ -153,7 +156,7 @@ if POS:
     POS = {"since": POS.get("since"), "who": POS.get("who"), "what": POS.get("what"), "frame": POS.get("frame"),
            "stages": [{**n, **_agg["s"].get(n["k"], _blank)} for n in POS.get("stages", [])],
            "goals": [{**n, **_agg["g"].get(n["k"], _blank)} for n in POS.get("goals", [])],
-           "year": D["endDate"][:4]}
+           "untagged": _un, "year": D["endDate"][:4]}
 repl(r"const POSITION = \{.*?\};\n", "const POSITION = " + j(POS) + ";\n")
 # 3. 總量常數
 repl(r"const CHANNEL_TOTAL = [^;]+;",
