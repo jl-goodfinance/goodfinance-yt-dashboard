@@ -11,7 +11,7 @@
   },
   {
    "k": "屆齡退休",
-   "d": "要開始領，錢怎麼配置"
+   "d": "離開職場前後，錢怎麼領、怎麼放"
   },
   {
    "k": "傳承",
@@ -20,15 +20,49 @@
   {
    "k": "安養",
    "d": "長照與照護的費用"
+  },
+  {
+   "k": "保值",
+   "d": "怎麼配置才少跌"
+  },
+  {
+   "k": "節稅",
+   "d": "所得、股利、海外資產的稅"
+  },
+  {
+   "k": "增值",
+   "d": "買什麼、怎麼買會成長"
   }
  ],
  "tags": {
+  "g_17YMQRXvI": "準備退休",
   "9wNUf_jztmM": "準備退休",
   "9qOTiDCAQpw": "準備退休",
   "oj17_P9Z6_U": "屆齡退休",
+  "KS5UEKlrezA": "屆齡退休",
+  "wNnnv517yjE": "屆齡退休",
   "FL5YdkNX6-0": "屆齡退休",
-  "vicl_sFj8kY": "屆齡退休",
-  "uzX7JuDt4os": "傳承"
+  "uzX7JuDt4os": "傳承",
+  "NlcW0mxBPNw": "保值",
+  "Pizxa8HVRWI": "保值",
+  "3-p35lkvmlo": "保值",
+  "8cB1BlwWBPY": "節稅",
+  "j8jbX0z97NQ": "節稅",
+  "vicl_sFj8kY": "節稅",
+  "fMD7JaI52O0": "增值",
+  "HkDmcyliGgs": "增值",
+  "7iFxcXD2Ru8": "增值",
+  "iafFE0iEXtE": "增值",
+  "bM2-fps3yXM": "增值",
+  "KF0VLj1dNhk": "增值",
+  "GIEKO1DQMsU": "增值",
+  "cdKzPWUqnyM": "增值",
+  "RwWFKbKzXOU": "增值",
+  "rhj-cJfMdy0": "增值",
+  "PkFgm1NB7HY": "增值"
  },
- "tags_note": "每集打中哪一種需求，由週更人工標記（看內容，不只看標題）"
+ "tags_note": "每集歸哪一種需求由週更依內容標記，一集只歸一種；Good Morning 預設歸增值；不屬於七種的不標（算其他）",
+ "default": {
+  "Good Morning 美好": "增值"
+ }
 }

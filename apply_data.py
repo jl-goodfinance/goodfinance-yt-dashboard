@@ -126,30 +126,29 @@ for _vid, _v in CD.get("videos", {}).items():
     _ctrd[_vid] = {"s": _launch.isoformat(), "i": _I, "c": _C, **({"e": _E} if any(e is not None for e in _E) else {}),
                    **({"p": 1} if _partial else {})}
 repl(r"const CTRD = \{.*?\};\n", "const CTRD = " + j({"u": CD.get("latest", ""), "v": _ctrd}) + ";\n")
-# 2027 定位：TA 用需求與行為辨認（準備退休、屆齡退休、傳承、安養），年齡只當背景
-# positioning.json（定位、四種需求、每集人工標記）＋ta_signals.json（ta_signals.py 每週產生的行為訊號）
+# 2027 定位：TA 用需求辨認（準備退休、屆齡退休、傳承、安養、保值、節稅、增值），一律用互動觀看數
+# positioning.json：定位聲明、七種需求、每集人工標記（tags）、節目預設（default）
 POS = load("positioning.json", {})
 if POS:
-    _TA = load("ta_signals.json", {"videos": {}}).get("videos", {})
-    _tags = POS.get("tags", {})
-    _yr = D["endDate"][:4]
-    _cnt = {}
-    for _vid, _need in _tags.items():
-        _cnt[_need] = _cnt.get(_need, 0) + 1
-    _ep = {e["id"]: (sh["name"], e) for sh in D["shows"] for e in sh.get("eps26", [])}
-    _eps = sorted(({"id": v, "t": _ep[v][1]["t"], "show": _ep[v][0], "need": n, "ev": _ep[v][1].get("ev") or 0,
-                    "subs": _ep[v][1].get("subs") or 0, "pub": _ep[v][1]["pub"],
-                    "new": (_date.fromisoformat(D["endDate"]) - _date.fromisoformat(_ep[v][1]["pub"])).days < 7} for v, n in _tags.items() if v in _ep),
-                  key=lambda r: (r["new"], -r["ev"]))
-    _adj = sorted(((v, r) for v, r in _TA.items() if r.get("rel_need") and v not in _tags), key=lambda kv: -kv[1]["rel_need"])[:3]
+    _tags, _dflt = POS.get("tags", {}), POS.get("default", {})
+    _end = _date.fromisoformat(D["endDate"])
+    _agg = {}
+    for _sh in D["shows"]:
+        for _e in _sh.get("eps26", []):
+            _need = _tags.get(_e["id"]) or _dflt.get(_sh["name"])
+            if not _need:
+                continue
+            _g = _agg.setdefault(_need, {"n": 0, "ev": 0, "top": None, "by": {}})
+            _new = (_end - _date.fromisoformat(_e["pub"])).days < 7
+            _ev = _e.get("ev") or 0
+            _g["n"] += 1; _g["ev"] += _ev
+            _g["by"][_sh["name"]] = _g["by"].get(_sh["name"], 0) + 1
+            if not _new and (_g["top"] is None or _ev > _g["top"]["ev"]):
+                _g["top"] = {"t": _e["t"], "show": _sh["name"], "ev": _ev, "pub": _e["pub"]}
     _a = D["age"]
     POS = {"since": POS.get("since"), "who": POS.get("who"), "what": POS.get("what"), "frame": POS.get("frame"),
-           "needs": [{**n, "n": _cnt.get(n["k"], 0)} for n in POS.get("needs", [])],
-           "eps": _eps,
-           "adj": [{"id": v, "t": r["title"], "show": r["show"], "rel": r["rel_need"], "pct": r["rel_need_pct"]} for v, r in _adj],
-           "p55": round(_a.get("age55-64", 0) + _a.get("age65-", 0)),
-           "p45": round(_a.get("age45-54", 0) + _a.get("age55-64", 0) + _a.get("age65-", 0)),
-           "year": _yr}
+           "needs": [{**n, **{k: v for k, v in _agg.get(n["k"], {"n": 0, "ev": 0, "top": None, "by": {}}).items()}} for n in POS.get("needs", [])],
+           "year": D["endDate"][:4]}
 repl(r"const POSITION = \{.*?\};\n", "const POSITION = " + j(POS) + ";\n")
 # 3. 總量常數
 repl(r"const CHANNEL_TOTAL = [^;]+;",
